@@ -1,0 +1,6 @@
+# Only finished, submitted work is public. Work in progress stays local.
+problems/*
+!problems/475/
+problems/475/SUBMISSION.md
+problems/475/results/*.log
+**/CLAIM.md

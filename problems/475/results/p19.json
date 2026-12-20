@@ -6,6 +6,9 @@
   "setsChecked": 131072,
   "expected": 131072,
   "setsSearched": 131072,
+  "orbitsBurnside": 14601,
+  "bySizeBinomialOk": true,
+  "orbitCountOk": true,
   "bySize": {
     "1": 1,
     "2": 17,
@@ -29,8 +32,11 @@
   "failures": 0,
   "failingSetsContaining1": 0,
   "counterexamples": [],
-  "seconds": 1.273,
+  "seconds": 1.697,
   "threads": 1,
+  "chunkBits": 0,
   "node": "v22.23.2",
-  "date": "2026-12-20T21:21:03.555Z"
+  "cpu": "AMD Ryzen AI 9 HX PRO 370 w/ Radeon 890M        ",
+  "scriptSha256": "8843c34f959aada28a68ec656127a7b3b434ff87d403c404562f019afd3868c5",
+  "date": "2026-12-20T22:25:47.108Z"
 }

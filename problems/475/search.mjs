@@ -19,6 +19,7 @@ import { Worker, isMainThread, parentPort, workerData } from 'node:worker_thread
 import { fileURLToPath } from 'node:url';
 import os from 'node:os';
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 
 const NODE_BUDGET = 2000;   // DFS nodes per randomized attempt
 const RESTARTS = 400;       // randomized attempts before the complete (unbudgeted) search
@@ -184,10 +185,15 @@ if (!isMainThread) {
   const forbidZero = args.includes('--forbid-zero');
   const sym = args.includes('--sym');
   const free = p - 2;
-  const chunkBits = Math.max(0, Math.min(free, parseInt(opt('--chunkbits', String(Math.max(0, free - 22))), 10)));
+  const chunkBits = parseInt(opt('--chunkbits', String(Math.max(0, free - 22))), 10);
   const outFile = opt('--out', null);
-  const isPrime = n => { if (n < 2) return false; for (let d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; };
-  if (!isPrime(p) || p > 61) { console.error('p must be a prime ≤ 61'); process.exit(2); }
+  const isPrime = n => { if (!Number.isInteger(n) || n < 2) return false; for (let d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; };
+  // p ≤ 53 keeps every bitmask below 2^53 (exact in a JS Number); the bit loops use >>> (32 bits),
+  // so both the in-chunk part and the chunk index must stay within 30 bits.
+  if (!isPrime(p) || p < 3 || p > 53) { console.error('p must be a prime, 3 ≤ p ≤ 53'); process.exit(2); }
+  if (!Number.isInteger(chunkBits) || chunkBits < 0 || chunkBits > Math.min(free, 30) || free - chunkBits > 30) {
+    console.error(`--chunkbits must satisfy 0 ≤ B ≤ 30 and ${free} − B ≤ 30`); process.exit(2);
+  }
 
   const nChunks = 2 ** chunkBits;
   const total = new Float64Array(p);
@@ -214,20 +220,35 @@ if (!isMainThread) {
       if (done === nChunks) finish();
     });
     worker.on('error', (e) => { console.error('WORKER ERROR', e); process.exit(1); });
+    worker.on('exit', (code) => { if (code !== 0) { console.error('WORKER EXIT', code); process.exit(1); } });
     worker.postMessage(next++);
   }
   function finish() {
     const secs = (Date.now() - t0) / 1000;
     const checked = total.reduce((a, b) => a + b, 0);
+    const searchedN = searchedTot.reduce((a, b) => a + b, 0);
+    // Independent coverage checks: sizes must be binomial; in --sym mode the number of
+    // representatives must equal the number of orbits of nonempty subsets (Burnside).
+    const binom = (n, k) => { let r = 1n; for (let i = 0n; i < BigInt(k); i++) r = r * (BigInt(n) - i) / (i + 1n); return r; };
+    const bySizeOk = Array.from(total).every((v, t) => t === 0 ? v === 0 : BigInt(v) === binom(p - 2, t - 1));
+    const phi = n => { let r = n, m = n; for (let q = 2; q * q <= m; q++) if (m % q === 0) { while (m % q === 0) m /= q; r -= r / q; } if (m > 1) r -= r / m; return r; };
+    let burn = 0n;
+    for (let d = 1; d <= p - 1; d++) if ((p - 1) % d === 0) burn += BigInt(phi(d)) * 2n ** BigInt((p - 1) / d);
+    const orbits = burn / BigInt(p - 1) - 1n;
+    const orbitsOk = !sym || BigInt(searchedN) === orbits;
     const res = {
       problem: 475, p, forbidZero, symmetry: sym, setsChecked: checked, expected: 2 ** free,
-      setsSearched: searchedTot.reduce((a, b) => a + b, 0),
+      setsSearched: searchedN, orbitsBurnside: Number(orbits), bySizeBinomialOk: bySizeOk, orbitCountOk: orbitsOk,
       bySize: Object.fromEntries(Array.from(total).map((v, i) => [i, v]).filter(([, v]) => v > 0)),
       failures: counterexamples.length, failingSetsContaining1: failW, counterexamples: counterexamples.slice(0, 50),
-      seconds: secs, threads: nW, node: process.version, date: new Date().toISOString(),
+      seconds: secs, threads: nW, chunkBits, node: process.version, cpu: os.cpus()[0]?.model,
+      scriptSha256: crypto.createHash('sha256').update(fs.readFileSync(self)).digest('hex'),
+      date: new Date().toISOString(),
     };
     console.log(JSON.stringify({ ...res, counterexamples: res.counterexamples.slice(0, 5) }));
     if (checked !== 2 ** free) { console.error('COUNT MISMATCH'); process.exitCode = 3; }
+    if (!bySizeOk || !orbitsOk) { console.error('COVERAGE CHECK FAILED'); process.exitCode = 3; }
+    if (counterexamples.length > 0 && !forbidZero) { console.error('COUNTEREXAMPLES FOUND'); process.exitCode = 5; }
     if (outFile) fs.writeFileSync(outFile, JSON.stringify(res, null, 2));
   }
 }

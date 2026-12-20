@@ -15,6 +15,18 @@ tal que las sumas parciales a_1 + … + a_m (1 ≤ m ≤ t) sean distintas dos a
   código no publicado. La web solo pudo recomprobar p ≤ 13; p = 29 y 31 dependen de su ejecución.
 - La web dice expresamente que p = 37 es factible y no está hecho.
 
+## Novedad (revisado el 20-12-2026)
+- Kuang–Wang, arXiv:2610.34424 (25-10-2026): demuestran que todo S con |S| ≥ n0 es reordenable en cualquier
+  grupo abeliano finito, con n0 absoluto pero no explícito. No da un umbral numérico ni comprobación por
+  ordenador.
+- Costa–Pellegrini (arXiv:2003.05939) y Costa–Della Fiore–Ollis–Rovner-Frydman (arXiv:2203.16658): los
+  resultados van por tamaño k (k ≤ 12 para todo p primo), no por p.
+- La conjetura de Alspach (suma ≠ 0 ⇒ sumas parciales distintas y no nulas) implica la de #475: si
+  suma(A) = 0, se ordena A∖{a} y se pone a al final. Por tanto Archdeacon–Dinitz–Mattern–Stinson (n ≤ 25)
+  ya cubre p ≤ 23, y Costa et al. (orden ≤ 27) no llega a p = 29.
+- No hemos encontrado ningún cálculo publicado para p ≥ 29. Menauges (p ≤ 31) no publicó su código.
+  Lo nuevo es, pues: p = 29 y 31 con código público, y p = 37, 41 y 43.
+
 ## Nuestro trabajo
 `search.mjs` (Node 22, worker_threads):
 - Reducción por escala: basta con conjuntos que contienen 1 (2^(p−2) conjuntos).
@@ -41,14 +53,15 @@ Controles:
 | 23 | 2^21 | 190.745 | 0 | 1 s |
 | 29 | 2^27 | 9.587.579 | 0 | 13 s |
 | 31 | 2^29 | 35.792.567 | 0 | 28 s |
-| 37 | 2^35 | en curso en Node (portátil) | | |
+| 37 | 2^35 | 1.908.881.899 (idéntico a CUDA) | 0 | 3.728 s (commit 046a8df) |
 
 Versión CUDA (`cuda/search475.cu`, torre: RTX 4070 Ti, nvcc 13.1 en WSL2):
 | p  | buscados | fallos | errores de verificación | tiempo GPU |
 |----|----------|--------|-------------------------|------------|
 | 31 | 35.792.567 | 0 | 0 | 0,9 s |
 | 37 | 1.908.881.899 | 0 | 0 | 42 s |
-| 41, 43 | en curso | | | |
+| 41 | 27.487.816.991 | 0 | 0 | 710 s |
+| 43 | 104.715.443.851 | 0 | 0 | 2.928 s |
 
 Controles de la versión CUDA: el número de conjuntos buscados coincide exactamente con el de Node en todos
 los primos hasta 31, y en p = 31 `bySize` es idéntico. Con prohibición del 0 da 47 (p = 11) y 158 (p = 13).

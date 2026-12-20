@@ -212,7 +212,7 @@ static bool dfs_full(const Params& P, const unsigned char* el, int t, int depth,
 
 struct Totals {
   u64 weight[MAXP] = {0}, searched[MAXP] = {0};
-  u64 hard = 0, bad = 0, failW = 0;
+  u64 hard = 0, bad = 0, failW = 0, failN = 0;
   std::vector<std::vector<int>> counterexamples;
 };
 
@@ -233,7 +233,7 @@ static void cpu_handle(const Params& P, u64 M, Totals& T, bool alreadyCanonicalC
   if (ok) {
     if (!verify_order(P, M, ord, t)) { T.bad++; return; }
   } else {
-    T.failW += w;
+    T.failW += w; T.failN++;
     if (T.counterexamples.size() < 100) {
       std::vector<int> v(el, el + t); T.counterexamples.push_back(v);
     }
@@ -261,7 +261,8 @@ int main(int argc, char** argv) {
     else if (!strcmp(argv[i], "--batchbits") && i + 1 < argc) batchBits = atoi(argv[++i]);
     else if (!strcmp(argv[i], "--out") && i + 1 < argc) outFile = argv[++i];
   }
-  if (!is_prime(p) || p > 61) { fprintf(stderr, "p must be a prime <= 61\n"); return 2; }
+  if (!is_prime(p) || p < 3 || p > 61) { fprintf(stderr, "p must be a prime, 3 <= p <= 61\n"); return 2; }
+  if (batchBits < 8 || batchBits > 30) { fprintf(stderr, "--batchbits must be in 8..30\n"); return 2; }
   for (int a = 0; a < p; a++) for (int b = 0; b < p; b++) P.mul[a * MAXP + b] = (unsigned char)((a * b) % p);
   for (int a = 1; a < p; a++) for (int b = 1; b < p; b++) if ((a * b) % p == 1) P.inv[a] = (unsigned char)b;
 
@@ -313,13 +314,38 @@ int main(int argc, char** argv) {
 
   u64 covered = 0, searched = 0;
   for (int i = 0; i < MAXP; i++) { covered += T.weight[i]; searched += T.searched[i]; }
+  // Independent coverage checks: sizes must be binomial C(p-2, t-1); the number of representatives
+  // must equal the number of orbits of nonempty subsets of F_p^* under multiplication (Burnside).
+  bool bySizeOk = T.weight[0] == 0;
+  for (int t = 1; t < p; t++) {
+    u64 c = 1; for (int i = 0; i < t - 1; i++) c = c * (u64)(p - 2 - i) / (u64)(i + 1);
+    if (T.weight[t] != c) bySizeOk = false;
+  }
+  for (int t = p; t < MAXP; t++) if (T.weight[t]) bySizeOk = false;
+  u64 burn = 0;
+  for (int d = 1; d <= p - 1; d++) if ((p - 1) % d == 0) {
+    int ph = 0; for (int k = 1; k <= d; k++) { int a = k, b = d; while (b) { int r = a % b; a = b; b = r; } if (a == 1) ph++; }
+    burn += (u64)ph << ((p - 1) / d);
+  }
+  u64 orbits = burn / (u64)(p - 1) - 1;
+  bool orbitsOk = searched == orbits;
+  std::string gpuName = "none";
+#ifdef __CUDACC__
+  if (!cpu) { cudaDeviceProp prop; if (cudaGetDeviceProperties(&prop, 0) == cudaSuccess) gpuName = prop.name; }
+  std::string compiler = "nvcc " + std::to_string(__CUDACC_VER_MAJOR__) + "." + std::to_string(__CUDACC_VER_MINOR__);
+#else
+  std::string compiler = "c++ " + std::to_string(__cplusplus);
+#endif
   double s = secs();
   std::string js = "{\"problem\":475,\"p\":" + std::to_string(p) + ",\"mode\":\"" + (cpu ? "cpu" : "gpu") +
     "\",\"forbidZero\":" + (P.forbidZero ? "true" : "false") + ",\"symmetry\":true" +
     ",\"setsChecked\":" + std::to_string(covered) + ",\"expected\":" + std::to_string(total) +
     ",\"setsSearched\":" + std::to_string(searched) + ",\"hardOnCpu\":" + std::to_string(T.hard) +
     ",\"verifierOrStabErrors\":" + std::to_string(T.bad) +
-    ",\"failures\":" + std::to_string(T.counterexamples.size()) +
+    ",\"orbitsBurnside\":" + std::to_string(orbits) + ",\"orbitCountOk\":" + (orbitsOk ? "true" : "false") +
+    ",\"bySizeBinomialOk\":" + (bySizeOk ? "true" : "false") +
+    ",\"batchBits\":" + std::to_string(batchBits) + ",\"gpu\":\"" + gpuName + "\",\"compiler\":\"" + compiler + "\"" +
+    ",\"failures\":" + std::to_string(T.failN) +
     ",\"failingSetsContaining1\":" + std::to_string(T.failW) + ",\"bySize\":{";
   bool first = true;
   for (int i = 0; i < MAXP; i++) if (T.weight[i]) { js += (first ? "" : ",") + std::string("\"") + std::to_string(i) + "\":" + std::to_string(T.weight[i]); first = false; }
@@ -332,8 +358,14 @@ int main(int argc, char** argv) {
   char tbuf[64]; std::time_t now = std::time(nullptr); std::strftime(tbuf, sizeof tbuf, "%Y-%m-%dT%H:%M:%SZ", std::gmtime(&now));
   js += "],\"seconds\":" + std::to_string(s) + ",\"date\":\"" + tbuf + "\"}";
   printf("%s\n", js.c_str());
-  if (outFile) { FILE* f = fopen(outFile, "w"); if (f) { fputs(js.c_str(), f); fclose(f); } }
+  if (outFile) {
+    FILE* f = fopen(outFile, "w");
+    if (!f) { fprintf(stderr, "cannot write %s\n", outFile); return 6; }
+    fputs(js.c_str(), f); fclose(f);
+  }
   if (covered != total) { fprintf(stderr, "COUNT MISMATCH\n"); return 3; }
   if (T.bad) { fprintf(stderr, "VERIFIER/STABILISER ERRORS\n"); return 4; }
+  if (!bySizeOk || !orbitsOk) { fprintf(stderr, "COVERAGE CHECK FAILED\n"); return 3; }
+  if (T.failN && !P.forbidZero) { fprintf(stderr, "COUNTEREXAMPLES FOUND\n"); return 5; }
   return 0;
 }

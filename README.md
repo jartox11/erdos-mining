@@ -16,6 +16,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #917: 6-critical graphs | Partial: f_6(12) = 47 with C5 ∨ C7 unique, regenerated with geng and two independent checkers | [problems/917/WRITEUP.md](problems/917/WRITEUP.md) |
 | #1206: Sidon sets among cubes | Partial: a(N) exact for N = 375..400 (26 new terms of A401479), with certificates | [problems/1206/WRITEUP.md](problems/1206/WRITEUP.md) |
 | #1013: triangle-free 6-chromatic graphs | Partial: c(22) = 20 (81 DRAT refutations checked by drat-trim) and an explicit 43-vertex graph | [problems/1013/WRITEUP.md](problems/1013/WRITEUP.md) |
+| #850: Erdős–Woods (three terms) | Partial: rad(n(n+1)(n+2)) ≥ 3n for all n ≤ 10^18 (certified recount; the range itself was first reached by GeoYWang/erdos-850-458) | [problems/850/WRITEUP.md](problems/850/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

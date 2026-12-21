@@ -1,0 +1,90 @@
+cert lower_N384_T76_cond.json {'ok': True, 'nodes': 34345, 'b': 17172, 'c': 0, 'i': 0, 'l': 17173, 'maxdepth': 32, 'N': 384, 'T': 76, 'DEN': 1000000, 'cond': True, 'edges': 373, 'leaves': 17173, 'sig': [35241369, 1797861684.3570845], 'secs': 40.0}
+375 witness tau<= 74 cert tau>= 74 EXACT a(N)=301
+376 witness tau<= 74 cert tau>= 74 EXACT a(N)=302
+377 witness tau<= 74 cert tau>= 74 EXACT a(N)=303
+378 witness tau<= 75 cert tau>= 75 EXACT a(N)=303
+379 witness tau<= 75 cert tau>= 75 EXACT a(N)=304
+380 witness tau<= 75 cert tau>= 75 EXACT a(N)=305
+381 witness tau<= 75 cert tau>= 75 EXACT a(N)=306
+382 witness tau<= 75 cert tau>= 75 EXACT a(N)=307
+383 witness tau<= 75 cert tau>= 75 EXACT a(N)=308
+384 witness tau<= 76 cert tau>= 76 EXACT a(N)=308
+385 witness tau<= 76 cert tau>= 76 EXACT a(N)=309
+386 witness tau<= 76 cert tau>= 76 EXACT a(N)=310
+387 witness tau<= 76 cert tau>= 76 EXACT a(N)=311
+388 witness tau<= 76 cert tau>= 76 EXACT a(N)=312
+389 witness tau<= 76 cert tau>= 76 EXACT a(N)=313
+390 witness tau<= 76 cert tau>= 76 EXACT a(N)=314
+391 witness tau<= 76 cert tau>= 76 EXACT a(N)=315
+392 witness tau<= 76 cert tau>= 76 EXACT a(N)=316
+393 witness tau<= 77 cert tau>= 77 EXACT a(N)=316
+394 witness tau<= 77 cert tau>= 77 EXACT a(N)=317
+395 witness tau<= 77 cert tau>= 77 EXACT a(N)=318
+396 witness tau<= 77 cert tau>= 77 EXACT a(N)=319
+397 witness tau<= 77 cert tau>= 77 EXACT a(N)=320
+398 witness tau<= 77 cert tau>= 77 EXACT a(N)=321
+399 witness tau<= 77 cert tau>= 77 EXACT a(N)=322
+400 witness tau<= 77 cert tau>= 77 EXACT a(N)=323
+401 witness tau<= 78 cert tau>= 77 open
+402 witness tau<= 78 cert tau>= 77 open
+403 witness tau<= 78 cert tau>= 77 open
+404 witness tau<= 78 cert tau>= 77 open
+405 witness tau<= 79 cert tau>= 77 open
+406 witness tau<= 79 cert tau>= 77 open
+407 witness tau<= 79 cert tau>= 77 open
+408 witness tau<= 80 cert tau>= 77 open
+409 witness tau<= 80 cert tau>= 77 open
+410 witness tau<= 81 cert tau>= 77 open
+411 witness tau<= 81 cert tau>= 77 open
+412 witness tau<= 81 cert tau>= 77 open
+413 witness tau<= 81 cert tau>= 77 open
+414 witness tau<= 82 cert tau>= 77 open
+415 witness tau<= 82 cert tau>= 77 open
+416 witness tau<= 82 cert tau>= 77 open
+417 witness tau<= 83 cert tau>= 77 open
+418 witness tau<= 83 cert tau>= 77 open
+419 witness tau<= 83 cert tau>= 77 open
+420 witness tau<= 83 cert tau>= 77 open
+421 witness tau<= 83 cert tau>= 77 open
+422 witness tau<= 83 cert tau>= 77 open
+423 witness tau<= 83 cert tau>= 77 open
+424 witness tau<= 83 cert tau>= 77 open
+425 witness tau<= 84 cert tau>= 84 EXACT a(N)=341
+426 witness tau<= 85 cert tau>= 84 open
+427 witness tau<= 85 cert tau>= 84 open
+428 witness tau<= 85 cert tau>= 84 open
+429 witness tau<= 86 cert tau>= 84 open
+430 witness tau<= 87 cert tau>= 84 open
+431 witness tau<= 87 cert tau>= 84 open
+432 witness tau<= 87 cert tau>= 84 open
+433 witness tau<= 87 cert tau>= 84 open
+434 witness tau<= 87 cert tau>= 84 open
+435 witness tau<= 87 cert tau>= 84 open
+436 witness tau<= 87 cert tau>= 84 open
+437 witness tau<= 87 cert tau>= 84 open
+438 witness tau<= 88 cert tau>= 84 open
+439 witness tau<= 88 cert tau>= 84 open
+440 witness tau<= 89 cert tau>= 84 open
+441 witness tau<= 89 cert tau>= 84 open
+442 witness tau<= 89 cert tau>= 84 open
+443 witness tau<= 89 cert tau>= 84 open
+444 witness tau<= 90 cert tau>= 84 open
+445 witness tau<= 90 cert tau>= 84 open
+446 witness tau<= 91 cert tau>= 84 open
+447 witness tau<= 91 cert tau>= 84 open
+448 witness tau<= 91 cert tau>= 84 open
+449 witness tau<= 91 cert tau>= 84 open
+450 witness tau<= 92 cert tau>= 84 open
+451 witness tau<= 92 cert tau>= 84 open
+452 witness tau<= 93 cert tau>= 84 open
+453 witness tau<= 93 cert tau>= 84 open
+454 witness tau<= 93 cert tau>= 84 open
+455 witness tau<= 93 cert tau>= 84 open
+456 witness tau<= 94 cert tau>= 84 open
+457 witness tau<= 94 cert tau>= 84 open
+458 witness tau<= 94 cert tau>= 84 open
+459 witness tau<= 95 cert tau>= 84 open
+460 witness tau<= 95 cert tau>= 84 open
+usable certificates: ['lower_N300_T56.json', 'lower_N375_T74.json', 'lower_N378_T75.json', 'lower_N384_T76_cond.json', 'lower_N393_T77.json', 'lower_N425_T84.json']
+valid but not usable (hypothesis not established): []
+N1 = 400

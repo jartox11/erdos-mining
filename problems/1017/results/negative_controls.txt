@@ -1,0 +1,12 @@
+rejected: one graph removed (labelled count)
+rejected: duplicate graph
+rejected: one block dropped (edge uncovered)
+rejected: edge covered twice
+rejected: stated cp differs from block count
+rejected: block that is not a clique
+rejected: valid but non-optimal partition of K7 (exact re-solve)
+rejected: all graphs with 10 edges removed
+rejected: same graph again with padded graph6
+rejected: valid but non-optimal partition of K7 (exact re-solve) [extremal-only mode, --exact 6]
+rejected: relabelled isomorphic copy (check_noniso.py)
+NEGATIVE CONTROLS PASS

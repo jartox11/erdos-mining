@@ -1,0 +1,30 @@
+n=8 classes=12346 emin=0 max_memo_states=75110
+e=0 classes=1 labelled=1 F=0 extremal_classes=1 hist: 0:1 witness=G????? partition=
+e=1 classes=1 labelled=28 F=1 extremal_classes=1 hist: 1:28 witness=G???C? partition=07
+e=2 classes=2 labelled=378 F=2 extremal_classes=2 hist: 2:378 witness=G???E? partition=17|07
+e=3 classes=5 labelled=3276 F=3 extremal_classes=4 hist: 1:56 3:3220 witness=G???F? partition=27|17|07
+e=4 classes=11 labelled=20475 F=4 extremal_classes=9 hist: 2:1400 4:19075 witness=G???F_ partition=37|27|17|07
+e=5 classes=24 labelled=98280 F=5 extremal_classes=17 hist: 3:16380 5:81900 witness=G???Fo partition=47|37|27|17|07
+e=6 classes=56 labelled=376740 F=6 extremal_classes=34 hist: 1:70 2:1120 4:117040 6:258510 witness=G???Fw partition=57|47|37|27|17|07
+e=7 classes=115 labelled=1184040 F=7 extremal_classes=53 hist: 2:1540 3:24640 5:559860 7:598000 witness=G???F{ partition=67|57|47|37|27|17|07
+e=8 classes=221 labelled=3108105 F=8 extremal_classes=69 hist: 3:16170 4:242760 6:1852200 8:996975 witness=G??EFw partition=57|47|37|27|17|16|07|06
+e=9 classes=402 labelled=6906900 F=9 extremal_classes=76 hist: 2:1960 3:10080 4:105280 5:1384320 7:4241720 9:1163540 witness=G??FFw partition=57|47|37|27|26|17|16|07|06
+e=10 classes=663 labelled=13123110 F=10 extremal_classes=66 hist: 1:56 3:37240 4:191520 5:454370 6:4945136 8:6581260 10:913528 witness=G??Ffw partition=57|47|37|36|27|26|17|16|07|06
+e=11 classes=980 labelled=21474180 F=11 extremal_classes=41 hist: 2:1008 4:324240 5:1515360 6:1291080 7:11228028 9:6652128 11:462336 witness=G??Fvw partition=57|47|46|37|36|27|26|17|16|07|06
+e=12 classes=1312 labelled=30421755 F=12 extremal_classes=22 hist: 2:595 3:25368 4:42420 5:1665020 6:6263600 7:2319800 8:15792168 10:4165056 12:147728 witness=G??F~w partition=57|56|47|46|37|36|27|26|17|16|07|06
+e=13 classes=1557 labelled=37442160 F=13 extremal_classes=9 hist: 2:896 3:9520 4:313600 5:678720 6:5225080 7:14120456 8:2503200 9:12999840 11:1559488 13:31360 witness=G?Bfvo partition=47|46|37|36|27|26|25|17|16|15|07|06|05
+e=14 classes=1646 labelled=40116600 F=14 extremal_classes=3 hist: 3:13440 4:71400 5:1983660 6:3919860 7:9362640 8:16993920 9:1526280 10:5874120 12:366240 14:5040 witness=G?Bvvo partition=47|46|37|36|35|27|26|25|17|16|15|07|06|05
+e=15 classes=1557 labelled=37442160 F=15 extremal_classes=2 hist: 1:28 3:5040 4:144480 5:397600 6:6885060 7:9300816 8:8530620 9:10136140 10:502880 11:1477560 13:61320 15:616 witness=G?B~vo partition=47|46|45|37|36|35|27|26|25|17|16|15|07|06|05
+e=16 classes=1312 labelled=30421755 F=16 extremal_classes=1 hist: 2:644 3:3360 4:65520 5:1046640 6:1828260 7:12020876 8:8711892 9:3548160 10:2846200 11:106680 12:236040 14:7448 16:35 witness=G?~vf_ partition=37|36|35|34|27|26|25|24|17|16|15|14|07|06|05|04
+e=17 classes=980 labelled=21474180 F=15 extremal_classes=1 hist: 3:5544 4:40320 5:378000 6:4009320 7:4121040 8:8697192 9:3020136 10:740040 11:420840 12:16800 13:24528 15:420 witness=G?~vfo partition=047|37|36|35|34|27|26|25|24|17|16|15|14|06|05
+e=18 classes=663 labelled=13123110 F=14 extremal_classes=2 hist: 2:168 4:36400 5:266700 6:1204000 7:6277320 8:2678536 9:2087820 10:431760 11:99960 12:38136 13:1260 14:1050 witness=G?~vfw partition=057|147|37|36|35|34|27|26|25|24|16|15|06|04
+e=19 classes=402 labelled=6906900 F=13 extremal_classes=3 hist: 3:1680 4:3360 5:179900 6:1113000 7:1734880 8:3178140 9:409080 10:245840 11:33320 12:6300 13:1400 witness=G?~vf{ partition=067|157|247|37|36|35|34|26|25|16|14|05|04
+e=20 classes=221 labelled=3108105 F=12 extremal_classes=2 hist: 4:7140 5:30240 6:491568 7:1622040 8:474600 9:442680 10:25347 11:13440 12:1050 witness=G?~vv{ partition=067|157|247|146|37|36|35|34|26|25|05|04
+e=21 classes=115 labelled=1184040 F=11 extremal_classes=1 hist: 1:8 5:18480 6:126000 7:505456 8:466056 9:51240 10:16380 11:420 witness=G?~v~{ partition=067|157|256|247|146|37|36|35|34|05|04
+e=22 classes=56 labelled=376740 F=10 extremal_classes=2 hist: 2:56 6:35840 7:186480 8:112574 9:40600 10:1190 witness=G?~~~{ partition=067|157|256|247|146|045|37|36|35|34
+e=23 classes=24 labelled=98280 F=9 extremal_classes=1 hist: 3:168 7:46200 8:51240 9:672 witness=GUZ~~{ partition=67|0257|1356|147|246|45|37|06|03
+e=24 classes=11 labelled=20475 F=9 extremal_classes=2 hist: 4:280 7:2520 8:16275 9:1400 witness=GE~~~{ partition=67|057|256|247|0346|145|137|35|16
+e=25 classes=5 labelled=3276 F=10 extremal_classes=1 hist: 5:280 8:1680 9:1260 10:56 witness=GF~~~{ partition=67|57|056|0347|146|245|236|135|27|17
+e=26 classes=2 labelled=378 F=9 extremal_classes=1 hist: 6:168 9:210 witness=G]~~~{ partition=067|257|456|1347|36|035|126|024|15
+e=27 classes=1 labelled=28 F=7 extremal_classes=1 hist: 7:28 witness=G^~~~{ partition=0234567|17|16|15|14|13|12
+e=28 classes=1 labelled=1 F=1 extremal_classes=1 hist: 1:1 witness=G~~~~{ partition=01234567

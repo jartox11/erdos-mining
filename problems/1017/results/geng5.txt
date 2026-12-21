@@ -1,0 +1,12 @@
+n=5 classes=34 emin=0 max_memo_states=55
+e=0 classes=1 labelled=1 F=0 extremal_classes=1 hist: 0:1 witness=D?? partition=
+e=1 classes=1 labelled=10 F=1 extremal_classes=1 hist: 1:10 witness=D?_ partition=04
+e=2 classes=2 labelled=45 F=2 extremal_classes=2 hist: 2:45 witness=D?o partition=14|04
+e=3 classes=4 labelled=120 F=3 extremal_classes=3 hist: 1:10 3:110 witness=D?w partition=24|14|04
+e=4 classes=6 labelled=210 F=4 extremal_classes=4 hist: 2:70 4:140 witness=D?{ partition=34|24|14|04
+e=5 classes=6 labelled=252 F=5 extremal_classes=2 hist: 3:180 5:72 witness=DEw partition=24|14|13|04|03
+e=6 classes=6 labelled=210 F=6 extremal_classes=1 hist: 1:5 2:15 4:180 6:10 witness=DFw partition=24|23|14|13|04|03
+e=7 classes=4 labelled=120 F=5 extremal_classes=2 hist: 2:20 3:60 5:40 witness=DF{ partition=034|24|23|14|13
+e=8 classes=2 labelled=45 F=4 extremal_classes=1 hist: 3:30 4:15 witness=D]{ partition=034|124|13|02
+e=9 classes=1 labelled=10 F=4 extremal_classes=1 hist: 4:10 witness=D^{ partition=0234|14|13|12
+e=10 classes=1 labelled=1 F=1 extremal_classes=1 hist: 1:1 witness=D~{ partition=01234

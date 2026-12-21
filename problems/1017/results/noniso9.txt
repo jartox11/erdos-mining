@@ -1,0 +1,2 @@
+graphs=274668 distinct canonical forms=274668
+PASS

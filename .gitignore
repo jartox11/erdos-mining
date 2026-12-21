@@ -5,6 +5,8 @@ problems/*
 !problems/653/
 !problems/779/
 !problems/790/
+!problems/657/
+!problems/1017/
 **/SUBMISSION*.md
 **/CLAIM.md
 problems/475/results/*.log
@@ -19,3 +21,5 @@ SISTEMA.md
 tools/
 data/
 lean/
+problems/657/RESEARCH.md
+problems/657/RESULTADO.md

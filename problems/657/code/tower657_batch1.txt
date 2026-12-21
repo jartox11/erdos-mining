@@ -1,0 +1,52 @@
+Mon Dec 21 13:13:31 CET 2026
+Mon Dec 21 13:27:27 CET 2026
+out1/x_10_10_1_10.err: fin n=10 D=10 K=1 W=10 mod=1 rem=0 soluciones=0 rc=0 10 10 1 10 
+out1/x_10_10_2_10.err: fin n=10 D=10 K=2 W=10 mod=1 rem=0 soluciones=0 rc=0 10 10 2 10 
+out1/x_10_10_3_10.err: fin n=10 D=10 K=3 W=10 mod=1 rem=0 soluciones=0 rc=0 10 10 3 10 
+out1/x_10_10_5_10.err: fin n=10 D=10 K=5 W=10 mod=1 rem=0 soluciones=0 rc=0 10 10 5 10 
+out1/x_10_10_6_10.err: fin n=10 D=10 K=6 W=10 mod=1 rem=0 soluciones=0 rc=0 10 10 6 10 
+out1/x_10_10_7_10.err: fin n=10 D=10 K=7 W=10 mod=1 rem=0 soluciones=0 rc=0 10 10 7 10 
+out1/x_10_11_1_10.err: fin n=10 D=11 K=1 W=10 mod=1 rem=0 soluciones=0 rc=0 10 11 1 10 
+out1/x_10_11_2_10.err: fin n=10 D=11 K=2 W=10 mod=1 rem=0 soluciones=0 rc=0 10 11 2 10 
+out1/x_10_11_3_10.err: fin n=10 D=11 K=3 W=10 mod=1 rem=0 soluciones=0 rc=0 10 11 3 10 
+out1/x_10_11_5_10.err: fin n=10 D=11 K=5 W=10 mod=1 rem=0 soluciones=0 rc=0 10 11 5 10 
+out1/x_10_11_6_10.err: fin n=10 D=11 K=6 W=10 mod=1 rem=0 soluciones=0 rc=0 10 11 6 10 
+out1/x_10_11_7_10.err: fin n=10 D=11 K=7 W=10 mod=1 rem=0 soluciones=0 rc=0 10 11 7 10 
+out1/x_7_7_1_10.err: fin n=7 D=7 K=1 W=10 mod=1 rem=0 soluciones=0 rc=0 7 7 1 10 
+out1/x_7_7_2_10.err: fin n=7 D=7 K=2 W=10 mod=1 rem=0 soluciones=0 rc=0 7 7 2 10 
+out1/x_7_7_3_10.err: fin n=7 D=7 K=3 W=10 mod=1 rem=0 soluciones=0 rc=0 7 7 3 10 
+out1/x_7_7_5_10.err: fin n=7 D=7 K=5 W=10 mod=1 rem=0 soluciones=0 rc=0 7 7 5 10 
+out1/x_7_7_6_10.err: fin n=7 D=7 K=6 W=10 mod=1 rem=0 soluciones=0 rc=0 7 7 6 10 
+out1/x_7_7_7_10.err: fin n=7 D=7 K=7 W=10 mod=1 rem=0 soluciones=0 rc=0 7 7 7 10 
+out1/x_8_8_1_10.err: fin n=8 D=8 K=1 W=10 mod=1 rem=0 soluciones=8 rc=0 8 8 1 10 
+out1/x_8_8_2_10.err: fin n=8 D=8 K=2 W=10 mod=1 rem=0 soluciones=2 rc=0 8 8 2 10 
+out1/x_8_8_3_10.err: fin n=8 D=8 K=3 W=10 mod=1 rem=0 soluciones=6 rc=0 8 8 3 10 
+out1/x_8_8_5_10.err: fin n=8 D=8 K=5 W=10 mod=1 rem=0 soluciones=3 rc=0 8 8 5 10 
+out1/x_8_8_6_10.err: fin n=8 D=8 K=6 W=10 mod=1 rem=0 soluciones=2 rc=0 8 8 6 10 
+out1/x_8_8_7_10.err: fin n=8 D=8 K=7 W=10 mod=1 rem=0 soluciones=1 rc=0 8 8 7 10 
+out1/x_9_10_1_10.err: fin n=9 D=10 K=1 W=10 mod=1 rem=0 soluciones=0 rc=0 9 10 1 10 
+out1/x_9_10_2_10.err: fin n=9 D=10 K=2 W=10 mod=1 rem=0 soluciones=0 rc=0 9 10 2 10 
+out1/x_9_10_3_10.err: fin n=9 D=10 K=3 W=10 mod=1 rem=0 soluciones=0 rc=0 9 10 3 10 
+out1/x_9_10_5_10.err: fin n=9 D=10 K=5 W=10 mod=1 rem=0 soluciones=0 rc=0 9 10 5 10 
+out1/x_9_10_6_10.err: fin n=9 D=10 K=6 W=10 mod=1 rem=0 soluciones=0 rc=0 9 10 6 10 
+out1/x_9_10_7_10.err: fin n=9 D=10 K=7 W=10 mod=1 rem=0 soluciones=0 rc=0 9 10 7 10 
+out1/x_9_9_1_10.err: fin n=9 D=9 K=1 W=10 mod=1 rem=0 soluciones=0 rc=0 9 9 1 10 
+out1/x_9_9_2_10.err: fin n=9 D=9 K=2 W=10 mod=1 rem=0 soluciones=0 rc=0 9 9 2 10 
+out1/x_9_9_3_10.err: fin n=9 D=9 K=3 W=10 mod=1 rem=0 soluciones=0 rc=0 9 9 3 10 
+out1/x_9_9_5_10.err: fin n=9 D=9 K=5 W=10 mod=1 rem=0 soluciones=0 rc=0 9 9 5 10 
+out1/x_9_9_6_10.err: fin n=9 D=9 K=6 W=10 mod=1 rem=0 soluciones=0 rc=0 9 9 6 10 
+out1/x_9_9_7_10.err: fin n=9 D=9 K=7 W=10 mod=1 rem=0 soluciones=0 rc=0 9 9 7 10 
+FOUND n=8 D=8 K=1 ndist=8 P=[[0,0],[0,1],[0,9],[0,10],[6,0],[6,1],[6,9],[6,10]]
+FOUND n=8 D=8 K=1 ndist=8 P=[[0,0],[0,6],[1,-2],[1,8],[7,-2],[7,8],[8,0],[8,6]]
+FOUND n=8 D=8 K=1 ndist=8 P=[[0,0],[0,6],[1,0],[1,6],[9,0],[9,6],[10,0],[10,6]]
+FOUND n=8 D=8 K=2 ndist=8 P=[[0,0],[0,1],[0,8],[0,9],[8,0],[8,1],[8,8],[8,9]]
+FOUND n=8 D=8 K=2 ndist=8 P=[[0,0],[0,4],[1,0],[1,4],[8,0],[8,4],[9,0],[9,4]]
+FOUND n=8 D=8 K=3 ndist=8 P=[[0,0],[0,1],[0,3],[0,4],[6,0],[6,1],[6,3],[6,4]]
+FOUND n=8 D=8 K=3 ndist=8 P=[[0,0],[0,2],[1,0],[1,2],[3,0],[3,2],[4,0],[4,2]]
+FOUND n=8 D=8 K=3 ndist=8 P=[[0,0],[0,4],[2,0],[2,4],[6,0],[6,4],[8,0],[8,4]]
+FOUND n=8 D=8 K=5 ndist=8 P=[[0,0],[0,1],[0,5],[0,6],[10,0],[10,1],[10,5],[10,6]]
+FOUND n=8 D=8 K=5 ndist=8 P=[[0,0],[0,2],[1,0],[1,2],[5,0],[5,2],[6,0],[6,2]]
+FOUND n=8 D=8 K=5 ndist=8 P=[[0,0],[0,4],[4,0],[4,4],[5,0],[5,4],[9,0],[9,4]]
+FOUND n=8 D=8 K=6 ndist=8 P=[[0,0],[0,2],[2,0],[2,2],[3,0],[3,2],[5,0],[5,2]]
+FOUND n=8 D=8 K=6 ndist=8 P=[[0,0],[0,4],[4,0],[4,4],[6,0],[6,4],[10,0],[10,4]]
+FOUND n=8 D=8 K=7 ndist=8 P=[[0,0],[0,2],[1,0],[1,2],[7,0],[7,2],[8,0],[8,2]]

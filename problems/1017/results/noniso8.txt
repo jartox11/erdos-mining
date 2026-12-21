@@ -1,0 +1,2 @@
+graphs=12346 distinct canonical forms=12346
+PASS

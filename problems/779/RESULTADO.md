@@ -47,3 +47,16 @@ no está verificado ni forma parte de este resultado.
 
 `WRITEUP.md` (inglés), `SUBMISSION.md` (por campos; nada enviado), `witnesses.jsonl`, `verify779.py`,
 `search779.py`, `CLAIM.md`.
+
+## Ampliación (21-12-2026, tarde): 2 ≤ n ≤ 700
+
+- La búsqueda siguió hasta tener contiguo n ≤ 717 y **la paré** (15:38): en n ≈ 716 cada valor cuesta 18–37 min de
+  CPU, n = 1000 no era alcanzable hoy. `w.jsonl` de la torre conserva hasta n = 720 (701–717 sin verificar).
+- `witnesses700.jsonl` (699 líneas, n = 2..700; sha256
+  13d6cc4a0b0313ebd81dd8d9250156e7124cf98646d630995aa7c40cfc043d48). Sus primeras 599 líneas son idénticas a
+  `witnesses.jsonl`.
+- Verificación del tramo nuevo en la torre con el mismo `verify779.py` (misma huella): 601–630 (con selftest),
+  631–655, 656–678, 679–700: 0 fallos en los cuatro, 15:38–15:42. El tramo 2–600 es el ya verificado por la mañana;
+  **no** he vuelto a pasar 2..700 de una sola vez ni nada de 601–700 en el portátil.
+- Segundo envío posible: `SUBMISSION-700.md` (nada enviado). Novedad: a las 15:38 no había ningún envío sobre #779
+  publicado en el sitio.

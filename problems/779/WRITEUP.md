@@ -99,3 +99,14 @@ fields, empty groups) are rejected. `trial` records are accepted only for n ≤ 
 * H. C. Pocklington, Proc. Cambridge Philos. Soc. 18 (1914–16), 29–30.
 * A. Čejchan, M. Křížek, L. Somer, J. Integer Seq. 25 (2022), Article 22.1.4; OEIS A005235.
 * Erdős Problem a Day, working report on #779 (27 July 2026), erdosproblemaday.com/report/779.
+
+## Addendum (21 December 2026): 2 ≤ n ≤ 700
+
+The same search was continued. `witnesses700.jsonl` contains records for every 2 ≤ n ≤ 700; its first 599 lines
+are identical to `witnesses.jsonl`. At n = 700, P + p has 2,249 digits and p has 756 (j = 275, k = 52513).
+
+    python verify779.py witnesses700.jsonl 2 700 --selftest
+    # expected last two lines:  checked n = 2..700: 0 failures  /  RESULT: ALL VERIFIED
+
+So the Theorem holds with 700 in place of 600. The search was stopped there: around n = 716 one value of n
+costs 20–40 CPU-minutes.

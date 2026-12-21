@@ -46,6 +46,37 @@ def analizar(P):
         R.append(len(exactas))
     return R
 
+# --- Aritmetica exacta en Q(sqrt3, sqrt11), base {1, s3, s11, s33}, s3*s11 = s33, s3*s33 = 3*s11, s11*s33 = 11*s3 ---
+def mul4(a, b):
+    a0,a1,a2,a3 = a; b0,b1,b2,b3 = b
+    return (a0*b0 + 3*a1*b1 + 11*a2*b2 + 33*a3*b3,
+            a0*b1 + a1*b0 + 11*(a2*b3 + a3*b2),
+            a0*b2 + a2*b0 + 3*(a1*b3 + a3*b1),
+            a0*b3 + a3*b0 + a1*b2 + a2*b1)
+
+def analizar4(P):
+    """R exacto para puntos con coordenadas en (1/12)Z[s3,s11,s33].  La base {1,s3,s11,s33} es linealmente
+    independiente sobre Q, asi que dos elementos son iguales sii lo son sus cuatro coeficientes."""
+    n = len(P); P = [(tuple(p[0]), tuple(p[1])) for p in P]
+    assert len(set(P)) == n, "puntos repetidos"
+    s3, s11, s33 = Decimal(3).sqrt(), Decimal(11).sqrt(), Decimal(33).sqrt()
+    num = lambda c: Decimal(c[0]) + c[1]*s3 + c[2]*s11 + c[3]*s33
+    R = []
+    for i in range(n):
+        ex = set(); nums = []
+        for j in range(n):
+            if j == i: continue
+            dx = tuple(a-b for a, b in zip(P[i][0], P[j][0])); dy = tuple(a-b for a, b in zip(P[i][1], P[j][1]))
+            a, b = mul4(dx, dx), mul4(dy, dy)
+            ex.add(tuple(x+y for x, y in zip(a, b)))
+            nums.append(num(dx)**2 + num(dy)**2)
+        nums.sort()
+        grupos = 1 + sum(1 for a, b in zip(nums, nums[1:]) if b - a > Decimal(10)**-40)
+        assert grupos == len(ex), "discrepancia exacto/numerico"
+        assert all(b - a > Decimal(10)**-40 or b - a < Decimal(10)**-50 for a, b in zip(nums, nums[1:]))
+        R.append(len(ex))
+    return R
+
 def b_de_n(n):
     """Menor b >= 2 con 2b(b-1) > n-2."""
     b = 2
@@ -80,6 +111,12 @@ if __name__ == "__main__":
         n = int(n_s); assert len(P) == n
         R = analizar(P); vals = sorted(set(R)); U = cota_formula(n)
         print(f"n={n:2d}  R={R}  valores={vals}  distintos={len(vals)}  cota superior U(n)={U}  "
+              + ("=> g(n) = %d EXACTO" % U if len(vals) == U else "=> %d <= g(n) <= %d" % (len(vals), U)))
+    for n_s, P in data.get("configuraciones_Q_sqrt3_sqrt11", {}).items():
+        if n_s == "descripcion": continue
+        n = int(n_s); assert len(P) == n
+        R = analizar4(P); vals = sorted(set(R)); U = cota_formula(n)
+        print(f"[Q(sqrt3,sqrt11)] n={n:2d}  R={R}  valores={vals}  distintos={len(vals)}  cota superior U(n)={U}  "
               + ("=> g(n) = %d EXACTO" % U if len(vals) == U else "=> %d <= g(n) <= %d" % (len(vals), U)))
     for n in range(2, 19):
         assert cota_exhaustiva(n) == cota_formula(n), n

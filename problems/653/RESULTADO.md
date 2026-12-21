@@ -84,3 +84,26 @@ el contenido del artículo de Csizmadia–Ismailescu y del foro de erdosproblems
 Enviarlo como **PARTIAL** con el texto de `SUBMISSION.md`, dejando claro (como ya hace el texto) que
 no toca la pregunta asintótica. Riesgo de REFUTED: bajo (las pruebas son cortas y los certificados se comprueban en
 segundos). Riesgo real: que lo clasifiquen como aportación menor o ya conocida (EXPOSITION), en cuyo caso no puntúa.
+
+## Segunda ronda (21-12-2026): g(11) = 9
+
+Tras el primer envío retomé g(11), g(12), g(13) con una búsqueda sobre **todos los parámetros reales** (no solo
+candidatos ciclotómicos): p con R = 2, q con R = 3, los demás puntos entre las ≤ 12 intersecciones; tres parámetros
+reales (u, v, w) que se resuelven por Newton a partir de ternas de condiciones de equidistancia del punto con R = 4
+(`code/real11.js`, `code/real12.js`). Validado antes con n = 10.
+
+- **Resultado nuevo: g(11) = 9**, con una configuración de 11 puntos en Q(√3, √11) (radios² 1 y 3 en p; 1,
+  (9+√33)/6 y 4 en q). Por eso no la veía la búsqueda ciclotómica de la primera ronda. Certificado exacto en
+  `certificados.json` (clave `configuraciones_Q_sqrt3_sqrt11`) y línea nueva en `verificar.py`.
+- **n = 12 y n = 13: nada** (unas 37 000 soluciones de parámetros examinadas, con tangencias). Evidencia, no prueba.
+- **Revisión independiente:** un subagente, con solo los 11 puntos y el vector R afirmado, rehízo las 55 distancias
+  con aritmética exacta propia (fracciones en Q(√3,√11)) y 90 cifras decimales: mismo R = (2,3,6,7,10,9,4,5,10,10,8),
+  ningún error; comprobó p y q a mano y dio por buena la cota superior. Sus dos notas menores (explicitar que
+  1 ≤ R ≤ 10 fuerza el espectro {1,…,10}; decir cómo se decide la igualdad exacta) están incorporadas.
+- **Neon (solo lectura, sin ejecutar):** resultado matemáticamente correcto; comprobó a mano la cota superior, las
+  incidencias de B+, D+ y E y distancias desde C+ y A+. Señaló dos frases inexactas de la redacción («each mirror
+  pair»: el par D± no se separa; «cyclotomic candidates» sin definir) y lagunas de citas; corregidas.
+- **Novedad:** búsqueda en web/arXiv/GitHub/Zenodo el 21-12-2026: el único repositorio sobre el #653
+  (jaredwilder/erdos653-distance-map, sept. 2026) solo tiene g(4) = 3.
+- Archivos: `WRITEUP-g11.md` (inglés) y `SUBMISSION-g11.md` (campos del formulario). `WRITEUP.md` no se ha tocado
+  porque es lo que está en revisión.

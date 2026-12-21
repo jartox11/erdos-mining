@@ -84,6 +84,12 @@ Formal Conjectures (`ErdosProblems/653.lean`, etiqueta `research open`):
   intersecciones) sobre m ∈ {8,10,12,14,16,18,20,24,30} no encuentra n − 2 valores. Para n ≥ 16 el recocido no
   llega a n − 3 (llega a n − 4).
 
+### C. Segunda ronda (21-12-2026)
+- Búsqueda en parámetros reales (`code/real11.js`, `real12.js`): **g(11) = 9** con una configuración en Q(√3,√11),
+  (u,v,w) = (3, (9+√33)/6, 4). Otras soluciones numéricas para n = 11: (1/3, 1/3, 2,12409…), (2, 2−√3, 3,22303…),
+  (2+√3, 2, 4,83873…) y variantes. Para n = 12, 13: ninguna.
+- Lección: los candidatos ciclotómicos no bastan; las coincidencias pueden vivir en cuerpos como Q(√33).
+
 ## Código
 
 - `code/anneal.js`: recocido sobre subconjuntos de un retículo.
@@ -96,7 +102,7 @@ Formal Conjectures (`ErdosProblems/653.lean`, etiqueta `research open`):
 
 ## Siguiente paso
 
-1. Decidir g(11), g(12), g(13): o bien encontrar una configuración con espectro {2,…,n−1}, o bien probar que no
+1. (g(11) = 9 ya decidido en la segunda ronda.) Decidir g(12), g(13): o bien encontrar una configuración con espectro {2,…,n−1}, o bien probar que no
    existe. Planteamiento: p = (0,0), q = (1,0), radios² (1,u) en p y (1,v,w) en q; los demás puntos están entre las
    12 intersecciones; cada observador que no está en la recta pq nunca equidista de un par de espejos. Haría falta
    eliminación algebraica en (u,v,w) caso por caso (demasiados casos para hacerlo a ciegas; hay que podar).

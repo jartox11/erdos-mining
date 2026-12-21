@@ -2,7 +2,7 @@
 
   python revision_independiente_9.py lista members_ge1.txt members_ge0.txt
       Para cada n de la lista A1 da un FACTOR propio de cada n - 2^a - 2^b (a >= b >= 1) por division
-      entre primos (criba propia hasta 1,74e6): prueba de no representabilidad sin Miller-Rabin.
+      entre primos (criba propia hasta 3,2e6): prueba de no representabilidad sin Miller-Rabin.
       Deriva A (exponentes >= 0) por la definicion y la compara con members_ge0.txt.
   python revision_independiente_9.py ventana LO HI [M]
       Sin criba: todo impar n de [LO,HI) (solo multiplos de M si se da) se decide directamente.
@@ -49,8 +49,8 @@ def lista(f1, f0):
     A0 = [int(x) for x in open(f0).read().split()]
     assert A1 == sorted(set(A1)) and A0 == sorted(set(A0))
     assert all(n % 2 == 1 for n in A1)
-    PR = criba(1_740_000)
-    assert PR[-1] ** 2 > 3 * 10**12
+    PR = criba(3_200_000)
+    assert PR[-1] ** 2 > 10**13 >= A1[-1]
     cand = []                                   # (q, n)
     for n in A1:
         a = 1

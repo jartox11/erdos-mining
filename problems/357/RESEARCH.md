@@ -66,8 +66,11 @@ Huellas sha256 del código: `seg_chain_v1.c` bdd829cf…e262; `seg_chain.c` eaca
 | 13:06–13:14 | `seg_chain 31 83` | none, 22 084 071 987 |
 | 13:16–14:18 | `seg_chain_ref 30 81` (motor B; A en pausa con SIGSTOP) | **none, 18 263 820 402**; 1378 tareas idénticas a las de A |
 | 14:22–14:30 | `regress.sh` (171 ejecuciones: básicos en los casos publicados n = 3…27; cadena A/B en a(n) − 1 y a(n), n = 3…28) | todo coincide (`results/regress.txt`) |
-| 14:18– (con pausa 14:22–14:30) | `seg_chain_ref 31 83` (motor B) | en curso al cerrar esta nota; ≈16:00 |
-| después | `seg_chain 31 84`, `31 85`, … (motor A; `chain2.sh` sigue solo hasta n = 34) | en curso; registros `A_31_*.log` en la torre |
+| 14:18–15:36 (pausa 14:22–14:30) | `seg_chain_ref 31 83` (motor B) | **none, 22 084 071 987**; 1431 tareas idénticas a las de A |
+| 15:36–15:56 | `seg_chain 31 84` | none, 36 149 755 644 |
+| 15:56–16:21 | `seg_chain 31 85` | none, 57 479 954 859 |
+| 16:21–16:49 | `seg_chain 31 86` | **found**: 8 10 11 22 28 38 45 53 54 56 57 59 60 62 63 64 65 67 68 70 73 74 75 76 77 78 80 81 84 85 86 |
+| 16:52–19:17 | `nice -n 10 seg_chain_ref 31 85` (motor B; cadena parada, n = 32 abandonado sin registro) | **none, 57 479 954 859**; 1540 tareas idénticas a las de A |
 
 Portátil: `node seg_chain_js.mjs 30 81 20` se detuvo a los 15 min (≈7·10^5 nodos/s, habría tardado ≈7 h);
 las 45 tareas que terminó (6,7·10^8 nodos) coinciden una a una con el motor A (`results/C_30_81.partial.txt`).

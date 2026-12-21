@@ -1,4 +1,4 @@
-# Erdős Problem #357: new exact values — A364132(30) = 82, so f(80) = f(81) = 29 and f(82) = 30
+# Erdős Problem #357: new exact values — A364132(30) = 82 and A364132(31) = 86, so f(N) is known for all N ≤ 86
 
 *Computer-assisted result (exhaustive search with replayable logs and brute-force-checked witnesses).
 Status of the problem itself: still open. No claim is made about the asymptotic question.*
@@ -20,18 +20,21 @@ and the least N with f(N) ≥ k for k ≤ 28, as computational evidence.
 
 **New.**
 
-> **Theorem (computer-assisted).** A364132(30) = 82. Consequently f(80) = f(81) = 29 and f(82) = 30.
->
-> **Addendum (one engine so far).** No increasing 31-term sequence in {1, …, 83} has distinct segment
-> sums, so A364132(31) ≥ 84 and f(83) = 30.
+> **Theorem (computer-assisted).** A364132(30) = 82 and A364132(31) = 86.
+> Consequently f(80) = f(81) = 29, f(82) = f(83) = f(84) = f(85) = 30 and f(86) = 31.
 
 A witness for n = 30 (all 465 segment sums distinct, largest term 82):
 
     5 8 11 12 17 37 43 46 47 51 52 56 59 60 61 63 64 67 68 69 70 72 73 74 75 76 78 79 81 82
 
-The lower bound is the statement that **no increasing 30-term sequence in {1, …, 81} has distinct segment
-sums**; this is an exhaustive search (18 263 820 402 nodes), run by two independent programs that agree on
-the node count of every one of its 1378 subtasks.
+A witness for n = 31 (all 496 segment sums distinct, largest term 86):
+
+    8 10 11 22 28 38 45 53 54 56 57 59 60 62 63 64 65 67 68 70 73 74 75 76 77 78 80 81 84 85 86
+
+The lower bounds are the statements that **no increasing 30-term sequence in {1, …, 81}** and **no
+increasing 31-term sequence in {1, …, 85}** has distinct segment sums; these are exhaustive searches
+(18 263 820 402 and 57 479 954 859 nodes), each run by two independent programs that agree on the node count
+of every subtask (1378 and 1540 subtasks).
 
 ## 2. The search
 
@@ -100,9 +103,12 @@ starts with such a pair, so the task list covers everything independently of the
    | (30, 80) | none | 11 392 468 101 | A |
    | (30, 81) | **none** | **18 263 820 402** | A and B, identical counts on each of the 1378 tasks; C (JavaScript) on the 45 tasks it completed |
    | (30, 82) | found | — | A (witness above, brute-force checked) |
-   | (31, 83) | none | 22 084 071 987 | A only (an engine-B run is under way at the time of writing) |
+   | (31, 83) | **none** | **22 084 071 987** | A and B, identical counts on each of the 1431 tasks |
+   | (31, 84) | none | 36 149 755 644 | A |
+   | (31, 85) | **none** | **57 479 954 859** | A and B, identical counts on each of the 1540 tasks |
+   | (31, 86) | found | — | A (witness above, brute-force checked) |
 
-   (30, 80) is not needed (it follows from (30, 81)); it is listed because it was run.
+   (30, 80), (31, 83) and (31, 84) are not needed (they follow from (30, 81) and (31, 85)); they are listed because they were run.
 3. **The basic engines reproduce the published node counts exactly** (Frontier Atlas `RESULT.json`, engine
    `segsum.c`) on every "none" search listed there for n = 3, …, 27 (`results/regress.txt`): three data
    structures up to (25, 62) (1 655 411 905 nodes), `seg_fast` also (26, 66) and (27, 68) (8 443 190 723 nodes).
@@ -125,8 +131,8 @@ Limits, stated plainly.
 - This is an exhaustive computer search, not a formal proof, and no human has checked it.
 - The engines are independent *implementations* (bitsets / byte tables / JavaScript / Python) of the same
   rule. The rule itself rests on the short lemma of section 2 and on the cross-checks with the basic rule
-  (all n ≤ 28, and n = 29 through the published value). The deciding search (30, 81) was not repeated with
-  the basic rule; that would take roughly 5 × 10^11 nodes.
+  (all n ≤ 28, and n = 29 through the published value). The deciding searches (30, 81) and (31, 85) were not
+  repeated with the basic rule; that would take roughly 5 × 10^11 and 10^12 nodes.
 - A "none" log is trusted as the output of the program: the verifier checks completeness and consistency
   of the logs and their agreement between engines, not each node. Replaying is cheap (section 5).
 - In "found" runs the engines stop all threads at the first solution through a plain shared flag, so the
@@ -140,7 +146,8 @@ Limits, stated plainly.
     ./seg_chain 30 81       # RESULT none m 30 81 18263820402   (9 minutes on 12 threads of a Ryzen 7 5800X3D)
     ./seg_chain_ref 30 81   # the same total, about an hour
     ./seg_chain 30 82       # RESULT found m 30 82 ... : a 30-term sequence (possibly another one)
-    ./seg_chain 31 83       # RESULT none m 31 83 22084071987
+    ./seg_chain 31 85       # RESULT none m 31 85 57479954859   (25 minutes; seg_chain_ref: about 2.5 hours)
+    ./seg_chain 31 86       # RESULT found m 31 86 ... : a 31-term sequence
     python verify.py        # checks results/ : witnesses, coverage, agreement, regression, small cases, planted failures
 
 ## 6. References

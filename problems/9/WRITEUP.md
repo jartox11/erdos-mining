@@ -72,7 +72,7 @@ treated as prime. With chunks of 10^10 the segment starts are 0, multiples of 2^
 
 ## Results
 
-Run of 21 December 2026, 300 chunks of length 10^10 (`results/c_0.txt` … `c_299.txt`).
+Run of 21 December 2026, 300 chunks of length 10^10 (`results/c_0.txt` … `c_299.txt`; they are the first 300 files of `results13/`).
 
 | x | #A₁ ∩ [1, x) | #A ∩ [1, x) |
 |---|---|---|
@@ -104,7 +104,7 @@ Completeness above 10^12 was additionally tested with the sieve-free second meth
 (10^12, 3·10^12); all agree with `p9`. This is a spot check; the complete list above 10^12 rests on the
 program being right, which is what the checks and the two code reviews support.
 
-The computation continues towards 10^13.
+The computation was continued to 10^13: see the Addendum.
 
 ## Reproduce
 
@@ -121,3 +121,27 @@ One chunk takes about a minute on one core; any chunk can be rerun alone and com
 * Y. Ding, Y.-C. Sun, L. Zhao, arXiv:2607.05357 (2026).
 * OEIS A156695 and its b-file (G. Resta).
 * Erdős Problem a Day, working report on #9 (26 July 2026), erdosproblemaday.com/report/9.
+
+## Addendum (21 December 2026, evening): the complete list below 10^13
+
+The same program was run on all 1000 chunks of length 10^10 (`results13/c_0.txt` … `c_999.txt`; the first 300 are
+byte-identical to those of the 3·10^12 run). Lists: `members13_ge1.txt` (A₁) and `members13_ge0.txt` (A); their
+beginnings are the earlier lists.
+
+| x | #A₁ ∩ [1, x) | #A ∩ [1, x) |
+|---|---|---|
+| 3·10^12 | 508 | 450 |
+| 5·10^12 | 771 | 680 |
+| 10^13 | 1252 | 1116 |
+
+* Below 10^13 there are exactly 1252 elements of A₁ (1019 beyond the OEIS b-file) and 1116 elements of A.
+* Largest element found: 9997099291995. Every element above 5 is still divisible by 255 (1062 of the 1249 also
+  by 257), so the least term not divisible by 255 lies in (10^13, 275984581255575].
+* `python check9.py collect results13 10000000000000 10000000000 b156695.txt` prints: odd primes counted equal
+  π(x) − 1 at 10^10, 10^11, 10^12, 3·10^12 and 10^13 (346,065,536,838 = π(10^13) − 1); 1252 of 1252 members
+  re-proved; the 233 members below 10^12 identical to the OEIS b-file; `RESULT: ALL CHECKS PASSED`.
+* The sieve-free second method agrees with `p9` on 50 further windows of length 6000 in (3·10^12, 10^13)
+  (`windows13_checked.txt`: around every 25th new member and at 20 pseudo-random places).
+
+As before, completeness above 10^12 rests on the program, these checks and the code reviews; membership of
+every listed number is proved.

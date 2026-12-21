@@ -54,3 +54,20 @@ Lo que pase de 3·10^12 no forma parte de este resultado.
   me las dio ella; no las abrí (GitHub devolvía 429), solo comprobé el contraejemplo.
 - `p9.c` no se ha tocado (ni el comentario erróneo de la cota de Miller–Rabin); queda anotado en el WRITEUP.
 - `check9.py` añade π(3·10^12) a su tabla; nueva huella abajo.
+
+## Ampliación a 10^13 (21-12-2026, 18:34)
+
+- Terminaron los 1000 tramos; ya no queda nada mío corriendo en la torre.
+- Bajo 10^13: 1252 elementos con exponentes ≥ 1 y 1116 con exponentes ≥ 0; mayor: 9997099291995; todos los > 5 siguen
+  siendo múltiplos de 255 (el menor que no lo sea está en (10^13, 275984581255575]).
+- `check9.py collect` sobre los 1000 tramos (torre): TODO CORRECTO; primos = π − 1 en 10^10, 10^11, 10^12, 3·10^12 y
+  10^13; 1252/1252 re-demostrados; 233 idénticos a OEIS. 50 ventanas nuevas en (3·10^12, 10^13) con el segundo método:
+  coinciden. Los 300 primeros tramos son idénticos byte a byte a los del primer envío.
+- En el portátil solo comprobé que las listas nuevas empiezan por las antiguas y la igualdad de los 300 tramos; **no**
+  he repetido `collect` de 10^13 en el portátil.
+- `results/` (300 tramos, primer envío) se conserva; `results13/` tiene los 1000. Las listas del primer envío
+  (`members_ge1.txt`, `members_ge0.txt`) siguen en su sitio; las nuevas son `members13_*.txt`.
+- Segundo envío posible: `SUBMISSION-1e13.md` (nada enviado). Sin revisión adversarial nueva para la ampliación.
+- Huellas: `members13_ge1.txt` 51ef23142c0ef8026f094af037893491c18f78f3ef8ee291af6f8f122aaef623;
+  `members13_ge0.txt` 8742c2264bf2f223aa2470a6306cfd4ec812ba1da37dc4f66168c80e4c1ee556;
+  1000 tramos (tar.gz en la torre) 28252123c4ae31ca5b87b9a7ed1a20c285625ec7284795571487903c4b1195d9.

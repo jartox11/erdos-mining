@@ -125,8 +125,8 @@ PUBLISHED_BASIC = {(3, 3): 3, (4, 4): 3, (5, 6): 7, (6, 9): 29, (7, 11): 57, (8,
                    (26, 66): 5938503642, (27, 68): 8443190723}
 A364132 = [1, 2, 4, 5, 7, 10, 12, 13, 15, 18, 21, 24, 25, 29, 30, 33, 36, 38, 41, 47, 50, 52, 56, 60, 63, 67, 69, 75, 79]
 # what the write-up claims: (n, N, minimal number of distinct engines with complete agreeing logs)
-THEOREM_NONE = [(30, 81, 2), (31, 83, 1)]   # (31, 83): raise to 2 once the engine-B log is in results/
-THEOREM_WITNESS = [(30, 82)]
+THEOREM_NONE = [(30, 81, 2), (31, 83, 2), (31, 85, 2)]
+THEOREM_WITNESS = [(30, 82), (31, 86)]
 
 def main():
     rd = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")

@@ -83,9 +83,10 @@ tabla (5/21/45/233/391/508 y 2/17/39/206/343/450) reproducidos; 1117175145 = 255
   - **24 ventanas, 4 000 000 de impares en total, 0 miembros, y la lista tampoco tiene ninguno en ellas**:
     16 ventanas al azar de 4·10⁵ en (10¹², 3·10¹²), 4 de 2·10⁵ a caballo de fronteras de tramo (k·10¹⁰) y 4 a
     caballo de fronteras de segmento (k·10¹⁰ + j·2²⁶), que es donde fallaría un error de ventana o de relleno.
-  - En curso al cerrar este informe: cuatro tramos al azar de longitud 3·10⁹ restringidos a múltiplos de 255
-    (unos 5,9 millones de candidatos cada uno); la lista no tiene miembros en ellos. Aviso aparte si aparece
-    alguno.
+  - Cuatro tramos al azar de longitud 3·10⁹ restringidos a múltiplos de 255 (5 882 353 candidatos cada uno;
+    empiezan en 1511386429731, 2234573873839, 2490554995188 y 2499247562516): **0 miembros en los cuatro, como
+    en la lista**. (Restricción justificada solo empíricamente: todos los miembros hallados son múltiplos
+    de 255.)
 - *Controles de mi propio método:* [0, 3·10⁵) da {1, 3, 5}; [6·10⁶, 7·10⁶) da {6495105}; una ventana de
   2·10⁵ alrededor de 993678959415 da solo ese número.
 - Por debajo de 10¹² la completitud queda además fijada por OEIS (punto 3), y el código no distingue rangos.
@@ -100,3 +101,27 @@ idéntico a los 233 primeros números de `members_ge1.txt` (el último, 99367895
 - La completitud en (10¹², 3·10¹²) no queda certificada número a número: mis ventanas cubren una fracción
   ínfima. Lo que sostiene la lista es la corrección del programa, la igualdad exacta de los recuentos de
   primos y la coincidencia con OEIS en los 100 primeros tramos.
+
+## Adenda: ampliación a n < 10¹³ (`members13_ge1.txt`, `members13_ge0.txt`, `results13/`, `SUBMISSION-1e13.md`)
+
+**Veredicto: correcto.** Sin objeciones nuevas; `p9.c` no ha cambiado desde el commit del primer envío y el
+contraejemplo a la conjetura del 255 ya figura en `SUBMISSION-1e13.md`. Mi verificador es el mismo, con la
+criba propia ampliada a 3,2·10⁶ (> √10¹³); la primalidad determinista de 7 bases que uso vale hasta 3,4·10¹⁴.
+
+1. **Pertenencia, los 1252 (incluidos los 744 nuevos).** 1 055 345 restas n − 2^a − 2^b distintas mayores que 1,
+   **todas con divisor propio hallado por división; ninguna es prima.** La lista con exponentes ≥ 0 derivada por
+   la definición tiene 1116 números y es idéntica a `members13_ge0.txt` (666 nuevos). Los 508 y 450 primeros
+   coinciden con las listas ya enviadas. Recuentos de la tabla reproducidos (771/680 en 5·10¹², 1252/1116 en
+   10¹³); mayor elemento 9997099291995; 1249 de 1249 mayores que 5 son múltiplos de 255 y 1062 de 257.
+2. **Cobertura y primos.** 1000 archivos, ids 0..999, cada uno con su única línea `DONE i·10¹⁰ (i+1)·10¹⁰` al
+   final y sus `MEMBER` dentro del tramo; la unión de `MEMBER` es exactamente `members13_ge1.txt`; los 300
+   primeros archivos coinciden con los de `results/`. La suma de `primes=` es **346 065 536 838**, y mi recuento
+   propio (Lucy_Hedgehog, sin relación con su criba) da **π(10¹³) = 346 065 536 839**, igual al valor publicado.
+   Tramos sueltos al azar, con mi recuento: i = 490 (342216774), 565 (340567712), 597 (339923407) y 967 (334447261) coinciden
+   con el `primes=` del tramo.
+3. **Ventanas sin criba en (3·10¹², 10¹³):** 24 ventanas, 4 200 000 impares (18 al azar de 4·10⁵, 3 a caballo
+   de fronteras de tramo y 3 de fronteras de segmento): **0 miembros, y la lista tampoco tiene ninguno en
+   ellas.**
+
+Límites, como antes: no he compilado ni ejecutado `p9.c`, y la completitud no queda certificada número a
+número; descansa en el programa, en la igualdad exacta de los recuentos de primos y en las ventanas.

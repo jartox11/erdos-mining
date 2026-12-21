@@ -61,6 +61,7 @@ PASS regress.txt agrees with small_counts.json at (25, 62)
 PASS regress.txt agrees with small_counts.json at (26, 66)
 PASS witness n=29 in [1,79]: increasing, all 435 segment sums distinct
 PASS witness n=30 in [1,82]: increasing, all 465 segment sums distinct
+PASS witness n=31 in [1,86]: increasing, all 496 segment sums distinct
 PASS A_29_76.log (seg_chain): none at n=29, N=76: complete (1176 tasks), total consistent
 PASS A_29_76.log: sha256 matches the manifest
 PASS A_29_77.log (seg_chain): none at n=29, N=77: complete (1225 tasks), total consistent
@@ -73,13 +74,25 @@ PASS A_30_81.log (seg_chain): none at n=30, N=81: complete (1378 tasks), total c
 PASS A_30_81.log: sha256 matches the manifest
 PASS A_31_83.log (seg_chain): none at n=31, N=83: complete (1431 tasks), total consistent
 PASS A_31_83.log: sha256 matches the manifest
+PASS A_31_84.log (seg_chain): none at n=31, N=84: complete (1485 tasks), total consistent
+PASS A_31_84.log: sha256 matches the manifest
+PASS A_31_85.log (seg_chain): none at n=31, N=85: complete (1540 tasks), total consistent
+PASS A_31_85.log: sha256 matches the manifest
 PASS B_30_81.log (seg_chain_ref): none at n=30, N=81: complete (1378 tasks), total consistent
 PASS B_30_81.log: sha256 matches the manifest
+PASS B_31_83.log (seg_chain_ref): none at n=31, N=83: complete (1431 tasks), total consistent
+PASS B_31_83.log: sha256 matches the manifest
+PASS B_31_85.log (seg_chain_ref): none at n=31, N=85: complete (1540 tasks), total consistent
+PASS B_31_85.log: sha256 matches the manifest
 PASS n=30 N=81: A_30_81.log and B_30_81.log agree task by task (children_chain)
+PASS n=31 N=83: A_31_83.log and B_31_83.log agree task by task (children_chain)
+PASS n=31 N=85: A_31_85.log and B_31_85.log agree task by task (children_chain)
 PASS C_30_81.partial.txt (seg_chain_js, partial): 45 tasks of n=30, N=81 agree with the complete log
 PASS THEOREM: no 30-term sequence in [1,81]: verified complete logs from 2 engine(s) ['seg_chain', 'seg_chain_ref'] (required: 2), mutually consistent
-PASS THEOREM: no 31-term sequence in [1,83]: verified complete logs from 1 engine(s) ['seg_chain'] (required: 1), mutually consistent
+PASS THEOREM: no 31-term sequence in [1,83]: verified complete logs from 2 engine(s) ['seg_chain', 'seg_chain_ref'] (required: 2), mutually consistent
+PASS THEOREM: no 31-term sequence in [1,85]: verified complete logs from 2 engine(s) ['seg_chain', 'seg_chain_ref'] (required: 2), mutually consistent
 PASS THEOREM: a 30-term sequence in [1,82] with distinct segment sums is present and valid
+PASS THEOREM: a 31-term sequence in [1,86] with distinct segment sums is present and valid
 PASS planted: witness starting 1, 2, 3 is rejected
 PASS planted: witness with two terms swapped is rejected
 PASS planted: witness exceeding N is rejected

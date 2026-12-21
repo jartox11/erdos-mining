@@ -1,0 +1,6 @@
+n=6 graphs=156 parts=1 admissible_classes_total=43
+b=0 admissible_classes=1 labelled=1 maxedges=0 classes=1 witness=E??? M_k=0
+b=1 admissible_classes=3 labelled=120 maxedges=6 classes=2 witness=ECRW M_k=6
+b=2 admissible_classes=15 labelled=2487 maxedges=12 classes=1 witness=E]~o M_k=12
+b=3 admissible_classes=13 labelled=2796 maxedges=12 classes=1 witness=E]zw M_k=12
+b=4 admissible_classes=11 labelled=711 maxedges=15 classes=1 witness=E~~w M_k=15

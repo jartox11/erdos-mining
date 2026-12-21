@@ -1,0 +1,5 @@
+n=5 graphs=34 parts=1 admissible_classes_total=11
+b=0 admissible_classes=1 labelled=0 maxedges=0 classes=1 witness= M_k=0
+b=1 admissible_classes=2 labelled=0 maxedges=6 classes=1 witness= M_k=6
+b=2 admissible_classes=4 labelled=0 maxedges=8 classes=1 witness= M_k=8
+b=3 admissible_classes=4 labelled=0 maxedges=10 classes=1 witness= M_k=10

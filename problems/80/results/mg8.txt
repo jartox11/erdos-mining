@@ -1,0 +1,8 @@
+n=8 graphs=12346 parts=1 admissible_classes_total=2917
+b=0 admissible_classes=1 labelled=1 maxedges=0 classes=1 witness=G????? M_k=0
+b=1 admissible_classes=7 labelled=12936 maxedges=12 classes=1 witness=G?otYw M_k=12
+b=2 admissible_classes=227 labelled=3976293 maxedges=18 classes=2 witness=GEhf~w M_k=18
+b=3 admissible_classes=906 labelled=20469064 maxedges=21 classes=2 witness=GFzf~w M_k=21
+b=4 admissible_classes=1100 labelled=22668726 maxedges=24 classes=1 witness=G]~v~w M_k=24
+b=5 admissible_classes=520 labelled=8047040 maxedges=24 classes=1 witness=G]~vv{ M_k=24
+b=6 admissible_classes=156 labelled=814703 maxedges=28 classes=1 witness=G~~~~{ M_k=28

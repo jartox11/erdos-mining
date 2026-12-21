@@ -1,0 +1,9 @@
+n=9 graphs=274668 parts=1 admissible_classes_total=65249
+b=0 admissible_classes=1 labelled=0 maxedges=0 classes=1 witness= M_k=0
+b=1 admissible_classes=14 labelled=0 maxedges=18 classes=1 witness= M_k=18
+b=2 admissible_classes=1387 labelled=0 maxedges=21 classes=8 witness= M_k=21
+b=3 admissible_classes=13466 labelled=0 maxedges=27 classes=1 witness= M_k=27
+b=4 admissible_classes=25335 labelled=0 maxedges=28 classes=1 witness= M_k=28
+b=5 admissible_classes=18227 labelled=0 maxedges=30 classes=2 witness= M_k=30
+b=6 admissible_classes=5775 labelled=0 maxedges=32 classes=1 witness= M_k=32
+b=7 admissible_classes=1044 labelled=0 maxedges=36 classes=1 witness= M_k=36

@@ -1,0 +1,8 @@
+n=8 labelled graphs=268435456
+b=0 labelled=1 maxedges=0 labelled_extremal=1
+b=1 labelled=12936 maxedges=12 labelled_extremal=5040
+b=2 labelled=3976293 maxedges=18 labelled_extremal=6720
+b=3 labelled=20469064 maxedges=21 labelled_extremal=1960
+b=4 labelled=22668726 maxedges=24 labelled_extremal=105
+b=5 labelled=8047040 maxedges=24 labelled_extremal=2520
+b=6 labelled=814703 maxedges=28 labelled_extremal=1

@@ -1,0 +1,7 @@
+n=7 graphs=1044 parts=1 admissible_classes_total=263
+b=0 admissible_classes=1 labelled=0 maxedges=0 classes=1 witness= M_k=0
+b=1 admissible_classes=5 labelled=0 maxedges=9 classes=2 witness= M_k=9
+b=2 admissible_classes=50 labelled=0 maxedges=15 classes=1 witness= M_k=15
+b=3 admissible_classes=99 labelled=0 maxedges=16 classes=2 witness= M_k=16
+b=4 admissible_classes=74 labelled=0 maxedges=18 classes=1 witness= M_k=18
+b=5 admissible_classes=34 labelled=0 maxedges=21 classes=1 witness= M_k=21

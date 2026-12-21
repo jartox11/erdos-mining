@@ -1,0 +1,4 @@
+n=4 graphs=11 parts=1 admissible_classes_total=4
+b=0 admissible_classes=1 labelled=1 maxedges=0 classes=1 witness=C? M_k=0
+b=1 admissible_classes=1 labelled=4 maxedges=3 classes=1 witness=CT M_k=3
+b=2 admissible_classes=2 labelled=7 maxedges=6 classes=1 witness=C~ M_k=6

@@ -1,0 +1,7 @@
+n=7 labelled graphs=2097152
+b=0 labelled=1 maxedges=0 labelled_extremal=1
+b=1 labelled=1155 maxedges=9 labelled_extremal=735
+b=2 labelled=78956 maxedges=15 labelled_extremal=252
+b=3 labelled=193396 maxedges=16 labelled_extremal=1365
+b=4 labelled=118692 maxedges=18 labelled_extremal=105
+b=5 labelled=17725 maxedges=21 labelled_extremal=1

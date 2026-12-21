@@ -1,0 +1,3 @@
+n=3 labelled graphs=8
+b=0 labelled=1 maxedges=0 labelled_extremal=1
+b=1 labelled=1 maxedges=3 labelled_extremal=1

@@ -1,0 +1,5 @@
+n=5 labelled graphs=1024
+b=0 labelled=1 maxedges=0 labelled_extremal=1
+b=1 labelled=25 maxedges=6 labelled_extremal=15
+b=2 labelled=110 maxedges=8 labelled_extremal=15
+b=3 labelled=51 maxedges=10 labelled_extremal=1

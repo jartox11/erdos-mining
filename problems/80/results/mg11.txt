@@ -1,0 +1,11 @@
+n=11 graphs=1018997864 parts=120 admissible_classes_total=280531697
+b=0 admissible_classes=1 labelled=0 maxedges=0 classes=1 witness=J?????????? M_k=0
+b=1 admissible_classes=40 labelled=0 maxedges=21 classes=3 witness=J?qa`jEeaq? M_k=21
+b=2 admissible_classes=161633 labelled=0 maxedges=30 classes=3 witness=JCpVTqu\rZ? M_k=30
+b=3 admissible_classes=12195953 labelled=0 maxedges=36 classes=2 witness=J?zTbb~~v}? M_k=36
+b=4 admissible_classes=69685715 labelled=0 maxedges=40 classes=1 witness=J?~vfb~~v}? M_k=40
+b=5 admissible_classes=107294532 labelled=0 maxedges=42 classes=1 witness=JQyv~z{vz~? M_k=42
+b=6 admissible_classes=67318875 labelled=0 maxedges=45 classes=3 witness=JFzf~z{~~~? M_k=45
+b=7 admissible_classes=20403304 labelled=0 maxedges=48 classes=2 witness=JFz~v~}~~~? M_k=48
+b=8 admissible_classes=3196976 labelled=0 maxedges=50 classes=1 witness=J]~v~z~~v~_ M_k=50
+b=9 admissible_classes=274668 labelled=0 maxedges=55 classes=1 witness=J~~~~~~~~~_ M_k=55

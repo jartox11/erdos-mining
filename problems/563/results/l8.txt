@@ -1,0 +1,8 @@
+n=8 labelled graphs=268435456
+m=2 q=0 labelled_extremal=268435456
+m=3 q=0 labelled_extremal=268435456
+m=4 q=2 labelled_extremal=5040
+m=5 q=4 labelled_extremal=10150
+m=6 q=6 labelled_extremal=6305810
+m=7 q=10 labelled_extremal=1024380
+m=8 q=14 labelled_extremal=40116600

@@ -1,0 +1,6 @@
+n=6 labelled graphs=32768
+m=2 q=0 labelled_extremal=32768
+m=3 q=0 labelled_extremal=32768
+m=4 q=2 labelled_extremal=2120
+m=5 q=4 labelled_extremal=5390
+m=6 q=7 labelled_extremal=12870

@@ -1,0 +1,7 @@
+n=7 graphs=1044 labelled_total_hi=0 labelled_total_lo=2097152 aut=1
+m=2 q=0 classes=1044 witness=F???? labelled_extremal=2097152
+m=3 q=0 classes=1044 witness=F???? labelled_extremal=2097152
+m=4 q=2 classes=4 witness=FEhbo labelled_extremal=5040
+m=5 q=4 classes=16 witness=F?~v_ labelled_extremal=20230
+m=6 q=7 classes=8 witness=FCxv? labelled_extremal=11340
+m=7 q=10 classes=296 witness=F?Bvw labelled_extremal=705432

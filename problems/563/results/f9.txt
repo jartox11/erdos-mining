@@ -1,0 +1,8 @@
+n=9 graphs=274668
+m=3 q=0 classes=274668 witness=H??????
+m=4 q=2 classes=1 witness=HEhbtjK
+m=5 q=4 classes=1 witness=HEhbtjK
+m=6 q=6 classes=98 witness=H?rvdrw
+m=7 q=10 classes=16 witness=H?zVf_{
+m=8 q=14 classes=16 witness=H?zVf_{
+m=9 q=18 classes=34040 witness=H??FF~~

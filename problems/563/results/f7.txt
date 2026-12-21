@@ -1,0 +1,6 @@
+n=7 graphs=1044
+m=3 q=0 classes=1044 witness=F????
+m=4 q=2 classes=4 witness=FEhbo
+m=5 q=4 classes=16 witness=F?~v_
+m=6 q=7 classes=8 witness=FCxv?
+m=7 q=10 classes=296 witness=F?Bvw

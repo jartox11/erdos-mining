@@ -1,0 +1,9 @@
+n=9 graphs=274668 labelled_total_hi=0 labelled_total_lo=68719476736 aut=1
+m=2 q=0 classes=274668 witness=H?????? labelled_extremal=68719476736
+m=3 q=0 classes=274668 witness=H?????? labelled_extremal=68719476736
+m=4 q=2 classes=1 witness=HEhbtjK labelled_extremal=5040
+m=5 q=4 classes=1 witness=HEhbtjK labelled_extremal=5040
+m=6 q=6 classes=98 witness=H?rvdrw labelled_extremal=18835740
+m=7 q=10 classes=16 witness=H?zVf_{ labelled_extremal=1024380
+m=8 q=14 classes=16 witness=H?zVf_{ labelled_extremal=1024380
+m=9 q=18 classes=34040 witness=H??FF~~ labelled_extremal=9075135300

@@ -1,0 +1,4 @@
+n=4 graphs=11 labelled_total_hi=0 labelled_total_lo=64 aut=1
+m=2 q=0 classes=11 witness=C? labelled_extremal=64
+m=3 q=1 classes=3 witness=CQ labelled_extremal=18
+m=4 q=3 classes=3 witness=CF labelled_extremal=20

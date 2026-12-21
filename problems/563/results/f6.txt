@@ -1,0 +1,5 @@
+n=6 graphs=156
+m=3 q=0 classes=156 witness=E???
+m=4 q=2 classes=12 witness=EEh_
+m=5 q=4 classes=24 witness=E?~o
+m=6 q=7 classes=48 witness=E?rw

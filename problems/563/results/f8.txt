@@ -1,0 +1,7 @@
+n=8 graphs=12346
+m=3 q=0 classes=12346 witness=G?????
+m=4 q=2 classes=1 witness=GEhbtg
+m=5 q=4 classes=4 witness=G?~vf_
+m=6 q=6 classes=274 witness=G?rvfo
+m=7 q=10 classes=50 witness=G?zVf_
+m=8 q=14 classes=1646 witness=G?AF~{

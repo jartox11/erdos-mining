@@ -1,0 +1,2 @@
+n=3 graphs=4
+m=3 q=1 classes=2 witness=BO

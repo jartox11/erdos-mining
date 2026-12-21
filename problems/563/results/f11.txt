@@ -1,0 +1,10 @@
+n=11 graphs=509498932 labelled_total=0 parts=120 class_multiplier=2
+m=3 q=0 classes=1018997864 witness=J??????????
+m=4 q=1 classes=546356 witness=JCQddLwVEh?
+m=5 q=3 classes=320 witness=JCpdPxq|Ar?
+m=6 q=5 classes=56042 witness=J?qvDTwtR{?
+m=7 q=8 classes=165588 witness=J?`u^bo]d]?
+m=8 q=12 classes=79274 witness=J?`u^bomby?
+m=9 q=17 classes=7498 witness=J?`u^`{mVo?
+m=10 q=22 classes=7498 witness=J?`u^`{mVo?
+m=11 q=27 classes=212643256 witness=J????B~~~~_

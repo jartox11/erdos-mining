@@ -1,0 +1,6 @@
+n=6 graphs=156 labelled_total_hi=0 labelled_total_lo=32768 aut=1
+m=2 q=0 classes=156 witness=E??? labelled_extremal=32768
+m=3 q=0 classes=156 witness=E??? labelled_extremal=32768
+m=4 q=2 classes=12 witness=EEh_ labelled_extremal=2120
+m=5 q=4 classes=24 witness=E?~o labelled_extremal=5390
+m=6 q=7 classes=48 witness=E?rw labelled_extremal=12870

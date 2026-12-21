@@ -1,0 +1,8 @@
+n=8 graphs=12346 labelled_total_hi=0 labelled_total_lo=268435456 aut=1
+m=2 q=0 classes=12346 witness=G????? labelled_extremal=268435456
+m=3 q=0 classes=12346 witness=G????? labelled_extremal=268435456
+m=4 q=2 classes=1 witness=GEhbtg labelled_extremal=5040
+m=5 q=4 classes=4 witness=G?~vf_ labelled_extremal=10150
+m=6 q=6 classes=274 witness=G?rvfo labelled_extremal=6305810
+m=7 q=10 classes=50 witness=G?zVf_ labelled_extremal=1024380
+m=8 q=14 classes=1646 witness=G?AF~{ labelled_extremal=40116600

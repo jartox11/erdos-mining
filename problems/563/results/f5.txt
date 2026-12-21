@@ -1,0 +1,4 @@
+n=5 graphs=34
+m=3 q=1 classes=1 witness=DUW
+m=4 q=3 classes=1 witness=DUW
+m=5 q=5 classes=6 witness=DC{

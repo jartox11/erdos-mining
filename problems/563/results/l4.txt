@@ -1,0 +1,4 @@
+n=4 labelled graphs=64
+m=2 q=0 labelled_extremal=64
+m=3 q=1 labelled_extremal=18
+m=4 q=3 labelled_extremal=20

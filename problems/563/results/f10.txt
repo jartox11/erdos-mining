@@ -1,0 +1,9 @@
+n=10 graphs=12005168 labelled_total=0 parts=60 class_multiplier=1
+m=3 q=0 classes=12005168 witness=I????????
+m=4 q=1 classes=103706 witness=ICRffO{x_
+m=5 q=3 classes=1486 witness=ICdenP{[o
+m=6 q=5 classes=51316 witness=I?qu^`wn?
+m=7 q=9 classes=110 witness=I?qu^`wm_
+m=8 q=13 classes=212 witness=I?qu^`wm_
+m=9 q=17 classes=55412 witness=I?qc~`{z?
+m=10 q=22 classes=2717704 witness=I???Fr~~w

@@ -1,0 +1,6 @@
+10 108376 9617 22
+edges 28: 2
+edges 29: 1
+edges 30: 6
+edges 31: 12
+edges 35: 1

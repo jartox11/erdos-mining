@@ -1,0 +1,12 @@
+11 22849510 1728750 393
+edges 29: 2
+edges 30: 1
+edges 31: 2
+edges 32: 17
+edges 33: 15
+edges 34: 141
+edges 35: 201
+edges 36: 9
+edges 37: 3
+edges 38: 1
+edges 39: 1

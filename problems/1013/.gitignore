@@ -1,0 +1,6 @@
+exploratorio/
+*.drat
+*.cnf
+__pycache__/
+SUBMISSION.md
+CLAIM.md

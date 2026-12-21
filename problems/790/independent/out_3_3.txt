@@ -1,0 +1,6 @@
+verify790: Q(3,3)  threads=1 frontierDepth=- symmetry=true  node v22.23.2  start 2026-12-21T11:54:08.524Z
+atoms=3  k-subsets=1
+stats: {"nodes":2,"memoHits":0,"lp":2,"lpInfeas":0,"lpFeas":2,"lpBig":0,"quickFeas":1,"shrinks":0,"maxDepth":1,"closedNoBranch":0,"lpIters":5} memo=1
+counterexample x = [-3, -2, -1]   (atoms chosen: x0=x1+x2)
+brute-force recheck of counterexample in main thread: true
+VERDICT Q(3,3) = FALSE (explicit counterexample)   elapsed 0.0s

@@ -1,0 +1,7 @@
+verify790: Q(11,5)  threads=10 frontierDepth=2 symmetry=true  node v22.23.2  start 2026-12-21T11:32:45.139Z
+atoms=4125  k-subsets=462
+master: 56 nodes above the frontier, 1545 distinct frontier nodes at depth 2  (0.6s)
+progress: 1/1545 frontier nodes closed, nodes=112358 lp=3480461 (109.1s)
+progress: 2/1545 frontier nodes closed, nodes=323871 lp=10092077 (146.4s)
+progress: 6/1545 frontier nodes closed, nodes=947833 lp=29446123 (194.5s)
+progress: 10/1545 frontier nodes closed, nodes=1556751 lp=48299720 (230.8s)

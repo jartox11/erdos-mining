@@ -9,6 +9,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #600: e(n,r+1) − e(n,r) | Partial: the differences are unbounded (limsup = ∞; ≥ n^(1−ε) for infinitely many n) | [problems/600/WRITEUP.md](problems/600/WRITEUP.md) |
 | #653: distinct-distance counts R(x) | Partial: explicit upper bound g(n) ≤ n − k; exact values g(10) = 8, g(14) = 11, g(15) = 12 | [problems/653/WRITEUP.md](problems/653/WRITEUP.md), [WRITEUP-g11.md](problems/653/WRITEUP-g11.md) (g(11) = 9; see [ERRATA-g11.md](problems/653/ERRATA-g11.md)) |
 | #779: Deaconescu (P_n + p prime) | Partial: proved for every 2 ≤ n ≤ 600 with primality certificates (BLS N−1) | [problems/779/WRITEUP.md](problems/779/WRITEUP.md) |
+| #790: large sum-free subsets | Partial: l(n) = 5 for 11 ≤ n ≤ 16 (computer-assisted proof for n = 11, explicit example for n = 16) | [problems/790/WRITEUP.md](problems/790/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

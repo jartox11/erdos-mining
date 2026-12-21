@@ -1,0 +1,4 @@
+verify790: Q(4,3)  threads=1 frontierDepth=- symmetry=true  node v22.23.2  start 2026-12-21T11:54:14.626Z
+atoms=12  k-subsets=4
+stats: {"nodes":5,"memoHits":0,"lp":19,"lpInfeas":11,"lpFeas":8,"lpBig":0,"quickFeas":6,"shrinks":0,"maxDepth":2,"closedNoBranch":3,"lpIters":61} memo=4
+VERDICT Q(4,3) = TRUE (root closed: no counterexample exists)   elapsed 0.0s

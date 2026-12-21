@@ -1,0 +1,6 @@
+verify790: Q(10,5)  threads=1 frontierDepth=- symmetry=true  node v22.23.2  start 2026-12-21T11:54:39.766Z
+atoms=2460  k-subsets=252
+stats: {"nodes":7555,"memoHits":1194,"lp":358622,"lpInfeas":287644,"lpFeas":70978,"lpBig":0,"quickFeas":128138,"shrinks":0,"maxDepth":9,"closedNoBranch":4972,"lpIters":2042036} memo=7554
+counterexample x = [-3, -2, -1, 1, 2, 3, 4, 5, 6, 7]   (atoms chosen: x0=x1+x2 ; x1=x0+x3 ; x3=x2+x4 ; x5=x2+x6 ; x7=x2+x8 ; x9=x2+x5+x7 ; x6=x2+x7 ; x8=x2+x9 ; x4=x1+x6)
+brute-force recheck of counterexample in main thread: true
+VERDICT Q(10,5) = FALSE (explicit counterexample)   elapsed 27.1s

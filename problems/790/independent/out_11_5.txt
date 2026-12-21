@@ -1,0 +1,16 @@
+verify790: Q(11,5)  threads=10 frontierDepth=2 symmetry=true  node v22.23.2  start 2026-12-21T11:46:32.293Z
+atoms=4125  k-subsets=462
+master: 56 nodes above the frontier, 1037 distinct frontier nodes at depth 2  (14.1s)
+progress: 33/1037 frontier nodes closed, nodes=105657 memoHits=17845 lp=6308877 sharedMemo=130494 (74.2s)
+progress: 54/1037 frontier nodes closed, nodes=257066 memoHits=45719 lp=14981867 sharedMemo=278551 (134.3s)
+progress: 70/1037 frontier nodes closed, nodes=391484 memoHits=65160 lp=22920274 sharedMemo=413298 (194.3s)
+progress: 85/1037 frontier nodes closed, nodes=542163 memoHits=90030 lp=31619969 sharedMemo=557411 (254.3s)
+progress: 123/1037 frontier nodes closed, nodes=663992 memoHits=109909 lp=38612942 sharedMemo=688806 (314.3s)
+progress: 198/1037 frontier nodes closed, nodes=844601 memoHits=144016 lp=49347446 sharedMemo=866151 (374.4s)
+progress: 324/1037 frontier nodes closed, nodes=1090634 memoHits=183029 lp=62959493 sharedMemo=1101923 (434.4s)
+progress: 396/1037 frontier nodes closed, nodes=1349688 memoHits=231440 lp=76420258 sharedMemo=1376216 (494.4s)
+progress: 468/1037 frontier nodes closed, nodes=1596229 memoHits=274029 lp=90833511 sharedMemo=1615641 (554.4s)
+progress: 656/1037 frontier nodes closed, nodes=1824065 memoHits=318035 lp=103993944 sharedMemo=1842618 (614.5s)
+progress: 829/1037 frontier nodes closed, nodes=2050042 memoHits=356487 lp=116759704 sharedMemo=2067937 (674.6s)
+stats: {"nodes":2127301,"memoHits":370584,"lp":121105420,"lpInfeas":84090468,"lpFeas":37014952,"lpBig":0,"quickFeas":56991617,"shrinks":0,"maxDepth":10,"closedNoBranch":1464009,"lpIters":647041525} sharedMemo=2126208 localMemoPerWorker=[0,0,0,0,0,0,0,0,0,0]
+VERDICT Q(11,5) = TRUE (root closed: no counterexample exists)   elapsed 715.2s

@@ -3,9 +3,18 @@ problems/*
 !problems/475/
 !problems/600/
 !problems/653/
+!problems/779/
 **/SUBMISSION*.md
 **/CLAIM.md
 problems/475/results/*.log
 problems/600/NOTAS_84.md
 problems/653/code/out/
 TORRE.md
+VEREDICTOS.md
+# Sistema de minado (tablero, cola, reglas y datos): local
+TABLERO.md
+COLA.md
+SISTEMA.md
+tools/
+data/
+lean/

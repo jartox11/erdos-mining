@@ -12,6 +12,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #790: large sum-free subsets | Partial: l(n) = 5 for 11 ≤ n ≤ 16 (computer-assisted proof for n = 11, explicit example for n = 16) | [problems/790/WRITEUP.md](problems/790/WRITEUP.md) |
 | #657: isosceles-free sets, distinct distances | Partial: φ(n) ≥ n for all even n ≥ 6; φ(8) = 8 | [problems/657/WRITEUP.md](problems/657/WRITEUP.md) |
 | #1017: edges in triangles, exact tables | Partial: exact F(8,k) and F(9,k) | [problems/1017/WRITEUP.md](problems/1017/WRITEUP.md) |
+| #357: distinct consecutive sums | Partial: A364132(30) = 82 (f(80) = f(81) = 29, f(82) = 30) by exhaustive search with a new pruning rule | [problems/357/WRITEUP.md](problems/357/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

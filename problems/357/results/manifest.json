@@ -1,0 +1,83 @@
+{
+ "none_logs": [
+  {
+   "file": "A_29_76.log",
+   "engine": "seg_chain",
+   "n": 29,
+   "N": 76,
+   "nodes": 3533597438,
+   "sha256": "3414218b035445cae3c3e6fe56b8ddb48c12f23a10ffd2160e5804770eea9410"
+  },
+  {
+   "file": "A_29_77.log",
+   "engine": "seg_chain",
+   "n": 29,
+   "N": 77,
+   "nodes": 5671207018,
+   "sha256": "947b79c7fe3c7e1e7cd912eadd77a4614144fb83c2c6c8449e93d3063ec4a7cc"
+  },
+  {
+   "file": "A_29_78.log",
+   "engine": "seg_chain",
+   "n": 29,
+   "N": 78,
+   "nodes": 9432423566,
+   "sha256": "bb48ad0fa6ad2c59cc62c0d17d7a9fbfdcdcab89afa1084a651f7627ac40b12d"
+  },
+  {
+   "file": "A_30_80.log",
+   "engine": "seg_chain",
+   "n": 30,
+   "N": 80,
+   "nodes": 11392468101,
+   "sha256": "c9456a473b3ea381537e03c60d87a63748757fba8f39fd0dc12b554cd6138b33"
+  },
+  {
+   "file": "A_30_81.log",
+   "engine": "seg_chain",
+   "n": 30,
+   "N": 81,
+   "nodes": 18263820402,
+   "sha256": "1941e1b17cd17dfd4dc74f5f106b34750529d048e27e7401dff466b59a8a7ebe"
+  },
+  {
+   "file": "A_31_83.log",
+   "engine": "seg_chain",
+   "n": 31,
+   "N": 83,
+   "nodes": 22084071987,
+   "sha256": "60dc4201d9b12ed9530dd5b17ed987e6a7d0ce3684389c23be7b96065fddb195"
+  },
+  {
+   "file": "B_30_81.log",
+   "engine": "seg_chain_ref",
+   "n": 30,
+   "N": 81,
+   "nodes": 18263820402,
+   "sha256": "ecda7b1fd290866676a7d256f499913745fd03de2022a50de786a45bc99a8c7d"
+  }
+ ],
+ "found_logs": [
+  {
+   "file": "A_29_79.log",
+   "engine": "seg_chain",
+   "n": 29,
+   "N": 79,
+   "sha256": "d01570e0d4e11a960d7bcb5ca0a968026d823d9348df61698c75e1e68a89b986"
+  },
+  {
+   "file": "A_30_82.log",
+   "engine": "seg_chain",
+   "n": 30,
+   "N": 82,
+   "sha256": "c410c08cb32b9ff2e276e033975533b68b9373b8dd9438fd37e1a501386802c0"
+  }
+ ],
+ "partial_logs": [
+  {
+   "file": "C_30_81.partial.txt",
+   "n": 30,
+   "N": 81
+  }
+ ]
+}

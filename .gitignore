@@ -7,6 +7,7 @@ problems/*
 !problems/790/
 !problems/657/
 !problems/1017/
+!problems/357/
 **/SUBMISSION*.md
 **/CLAIM.md
 problems/475/results/*.log
@@ -23,3 +24,4 @@ data/
 lean/
 problems/657/RESEARCH.md
 problems/657/RESULTADO.md
+problems/357/RESULTADO.md

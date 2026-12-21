@@ -1,0 +1,172 @@
+seg_fast RESULT none m 3 3 3
+seg_tab RESULT none m 3 3 3
+seg_fwd RESULT none m 3 3 3
+seg_fast RESULT none m 4 4 3
+seg_tab RESULT none m 4 4 3
+seg_fwd RESULT none m 4 4 3
+seg_fast RESULT none m 5 6 7
+seg_tab RESULT none m 5 6 7
+seg_fwd RESULT none m 5 6 7
+seg_fast RESULT none m 6 9 29
+seg_tab RESULT none m 6 9 29
+seg_fwd RESULT none m 6 9 29
+seg_fast RESULT none m 7 11 57
+seg_tab RESULT none m 7 11 57
+seg_fwd RESULT none m 7 11 57
+seg_fast RESULT none m 8 12 50
+seg_tab RESULT none m 8 12 50
+seg_fwd RESULT none m 8 12 50
+seg_fast RESULT none m 9 14 90
+seg_tab RESULT none m 9 14 90
+seg_fwd RESULT none m 9 14 90
+seg_fast RESULT none m 10 17 330
+seg_tab RESULT none m 10 17 330
+seg_fwd RESULT none m 10 17 330
+seg_fast RESULT none m 11 20 1538
+seg_tab RESULT none m 11 20 1538
+seg_fwd RESULT none m 11 20 1538
+seg_fast RESULT none m 12 23 5358
+seg_tab RESULT none m 12 23 5358
+seg_fwd RESULT none m 12 23 5358
+seg_fast RESULT none m 13 24 4116
+seg_tab RESULT none m 13 24 4116
+seg_fwd RESULT none m 13 24 4116
+seg_fast RESULT none m 14 28 29063
+seg_tab RESULT none m 14 28 29063
+seg_fwd RESULT none m 14 28 29063
+seg_fast RESULT none m 15 29 21445
+seg_tab RESULT none m 15 29 21445
+seg_fwd RESULT none m 15 29 21445
+seg_fast RESULT none m 16 32 70558
+seg_tab RESULT none m 16 32 70558
+seg_fwd RESULT none m 16 32 70558
+seg_fast RESULT none m 17 35 204579
+seg_tab RESULT none m 17 35 204579
+seg_fwd RESULT none m 17 35 204579
+seg_fast RESULT none m 18 37 308642
+seg_tab RESULT none m 18 37 308642
+seg_fwd RESULT none m 18 37 308642
+seg_fast RESULT none m 19 40 895132
+seg_tab RESULT none m 19 40 895132
+seg_fwd RESULT none m 19 40 895132
+seg_fast RESULT none m 20 46 12851475
+seg_tab RESULT none m 20 46 12851475
+seg_fwd RESULT none m 20 46 12851475
+seg_fast RESULT none m 21 49 31641628
+seg_tab RESULT none m 21 49 31641628
+seg_fwd RESULT none m 21 49 31641628
+seg_fast RESULT none m 22 51 46355697
+seg_tab RESULT none m 22 51 46355697
+seg_fwd RESULT none m 22 51 46355697
+seg_fast RESULT none m 23 55 186084296
+seg_tab RESULT none m 23 55 186084296
+seg_fwd RESULT none m 23 55 186084296
+seg_fast RESULT none m 24 59 711795858
+seg_tab RESULT none m 24 59 711795858
+seg_fwd RESULT none m 24 59 711795858
+seg_fast RESULT none m 25 62 1655411905
+seg_tab RESULT none m 25 62 1655411905
+seg_fwd RESULT none m 25 62 1655411905
+seg_fast RESULT none m 26 66 5938503642
+seg_fast RESULT none m 27 68 8443190723
+seg_chain RESULT none m 3 3 3
+seg_chain_ref RESULT none m 3 3 3
+seg_chain RESULT found m 3 4 nodes>=5 : 1 2 4
+seg_chain_ref RESULT found m 3 4 nodes>=5 : 1 2 4
+seg_chain RESULT none m 4 4 3
+seg_chain_ref RESULT none m 4 4 3
+seg_chain RESULT found m 4 5 nodes>=6 : 1 2 4 5
+seg_chain_ref RESULT found m 4 5 nodes>=6 : 1 2 4 5
+seg_chain RESULT none m 5 6 7
+seg_chain_ref RESULT none m 5 6 7
+seg_chain RESULT found m 5 7 nodes>=15 : 1 3 5 6 7
+seg_chain_ref RESULT found m 5 7 nodes>=11 : 1 3 5 6 7
+seg_chain RESULT none m 6 9 27
+seg_chain_ref RESULT none m 6 9 27
+seg_chain RESULT found m 6 10 nodes>=11 : 1 2 4 5 8 10
+seg_chain_ref RESULT found m 6 10 nodes>=11 : 1 2 4 5 8 10
+seg_chain RESULT none m 7 11 49
+seg_chain_ref RESULT none m 7 11 49
+seg_chain RESULT found m 7 12 nodes>=25 : 1 2 5 9 10 11 12
+seg_chain_ref RESULT found m 7 12 nodes>=21 : 1 2 5 9 10 11 12
+seg_chain RESULT none m 8 12 46
+seg_chain_ref RESULT none m 8 12 46
+seg_chain RESULT found m 8 13 nodes>=39 : 1 2 5 9 10 11 12 13
+seg_chain_ref RESULT found m 8 13 nodes>=24 : 1 2 5 9 10 11 12 13
+seg_chain RESULT none m 9 14 78
+seg_chain_ref RESULT none m 9 14 78
+seg_chain RESULT found m 9 15 nodes>=23 : 1 2 5 9 10 11 12 13 15
+seg_chain_ref RESULT found m 9 15 nodes>=23 : 1 2 5 9 10 11 12 13 15
+seg_chain RESULT none m 10 17 216
+seg_chain_ref RESULT none m 10 17 216
+seg_chain RESULT found m 10 18 nodes>=287 : 3 5 9 10 11 12 13 15 16 18
+seg_chain_ref RESULT found m 10 18 nodes>=296 : 3 5 9 10 11 12 13 15 16 18
+seg_chain RESULT none m 11 20 611
+seg_chain_ref RESULT none m 11 20 611
+seg_chain RESULT found m 11 21 nodes>=873 : 4 7 12 13 14 15 16 17 18 20 21
+seg_chain_ref RESULT found m 11 21 nodes>=868 : 4 7 12 13 14 15 16 17 18 20 21
+seg_chain RESULT none m 12 23 1601
+seg_chain_ref RESULT none m 12 23 1601
+seg_chain RESULT found m 12 24 nodes>=438 : 1 2 11 15 16 17 18 19 20 21 22 24
+seg_chain_ref RESULT found m 12 24 nodes>=299 : 1 2 11 15 16 17 18 19 20 21 22 24
+seg_chain RESULT none m 13 24 1385
+seg_chain_ref RESULT none m 13 24 1385
+seg_chain RESULT found m 13 25 nodes>=240 : 1 2 11 15 16 17 18 19 20 21 22 24 25
+seg_chain_ref RESULT found m 13 25 nodes>=240 : 1 2 11 15 16 17 18 19 20 21 22 24 25
+seg_chain RESULT none m 14 28 5942
+seg_chain_ref RESULT none m 14 28 5942
+seg_chain RESULT found m 14 29 nodes>=140 : 1 2 4 9 17 18 20 21 22 23 24 25 28 29
+seg_chain_ref RESULT found m 14 29 nodes>=140 : 1 2 4 9 17 18 20 21 22 23 24 25 28 29
+seg_chain RESULT none m 15 29 4873
+seg_chain_ref RESULT none m 15 29 4873
+seg_chain RESULT found m 15 30 nodes>=183 : 1 2 4 11 16 19 21 22 23 24 25 26 28 29 30
+seg_chain_ref RESULT found m 15 30 nodes>=432 : 1 2 4 11 16 19 21 22 23 24 25 26 28 29 30
+seg_chain RESULT none m 16 32 11762
+seg_chain_ref RESULT none m 16 32 11762
+seg_chain RESULT found m 16 33 nodes>=6186 : 2 4 8 10 13 17 19 20 21 25 26 27 28 29 32 33
+seg_chain_ref RESULT found m 16 33 nodes>=6184 : 2 4 8 10 13 17 19 20 21 25 26 27 28 29 32 33
+seg_chain RESULT none m 17 35 26415
+seg_chain_ref RESULT none m 17 35 26415
+seg_chain RESULT found m 17 36 nodes>=39280 : 6 15 19 22 23 24 25 26 27 28 29 30 31 32 33 35 36
+seg_chain_ref RESULT found m 17 36 nodes>=39065 : 6 15 19 22 23 24 25 26 27 28 29 30 31 32 33 35 36
+seg_chain RESULT none m 18 37 36317
+seg_chain_ref RESULT none m 18 37 36317
+seg_chain RESULT found m 18 38 nodes>=27153 : 2 4 18 21 23 26 27 28 29 30 31 32 33 34 35 36 37 38
+seg_chain_ref RESULT found m 18 38 nodes>=25805 : 2 4 18 21 23 26 27 28 29 30 31 32 33 34 35 36 37 38
+seg_chain RESULT none m 19 40 82645
+seg_chain_ref RESULT none m 19 40 82645
+seg_chain RESULT found m 19 41 nodes>=41964 : 2 4 18 21 23 26 27 28 29 30 31 32 33 34 35 36 37 38 41
+seg_chain_ref RESULT found m 19 41 nodes>=52472 : 2 4 18 21 23 26 27 28 29 30 31 32 33 34 35 36 37 38 41
+seg_chain RESULT none m 20 46 892202
+seg_chain_ref RESULT none m 20 46 892202
+seg_chain RESULT found m 20 47 nodes>=641627 : 3 4 6 14 26 28 29 30 31 32 33 34 35 36 37 38 42 44 45 47
+seg_chain_ref RESULT found m 20 47 nodes>=590861 : 3 9 16 23 26 27 29 32 34 36 37 38 40 41 42 43 44 45 46 47
+seg_chain RESULT none m 21 49 1910852
+seg_chain_ref RESULT none m 21 49 1910852
+seg_chain RESULT found m 21 50 nodes>=437790 : 2 4 5 7 8 31 33 34 35 36 37 38 40 41 42 43 44 47 48 49 50
+seg_chain_ref RESULT found m 21 50 nodes>=296944 : 2 4 5 7 8 31 33 34 35 36 37 38 40 41 42 43 44 47 48 49 50
+seg_chain RESULT none m 22 51 2430128
+seg_chain_ref RESULT none m 22 51 2430128
+seg_chain RESULT found m 22 52 nodes>=1838867 : 2 4 24 29 31 34 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52
+seg_chain_ref RESULT found m 22 52 nodes>=2591644 : 2 4 24 29 31 34 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52
+seg_chain RESULT none m 23 55 9120605
+seg_chain_ref RESULT none m 23 55 9120605
+seg_chain RESULT found m 23 56 nodes>=296595 : 1 4 6 8 24 27 33 35 36 37 39 40 41 44 45 46 48 49 52 53 54 55 56
+seg_chain_ref RESULT found m 23 56 nodes>=337897 : 1 4 6 8 24 27 33 35 36 37 39 40 41 44 45 46 48 49 52 53 54 55 56
+seg_chain RESULT none m 24 59 33341497
+seg_chain_ref RESULT none m 24 59 33341497
+seg_chain RESULT found m 24 60 nodes>=6333579 : 1 6 12 15 30 31 36 37 40 41 42 43 44 46 47 49 50 53 54 55 56 58 59 60
+seg_chain_ref RESULT found m 24 60 nodes>=5320310 : 1 6 12 15 30 31 36 37 40 41 42 43 44 46 47 49 50 53 54 55 56 58 59 60
+seg_chain RESULT none m 25 62 71891379
+seg_chain_ref RESULT none m 25 62 71891379
+seg_chain RESULT found m 25 63 nodes>=26228634 : 2 4 8 10 13 33 34 41 42 43 44 45 47 48 49 51 52 53 54 55 57 59 61 62 63
+seg_chain_ref RESULT found m 25 63 nodes>=25918560 : 2 4 8 10 13 33 34 41 42 43 44 45 47 48 49 51 52 53 54 55 57 59 61 62 63
+seg_chain RESULT none m 26 66 253658369
+seg_chain_ref RESULT none m 26 66 253658369
+seg_chain RESULT found m 26 67 nodes>=3949550 : 1 2 4 5 14 22 35 39 42 44 49 50 51 52 53 54 55 56 58 59 61 63 64 65 66 67
+seg_chain_ref RESULT found m 26 67 nodes>=1943963 : 1 2 4 5 14 22 35 39 42 44 49 50 51 52 53 54 55 56 58 59 61 63 64 65 66 67
+seg_chain RESULT none m 27 68 310814063
+seg_chain RESULT found m 27 69 nodes>=368347020 : 7 14 15 19 24 33 37 38 39 41 44 49 50 51 53 54 56 59 60 62 63 64 65 66 67 68 69
+seg_chain RESULT none m 28 74 2891445637
+seg_chain RESULT found m 28 75 nodes>=417188190 : 2 3 4 6 11 25 38 40 41 47 52 54 56 57 58 60 61 62 64 66 67 68 69 70 71 72 73 75
+done 2026-12-21T14:30:32+01:00

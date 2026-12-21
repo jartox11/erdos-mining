@@ -1,0 +1,94 @@
+PASS python/basic: none at n=3, N=3; 3 nodes (published: 3)
+PASS python/basic: none at n=4, N=4; 3 nodes (published: 3)
+PASS python/basic: none at n=5, N=6; 7 nodes (published: 7)
+PASS python/basic: none at n=6, N=9; 29 nodes (published: 29)
+PASS python/basic: none at n=7, N=11; 57 nodes (published: 57)
+PASS python/basic: none at n=8, N=12; 50 nodes (published: 50)
+PASS python/basic: none at n=9, N=14; 90 nodes (published: 90)
+PASS python/basic: none at n=10, N=17; 330 nodes (published: 330)
+PASS python/basic: none at n=11, N=20; 1538 nodes (published: 1538)
+PASS python/basic: none at n=12, N=23; 5358 nodes (published: 5358)
+PASS python/basic: none at n=13, N=24; 4116 nodes (published: 4116)
+PASS python/basic: none at n=14, N=28; 29063 nodes (published: 29063)
+PASS python/basic: none at n=15, N=29; 21445 nodes (published: 21445)
+PASS python/basic: none at n=16, N=32; 70558 nodes (published: 70558)
+PASS python/basic: A364132(3) = 4
+PASS python/chain: A364132(3) = 4
+PASS python/basic: A364132(4) = 5
+PASS python/chain: A364132(4) = 5
+PASS python/basic: A364132(5) = 7
+PASS python/chain: A364132(5) = 7
+PASS python/basic: A364132(6) = 10
+PASS python/chain: A364132(6) = 10
+PASS python/basic: A364132(7) = 12
+PASS python/chain: A364132(7) = 12
+PASS python/basic: A364132(8) = 13
+PASS python/chain: A364132(8) = 13
+PASS python/basic: A364132(9) = 15
+PASS python/chain: A364132(9) = 15
+PASS python/basic: A364132(10) = 18
+PASS python/chain: A364132(10) = 18
+PASS python/basic: A364132(11) = 21
+PASS python/chain: A364132(11) = 21
+PASS python/basic: A364132(12) = 24
+PASS python/chain: A364132(12) = 24
+PASS python/basic: A364132(13) = 25
+PASS python/chain: A364132(13) = 25
+PASS python/basic: A364132(14) = 29
+PASS python/chain: A364132(14) = 29
+PASS python/basic: A364132(15) = 30
+PASS python/chain: A364132(15) = 30
+PASS python/basic: A364132(16) = 33
+PASS python/chain: A364132(16) = 33
+PASS python/chain: none at n=6, N=9; 27 nodes (C engines: 27)
+PASS python/chain: none at n=10, N=17; 216 nodes (C engines: 216)
+PASS python/chain: none at n=13, N=24; 1385 nodes (C engines: 1385)
+PASS python/chain: none at n=16, N=32; 11762 nodes (C engines: 11762)
+PASS python/chain: none at n=19, N=40; 82645 nodes (C engines: 82645)
+PASS regress.txt: basic engines give the published node counts on 25 'none' searches (71 runs, largest 8443190723 nodes)
+PASS regress.txt: chain engines find none at N = A364132(n) - 1 for 26 values of n; engines A and B give identical node counts on 24 of them (largest 253658369 nodes)
+PASS regress.txt: chain engines find a valid sequence at N = A364132(n) for 26 values of n
+PASS regress.txt agrees with small_counts.json at (6, 9)
+PASS regress.txt agrees with small_counts.json at (10, 17)
+PASS regress.txt agrees with small_counts.json at (13, 24)
+PASS regress.txt agrees with small_counts.json at (16, 32)
+PASS regress.txt agrees with small_counts.json at (19, 40)
+PASS regress.txt agrees with small_counts.json at (20, 46)
+PASS regress.txt agrees with small_counts.json at (22, 51)
+PASS regress.txt agrees with small_counts.json at (23, 55)
+PASS regress.txt agrees with small_counts.json at (24, 59)
+PASS regress.txt agrees with small_counts.json at (25, 62)
+PASS regress.txt agrees with small_counts.json at (26, 66)
+PASS witness n=29 in [1,79]: increasing, all 435 segment sums distinct
+PASS witness n=30 in [1,82]: increasing, all 465 segment sums distinct
+PASS A_29_76.log (seg_chain): none at n=29, N=76: complete (1176 tasks), total consistent
+PASS A_29_76.log: sha256 matches the manifest
+PASS A_29_77.log (seg_chain): none at n=29, N=77: complete (1225 tasks), total consistent
+PASS A_29_77.log: sha256 matches the manifest
+PASS A_29_78.log (seg_chain): none at n=29, N=78: complete (1275 tasks), total consistent
+PASS A_29_78.log: sha256 matches the manifest
+PASS A_30_80.log (seg_chain): none at n=30, N=80: complete (1326 tasks), total consistent
+PASS A_30_80.log: sha256 matches the manifest
+PASS A_30_81.log (seg_chain): none at n=30, N=81: complete (1378 tasks), total consistent
+PASS A_30_81.log: sha256 matches the manifest
+PASS A_31_83.log (seg_chain): none at n=31, N=83: complete (1431 tasks), total consistent
+PASS A_31_83.log: sha256 matches the manifest
+PASS B_30_81.log (seg_chain_ref): none at n=30, N=81: complete (1378 tasks), total consistent
+PASS B_30_81.log: sha256 matches the manifest
+PASS n=30 N=81: A_30_81.log and B_30_81.log agree task by task (children_chain)
+PASS C_30_81.partial.txt (seg_chain_js, partial): 45 tasks of n=30, N=81 agree with the complete log
+PASS THEOREM: no 30-term sequence in [1,81]: verified complete logs from 2 engine(s) ['seg_chain', 'seg_chain_ref'] (required: 2), mutually consistent
+PASS THEOREM: no 31-term sequence in [1,83]: verified complete logs from 1 engine(s) ['seg_chain'] (required: 1), mutually consistent
+PASS THEOREM: a 30-term sequence in [1,82] with distinct segment sums is present and valid
+PASS planted: witness starting 1, 2, 3 is rejected
+PASS planted: witness with two terms swapped is rejected
+PASS planted: witness exceeding N is rejected
+PASS planted: a log with a dropped task is rejected (task list differs from the recomputed frontier)
+PASS planted: a log with a changed node count is rejected (node total mismatch)
+PASS planted: a log with a task marked FOUND is rejected (a task is not 'none')
+PASS planted: a log with a duplicated task is rejected (duplicated task)
+PASS planted: a log with a missing RESULT line is rejected (incomplete log)
+PASS planted: a log with a second RESULT line is rejected (second RESULT line)
+PASS planted: a log with a truncated tail is rejected (incomplete log)
+
+ALL CHECKS PASSED

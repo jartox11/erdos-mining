@@ -6,6 +6,8 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | Problem | Result | Write-up |
 |---|---|---|
 | #475: distinct partial sums in F_p | Exhaustive check, no counterexample, for p = 37, 41, 43 (and all p ≤ 31) | [problems/475/WRITEUP.md](problems/475/WRITEUP.md) |
+| #600: e(n,r+1) − e(n,r) | Partial: the differences are unbounded (limsup = ∞; ≥ n^(1−ε) for infinitely many n) | [problems/600/WRITEUP.md](problems/600/WRITEUP.md) |
+| #653: distinct-distance counts R(x) | Partial: explicit upper bound g(n) ≤ n − k; exact values g(10) = 8, g(14) = 11, g(15) = 12 | [problems/653/WRITEUP.md](problems/653/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

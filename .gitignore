@@ -1,6 +1,10 @@
-# Only finished, submitted work is public. Work in progress stays local.
+# Only finished work is public. Work in progress stays local.
 problems/*
 !problems/475/
-problems/475/SUBMISSION.md
-problems/475/results/*.log
+!problems/600/
+!problems/653/
+**/SUBMISSION.md
 **/CLAIM.md
+problems/475/results/*.log
+problems/600/NOTAS_84.md
+problems/653/code/out/

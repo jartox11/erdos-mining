@@ -1,0 +1,14 @@
+k=13 n=12 tasks=63139 threads=12
+tasks 5008/63139 nodes 110502697 sols 0 t=17s
+tasks 10000/63139 nodes 128428041 sols 0 t=22s
+tasks 15008/63139 nodes 178900412 sols 0 t=35s
+tasks 20000/63139 nodes 203472669 sols 0 t=41s
+tasks 25008/63139 nodes 222119406 sols 0 t=46s
+tasks 30000/63139 nodes 240029617 sols 0 t=50s
+tasks 35008/63139 nodes 249628460 sols 0 t=53s
+tasks 40000/63139 nodes 258488826 sols 0 t=55s
+tasks 45008/63139 nodes 265493098 sols 0 t=57s
+tasks 50000/63139 nodes 268002884 sols 0 t=58s
+tasks 55008/63139 nodes 272561332 sols 0 t=60s
+tasks 60000/63139 nodes 275071857 sols 0 t=60s
+{"k":13,"n":12,"first_c":-1,"prefix":3,"tasks":63139,"done":63139,"nodes":"275465360","solutions":0,"nodes_by_first_c":{"0":"128822746","1":"76038385","2":"36380122","3":"17614734","4":"9151449","5":"4758633","6":"2699291"},"sols":[],"seconds":61.134,"node":"v22.23.2","cpus":24,"threads":12}

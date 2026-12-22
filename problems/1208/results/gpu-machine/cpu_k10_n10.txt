@@ -1,0 +1,3 @@
+RESULT k=10 n=10 first_c=-1 prefix=3 tasks=14058 done=14058 nodes=1437673 solutions=0 seconds=0.1
+nodes_by_first_c: 769764 408923 164558 68063 26365
+nodes_by_depth: 14058 235696 951723 235325 871 0 0 0

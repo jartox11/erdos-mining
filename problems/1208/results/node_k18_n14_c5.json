@@ -1,0 +1,18 @@
+{
+ "k": 18,
+ "n": 14,
+ "first_c": 5,
+ "prefix": 3,
+ "tasks": 36650,
+ "done": 36650,
+ "nodes": "63698716112",
+ "solutions": 0,
+ "nodes_by_first_c": {
+  "5": "63698716112"
+ },
+ "sols": [],
+ "seconds": 10013.289,
+ "node": "v22.23.2",
+ "cpus": 24,
+ "threads": 20
+}

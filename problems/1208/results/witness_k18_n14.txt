@@ -1,0 +1,16 @@
+# 14 points of the 18 x 18 grid (rows and columns 0..17) with 91 distinct distances.
+# One of the 234 solutions printed in results/gpu-machine/gpu_k18_n14_c0.txt. Format: row column
+0 0
+0 2
+0 6
+0 17
+1 0
+1 7
+9 2
+10 6
+10 14
+13 14
+14 0
+16 12
+16 17
+17 9

@@ -20,6 +20,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #563: density Ramsey for subsets | Partial: exact q(n,m) and F(n,α) for n = 8..11 | [problems/563/WRITEUP.md](problems/563/WRITEUP.md) |
 | #80: edges in at most k triangles | Partial: row n = 11 of M_k(n); new values M_2(11) = 30, M_3(11) = 36 | [problems/80/WRITEUP.md](problems/80/WRITEUP.md) |
 | #9: odd numbers not p + 2^k + 2^l | Partial: complete list below 3·10^12 (508 terms of A156695, 275 new; 450 with exponents ≥ 0) | [problems/9/WRITEUP.md](problems/9/WRITEUP.md) |
+| #1208: distinct distances (lattice case) | Partial: no 15 points of the 18 × 18 grid have distinct distances; A271490(18) = 14, A193838(15) ≥ 19 | [problems/1208/WRITEUP.md](problems/1208/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

@@ -1,0 +1,3 @@
+RESULT k=10 n=10 first_c=-1 prefix=4 tasks=235696 done=235696 nodes=1423615 solutions=0 unverified=0 seconds=0.3 launches=4 threads=16384
+nodes_by_depth: 235696 951723 235325 871 0 0 0
+cpu_prefix_nodes_by_depth: 5 390 14058 235696

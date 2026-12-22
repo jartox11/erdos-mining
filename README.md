@@ -36,6 +36,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #626: girth against chromatic number | Partial: better constants on both sides of g_k(n)/log n for every k ≥ 4 | [problems/626/WRITEUP.md](problems/626/WRITEUP.md) |
 | #65: harmonic sum of cycle lengths | Partial: a = 3 for n ≤ 55 and a = 2 for n ≤ 72, with uniqueness | [problems/65/WRITEUP.md](problems/65/WRITEUP.md) |
 | #256: products of 1 − z^a on the unit circle | Partial: exact f(2), f(3), f(4), f(5), with unique minimisers | [problems/256/WRITEUP.md](problems/256/WRITEUP.md) |
+| #854: gaps between integers coprime to a primorial | Partial: every even number up to 2p_{k−1} is a gap, for all k ≥ 3 except k = 6 and 8 | [problems/854/WRITEUP.md](problems/854/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

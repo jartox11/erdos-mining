@@ -33,6 +33,8 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #1207: isosceles-free subsets | Partial: polynomial bounds in the dimension d; P_d(d^c) stays bounded | [problems/1207/WRITEUP.md](problems/1207/WRITEUP.md) |
 | #1157: Brown–Erdős–Sós function | Partial: exact value for all n when k > (r−1)s | [problems/1157/WRITEUP.md](problems/1157/WRITEUP.md) |
 | #176: sums along k-term progressions | Partial: lower bounds for N(k,l) uniform in l | [problems/176/WRITEUP.md](problems/176/WRITEUP.md) |
+| #626: girth against chromatic number | Partial: better constants on both sides of g_k(n)/log n for every k ≥ 4 | [problems/626/WRITEUP.md](problems/626/WRITEUP.md) |
+| #65: harmonic sum of cycle lengths | Partial: a = 3 for n ≤ 55 and a = 2 for n ≤ 72, with uniqueness | [problems/65/WRITEUP.md](problems/65/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

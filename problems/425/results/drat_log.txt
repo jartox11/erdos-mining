@@ -1,0 +1,11 @@
+# CaDiCaL 3.1.1 (DRAT) + drat-trim, CNFs written by check.py --cnf
+F3_36_le_17 cnf_sha256=e8d42f8f1f617f6d17546bc758ae70742b0b834655b3ae6ab5b5c416be53c195 cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=2564552 | 2 s
+F3_39_le_18 cnf_sha256=7eacc1b531df03701ae2d2b709e74a9a5abe59c38c6aa869bc409ec45666343f cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=2824191 | 3 s
+F3_42_le_20 cnf_sha256=a279fda72e7d1e783370bc6788846781974715e00c16903b4ca66bcea9e93a27 cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=4345540 | 4 s
+F3_46_le_21 cnf_sha256=38a4ea8606192811e563c72706469e51e26723853365776ca559f1b4e79b59d5 cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=13498830 | 19 s
+F3_48_le_22 cnf_sha256=0ee8dea1f85409e0eb6c513ea4492b10094db4f6ef7df807b9f7f8cc4dbf8151 cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=23029970 | 30 s
+F3_52_le_23 cnf_sha256=d2309ecee394498136d23cd90b855a4ddd49b56f3a108cdb27187c1f49b101bb cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=76677585 | 129 s
+F3_54_le_24 cnf_sha256=b418145c62cbd2d5384967e6ac5ceb921d0334ce8c25c2115e9b78112466dc6d cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=101379395 | 126 s
+F3_58_le_25 cnf_sha256=dd15f48c046f0d0786dadb41328f5ff01adaa8cafc66dcf2a690ca017b481255 cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=393261327 | 551 s
+F3_60_le_26 cnf_sha256=62d0b04b8216b99676204fe85db16f4edb5ae694f42e75ba1a01f62ac2c557a7 cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=457635796 | 210 s
+F3_66_le_27 cnf_sha256=69b3492cf1ef077522c4bcc1fe5caf9f9026eb67daa2c671347e4798120eae61 cadical: s UNSATISFIABLE | drat-trim: s VERIFIED | drat_bytes=2144129874 | 1447 s

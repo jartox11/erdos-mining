@@ -1,0 +1,58 @@
+ok   K2 v C5 absent from P37 (common neighbourhoods)
+ok   control: K2 v C5 found in K7 and in the complement of 5 disjoint K8
+ok   graph6 = Paley 37
+ok   D~{ absent from both colours on 37 vertices
+ok     control: D~{ found in K_5
+ok   graph6 = Paley 37
+ok   FUZ~w absent from both colours on 37 vertices
+ok     control: FUZ~w found in K_7
+ok   GEnbv{ absent from both colours on 34 vertices
+ok     control: GEnbv{ found in K_8
+ok   graph6 = circulant 33
+ok   H?z^dx| absent from both colours on 33 vertices
+ok     control: H?z^dx| found in K_9
+ok   graph6 = circulant 33
+ok   HCRdrv~ absent from both colours on 33 vertices
+ok     control: HCRdrv~ found in K_9
+ok   graph6 = Paley 37
+ok   HCp`f~~ absent from both colours on 37 vertices
+ok     control: HCp`f~~ found in K_9
+ok   graph6 = circulant 33
+ok   HCpdrn~ absent from both colours on 33 vertices
+ok     control: HCpdrn~ found in K_9
+ok   graph6 = circulant 33
+ok   HCrbdv~ absent from both colours on 33 vertices
+ok     control: HCrbdv~ found in K_9
+ok   graph6 = circulant 33
+ok   HCqjbf~ absent from both colours on 33 vertices
+ok     control: HCqjbf~ found in K_9
+ok   graph6 = circulant 33
+ok   HCZVZyv absent from both colours on 33 vertices
+ok     control: HCZVZyv found in K_9
+ok   graph6 = circulant 33
+ok   HCxvey| absent from both colours on 33 vertices
+ok     control: HCxvey| found in K_9
+ok   graph6 = circulant 33
+ok   HCvdrvm absent from both colours on 33 vertices
+ok     control: HCvdrvm found in K_9
+ok   graph6 = circulant 33
+ok   HEjbutn absent from both colours on 33 vertices
+ok     control: HEjbutn found in K_9
+ok   graph6 = circulant 33
+ok   HEhuttv absent from both colours on 33 vertices
+ok     control: HEhuttv found in K_9
+ok   graph6 = circulant 33
+ok   HQjRexz absent from both colours on 33 vertices
+ok     control: HQjRexz found in K_9
+ok   graph6 = circulant 33
+ok   HQyurzU absent from both colours on 33 vertices
+ok     control: HQyurzU found in K_9
+ok   graph6 = circulant 33
+ok   GEnbv{ absent from both colours on 33 vertices
+ok     control: GEnbv{ found in K_8
+ok   graph6 = circulant 33
+ok   HCp`f~~ absent from both colours on 33 vertices
+ok     control: HCp`f~~ found in K_9
+ok   K1 v Moser absent from 4 x K7 and its complement
+ok   coverage: K5 and K2vC5 on 37, K1vF12 on 34, 13 of the 21 graphs of order 9 on >= 33
+ALL OK

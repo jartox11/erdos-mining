@@ -1,0 +1,57 @@
+A. edge-5-critical graphs on n <= 8 vertices
+   n=5: 1 graphs of minimum degree >= 4, critical: [['K5']]
+   n=6: 4 graphs of minimum degree >= 4, critical: []
+   n=7: 29 graphs of minimum degree >= 4, critical: [['K2vC5']]
+   n=8: 424 graphs of minimum degree >= 4, critical: [['K1vF12'], ['K1vMoser']]
+   K1vF12 is a cone over an edge-4-critical graph F12 with edges [(0, 3), (0, 4), (0, 5), (1, 3), (1, 5), (1, 6), (2, 4), (2, 5), (2, 6), (3, 4), (3, 6), (4, 6)]
+B. order 9
+   21 pairwise non-isomorphic edge-5-critical graphs (completeness: nauty geng, not re-proved here)
+C. witnesses
+   D~{: no monochromatic copy in a colouring of K_37
+   FUZ~w: no monochromatic copy in a colouring of K_37
+   GEnbv{: no monochromatic copy in a colouring of K_34
+   H?z^dx|: no monochromatic copy in a colouring of K_33
+   HCRdrv~: no monochromatic copy in a colouring of K_33
+   HCp`f~~: no monochromatic copy in a colouring of K_37
+   HCpdrn~: no monochromatic copy in a colouring of K_33
+   HCrbdv~: no monochromatic copy in a colouring of K_33
+   HCqjbf~: no monochromatic copy in a colouring of K_33
+   HCZVZyv: no monochromatic copy in a colouring of K_33
+   HCxvey|: no monochromatic copy in a colouring of K_33
+   HCvdrvm: no monochromatic copy in a colouring of K_33
+   HEjbutn: no monochromatic copy in a colouring of K_33
+   HEhuttv: no monochromatic copy in a colouring of K_33
+   HQjRexz: no monochromatic copy in a colouring of K_33
+   HQyurzU: no monochromatic copy in a colouring of K_33
+   GEnbv{: no monochromatic copy in a colouring of K_33
+   HCp`f~~: no monochromatic copy in a colouring of K_33
+   order-9 critical graphs contained in the K_33 circulant colouring: HCXney| HCvdr\z HEnbvJY HQhTUh} HQhTVh] HQjdqzu HQjUjqm HQyurji
+D. lower bounds R(H) >= 
+   K5         order 5 edges 10: 38
+   K2vC5      order 7 edges 16: 38
+   K1vF12     order 8 edges 19: 35
+   K1vMoser   order 8 edges 18: 29
+   H?z^dx|    order 9 edges 22: 34
+   HCRdrv~    order 9 edges 22: 34
+   HCp`f~~    order 9 edges 22: 38
+   HCpdrn~    order 9 edges 22: 34
+   HCrbdv~    order 9 edges 22: 34
+   HCqjbf~    order 9 edges 21: 34
+   HCZVZyv    order 9 edges 22: 34
+   HCXney|    order 9 edges 21: 33
+   HCxvey|    order 9 edges 22: 34
+   HCvdrvm    order 9 edges 22: 34
+   HCvdr\z    order 9 edges 22: 33
+   HEjbutn    order 9 edges 22: 34
+   HEhuttv    order 9 edges 22: 34
+   HEnbvJY    order 9 edges 21: 33
+   HQhTUh}    order 9 edges 19: 33
+   HQhTVh]    order 9 edges 19: 33
+   HQjdqzu    order 9 edges 21: 33
+   HQjRexz    order 9 edges 21: 34
+   HQjUjqm    order 9 edges 20: 33
+   HQyurji    order 9 edges 21: 33
+   HQyurzU    order 9 edges 22: 34
+=> R(G) >= 29 for every G with chromatic number 5; R(G) >= 33 if G does not contain K1 v (Moser spindle)
+=> R(G) >= 34 unless G contains K1 v Moser or one of 8 graphs of order 9: HCXney| HCvdr\z HEnbvJY HQhTUh} HQhTVh] HQjdqzu HQjUjqm HQyurji
+ALL CHECKS PASSED

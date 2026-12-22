@@ -1,0 +1,31 @@
+A. closed form = definition in 59400 cases
+C. construction checked on all k-subsets in 142 cases
+D. proof run as an algorithm on 60000 random r-graphs with one edge too many
+B. exhaustive: least number of vertices of an admissible r-graph with e edges
+   r=2 s=2 k=3: ex(n) confirmed for 3 <= n <= 12; (e, vertices): [(2, 4), (3, 6), (4, 8), (5, 10), (6, 12)]
+   r=2 s=3 k=4: ex(n) confirmed for 4 <= n <= 9; (e, vertices): [(3, 5), (4, 6), (5, 8), (6, 9)]
+   r=2 s=3 k=5: ex(n) confirmed for 5 <= n <= 12; (e, vertices): [(3, 6), (4, 8), (5, 10), (6, 12)]
+   r=2 s=4 k=5: ex(n) confirmed for 5 <= n <= 8; (e, vertices): [(4, 6), (5, 7), (6, 8)]
+   r=2 s=4 k=6: ex(n) confirmed for 6 <= n <= 11; (e, vertices): [(4, 7), (5, 9), (6, 11)]
+   r=2 s=4 k=7: ex(n) confirmed for 7 <= n <= 12; (e, vertices): [(4, 8), (5, 10), (6, 12)]
+   r=2 s=5 k=6: ex(n) confirmed for 6 <= n <= 9; (e, vertices): [(5, 7), (6, 8), (7, 9)]
+   r=2 s=5 k=7: ex(n) confirmed for 7 <= n <= 11; (e, vertices): [(5, 8), (6, 9), (7, 11)]
+   r=2 s=5 k=8: ex(n) confirmed for 8 <= n <= 13; (e, vertices): [(5, 9), (6, 11), (7, 13)]
+   r=2 s=5 k=9: ex(n) confirmed for 9 <= n <= 14; (e, vertices): [(5, 10), (6, 12), (7, 14)]
+   r=3 s=2 k=5: ex(n) confirmed for 5 <= n <= 18; (e, vertices): [(2, 6), (3, 9), (4, 12), (5, 15), (6, 18)]
+   r=3 s=3 k=7: ex(n) confirmed for 7 <= n <= 15; (e, vertices): [(3, 8), (4, 10), (5, 13), (6, 15)]
+   r=3 s=3 k=8: ex(n) confirmed for 8 <= n <= 18; (e, vertices): [(3, 9), (4, 12), (5, 15), (6, 18)]
+   r=3 s=4 k=9: ex(n) confirmed for 9 <= n <= 14; (e, vertices): [(4, 10), (5, 12), (6, 14)]
+   r=3 s=4 k=10: ex(n) confirmed for 10 <= n <= 17; (e, vertices): [(4, 11), (5, 14), (6, 17)]
+   r=3 s=4 k=11: ex(n) confirmed for 11 <= n <= 18; (e, vertices): [(4, 12), (5, 15), (6, 18)]
+   r=3 s=5 k=11: ex(n) confirmed for 11 <= n <= 14; (e, vertices): [(5, 12), (6, 14)]
+   r=3 s=5 k=12: ex(n) confirmed for 12 <= n <= 15; (e, vertices): [(5, 13), (6, 15)]
+   r=3 s=5 k=13: ex(n) confirmed for 13 <= n <= 17; (e, vertices): [(5, 14), (6, 17)]
+   r=3 s=5 k=14: ex(n) confirmed for 14 <= n <= 18; (e, vertices): [(5, 15), (6, 18)]
+   r=4 s=2 k=7: ex(n) confirmed for 7 <= n <= 20; (e, vertices): [(2, 8), (3, 12), (4, 16), (5, 20)]
+   r=4 s=3 k=10: ex(n) confirmed for 10 <= n <= 18; (e, vertices): [(3, 11), (4, 14), (5, 18)]
+   r=4 s=3 k=11: ex(n) confirmed for 11 <= n <= 20; (e, vertices): [(3, 12), (4, 16), (5, 20)]
+   r=4 s=4 k=13: ex(n) confirmed for 13 <= n <= 17; (e, vertices): [(4, 14), (5, 17)]
+   r=4 s=4 k=14: ex(n) confirmed for 14 <= n <= 19; (e, vertices): [(4, 15), (5, 19)]
+   r=4 s=4 k=15: ex(n) confirmed for 15 <= n <= 20; (e, vertices): [(4, 16), (5, 20)]
+ALL CHECKS PASSED

@@ -29,6 +29,10 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #201: progression-free subsets of N integers | Partial: bounds and exact values of G_k(N) for N < k² | [problems/201/WRITEUP.md](problems/201/WRITEUP.md) |
 | #555: multicolour Ramsey numbers of even cycles | Partial: general lower bounds for R_k(C_2m) | [problems/555/WRITEUP.md](problems/555/WRITEUP.md) |
 | #530: Sidon subsets of N reals | Partial (computer-assisted): ℓ(N) = 6 for 18 ≤ N ≤ 25 | [problems/530/WRITEUP.md](problems/530/WRITEUP.md) |
+| #560: size Ramsey number of K_{n,n} | Partial: lower bound (1/e² − o(1))·n²2ⁿ, and > n²2ⁿ/11 for every n | [problems/560/WRITEUP.md](problems/560/WRITEUP.md) |
+| #1207: isosceles-free subsets | Partial: polynomial bounds in the dimension d; P_d(d^c) stays bounded | [problems/1207/WRITEUP.md](problems/1207/WRITEUP.md) |
+| #1157: Brown–Erdős–Sós function | Partial: exact value for all n when k > (r−1)s | [problems/1157/WRITEUP.md](problems/1157/WRITEUP.md) |
+| #176: sums along k-term progressions | Partial: lower bounds for N(k,l) uniform in l | [problems/176/WRITEUP.md](problems/176/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

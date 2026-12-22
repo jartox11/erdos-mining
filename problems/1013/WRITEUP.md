@@ -135,7 +135,10 @@ know whether it is one of his, and smaller graphs, on 40 vertices, are known).
 | `verify43.py` | independent check of `G43` and CNF for its 5-colourability |
 | `test_mkcnf.py` | control: the cardinality encoding and the independent-set enumeration of `mkcnf.py` against brute force |
 | `colcount.c` | exhaustive colouring counter (second check that `G43` has no 5-colouring) |
-| `data/` | the House of Graphs lists used, and Goedgebeur's `(6, 40)`-graph |
+| `get_data.py` | downloads the 80-graph list from House of Graphs into `data/` and checks its SHA-256 (the list is not ours, so it is not copied here) |
+
+**Get the graph list first:** `python get_data.py` (writes `data/tf_graphs_22v_5chrom.g6`; direct link:
+https://houseofgraphs.org/data/kchromatic/5chromatic/tf_graphs_22v_5chrom.g6).
 
 **Verify the shipped certificates** (no search involved): for `NN = 00..79`, with `H` the line `NN` (0-based) of
 `data/tf_graphs_22v_5chrom.g6`,

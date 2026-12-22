@@ -1,0 +1,13 @@
+stored colouring: 22 vertices, 4 colours, no monochromatic C_8 (419097 search nodes)
+Theorem 2, k=3, m=5: 19 vertices, 3 colours, no monochromatic C_10 (15236622 search nodes)
+Theorem 2, k=4, m=4: 22 vertices, 4 colours, no monochromatic C_8 (419097 search nodes)
+Theorem 2(b), k=5, m=4: 27 vertices, 5 colours, no monochromatic C_8 (731584 search nodes)
+Theorem 1, k=3, m=3: 10 vertices, 3 colours, no monochromatic C_6 (695 search nodes)
+Theorem 1, k=3, m=4: 14 vertices, 3 colours, no monochromatic C_8 (22176 search nodes)
+Theorem 1, k=4, m=3: 14 vertices, 4 colours, no monochromatic C_6 (2423 search nodes)
+Theorem 1, k=4, m=4: 20 vertices, 4 colours, no monochromatic C_8 (155946 search nodes)
+Theorem 1, k=5, m=3: 18 vertices, 5 colours, no monochromatic C_6 (6075 search nodes)
+Theorem 1, k=5, m=4: 26 vertices, 5 colours, no monochromatic C_8 (613749 search nodes)
+Theorem 1, k=6, m=3: 22 vertices, 6 colours, no monochromatic C_6 (12643 search nodes)
+controls passed
+ALL CHECKS PASSED

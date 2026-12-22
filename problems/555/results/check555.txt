@@ -1,0 +1,17 @@
+Theorem 1: R_k(C_2m) >= 2(k-1)(m-1)+3
+  verified for 3 <= k <= 8, 2 <= m <= 12
+Theorem 2(a): R_k(C_2m) >= 2(k-1)(m-1)+k+1, plane of order k-1, (k-1) | 2m-2
+  k=3  m=2: 8 (survey 10); m=3: 12 (survey 12); m=4: 16 (survey 16); m=5: 20 (survey 20); m=6: 24 (survey 24); m=7: 28 (survey 28); m=8: 32 (survey 32); m=9: 36 (survey 36); m=10: 40 (survey 40); m=11: 44 (survey 44); m=12: 48 (survey 48); m=13: 52 (survey 52); m=14: 56 (survey 56); m=15: 60 (survey 60); m=16: 64 (survey 64); m=17: 68 (survey 68); m=18: 72 (survey 72); m=19: 76 (survey 76); m=20: 80 (survey 80)
+  k=4  m=4: 23 (survey 20); m=7: 41 (survey 38); m=10: 59 (survey 56); m=13: 77 (survey 74); m=16: 95 (survey 92); m=19: 113 (survey 110)
+  k=5  m=3: 22 (survey 26); m=5: 38 (survey 34); m=7: 54 (survey 50); m=9: 70 (survey 66); m=11: 86 (survey 82); m=13: 102 (survey 98); m=15: 118 (survey 114); m=17: 134 (survey 130); m=19: 150 (survey 146)
+  k=6  m=6: 57 (survey 52); m=11: 107 (survey 102); m=16: 157 (survey 152)
+  k=8  m=8: 107 (survey 100)
+  k=9  m=5: 74 (survey 82); m=9: 138 (survey 130); m=13: 202 (survey 194)
+  k=10  m=10: 173 (survey 164)
+Theorem 2(b): R_k(C_2m) >= 2(k-1)(m-1)+4, k-1 = 4 or 8, 2m-2 = 2 mod k-1
+  k=5  m=4: 28 (survey 28); m=6: 44 (survey 42); m=8: 60 (survey 58); m=10: 76 (survey 74); m=12: 92 (survey 90); m=14: 108 (survey 106)
+  k=9  m=6: 84 (survey 84); m=10: 148 (survey 146); m=14: 212 (survey 210)
+R_4(C_8) >= 23: stored 22-vertex colouring verified
+  control: edge 0-21 recoloured to 0 -> rejected
+  control: edge 0-4 recoloured to 1 -> rejected
+ALL CHECKS PASSED

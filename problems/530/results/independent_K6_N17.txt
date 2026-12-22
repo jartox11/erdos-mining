@@ -1,0 +1,55 @@
+tasks 184029, run 184029, nodes above them 273113
+3680/184029 tasks, 292924 nodes, 0 survivors, 39 s
+7360/184029 tasks, 314151 nodes, 0 survivors, 41 s
+11040/184029 tasks, 333086 nodes, 0 survivors, 43 s
+14720/184029 tasks, 356716 nodes, 0 survivors, 46 s
+18400/184029 tasks, 376048 nodes, 0 survivors, 47 s
+22080/184029 tasks, 395085 nodes, 0 survivors, 49 s
+25760/184029 tasks, 416746 nodes, 0 survivors, 51 s
+29440/184029 tasks, 440242 nodes, 0 survivors, 54 s
+33120/184029 tasks, 460727 nodes, 0 survivors, 56 s
+36800/184029 tasks, 479125 nodes, 0 survivors, 57 s
+40480/184029 tasks, 499052 nodes, 0 survivors, 59 s
+44160/184029 tasks, 519093 nodes, 0 survivors, 61 s
+47840/184029 tasks, 542304 nodes, 0 survivors, 63 s
+51520/184029 tasks, 565310 nodes, 0 survivors, 65 s
+55200/184029 tasks, 588190 nodes, 0 survivors, 67 s
+58880/184029 tasks, 607653 nodes, 0 survivors, 69 s
+62560/184029 tasks, 628699 nodes, 0 survivors, 71 s
+66240/184029 tasks, 648520 nodes, 0 survivors, 73 s
+69920/184029 tasks, 676595 nodes, 0 survivors, 75 s
+73600/184029 tasks, 700617 nodes, 0 survivors, 77 s
+77280/184029 tasks, 721786 nodes, 0 survivors, 79 s
+80960/184029 tasks, 748341 nodes, 0 survivors, 82 s
+84640/184029 tasks, 771197 nodes, 0 survivors, 83 s
+88320/184029 tasks, 790295 nodes, 0 survivors, 85 s
+92000/184029 tasks, 813890 nodes, 0 survivors, 87 s
+95680/184029 tasks, 841368 nodes, 0 survivors, 89 s
+99360/184029 tasks, 861268 nodes, 0 survivors, 91 s
+103040/184029 tasks, 881149 nodes, 0 survivors, 92 s
+106720/184029 tasks, 903009 nodes, 0 survivors, 94 s
+110400/184029 tasks, 925630 nodes, 0 survivors, 96 s
+114080/184029 tasks, 947098 nodes, 0 survivors, 97 s
+117760/184029 tasks, 965521 nodes, 0 survivors, 99 s
+121440/184029 tasks, 987048 nodes, 0 survivors, 100 s
+125120/184029 tasks, 1009941 nodes, 0 survivors, 102 s
+128800/184029 tasks, 1032795 nodes, 0 survivors, 104 s
+132480/184029 tasks, 1053503 nodes, 0 survivors, 106 s
+136160/184029 tasks, 1077228 nodes, 0 survivors, 108 s
+139840/184029 tasks, 1095360 nodes, 0 survivors, 110 s
+143520/184029 tasks, 1115976 nodes, 0 survivors, 112 s
+147200/184029 tasks, 1133683 nodes, 0 survivors, 113 s
+150880/184029 tasks, 1157018 nodes, 0 survivors, 115 s
+154560/184029 tasks, 1177224 nodes, 0 survivors, 117 s
+158240/184029 tasks, 1197467 nodes, 0 survivors, 119 s
+161920/184029 tasks, 1218118 nodes, 0 survivors, 120 s
+165600/184029 tasks, 1238889 nodes, 0 survivors, 122 s
+169280/184029 tasks, 1259403 nodes, 0 survivors, 124 s
+172960/184029 tasks, 1283378 nodes, 0 survivors, 126 s
+176640/184029 tasks, 1309223 nodes, 1 survivors, 128 s
+180320/184029 tasks, 1332656 nodes, 1 survivors, 130 s
+184000/184029 tasks, 1352577 nodes, 1 survivors, 131 s
+K=6 N=17 {'nodes': 1353357, 'closedA': 347199, 'closedC': 423113, 'maxabs': 118, 'maxgen': 8} cpu 372 s, wall 131 s
+survivors: 1
+  0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+RESULT: only the arithmetic progression

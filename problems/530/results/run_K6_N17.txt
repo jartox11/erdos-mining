@@ -1,0 +1,2 @@
+{"K":6,"N":17,"shards":32,"tasks":7693,"nodes":2360536,"closed":1697650,"sizes":{"2":1,"3":2,"4":6,"5":27,"6":162,"7":7693,"8":267611,"9":382486,"10":137412,"11":41103,"12":10035,"13":1783,"14":267,"15":35,"16":6,"17":1},"survivors":["0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16"],"maxAbs":118,"maxRays":8,"cpuSeconds":1052}
+PASS: the only 17-element sets with no 6-element Sidon subset are arithmetic progressions

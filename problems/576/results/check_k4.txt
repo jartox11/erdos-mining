@@ -1,0 +1,12 @@
+ 1 edges, at most 16 vertices: 1 graphs (= A000664)
+ 2 edges, at most 16 vertices: 2 graphs (= A000664)
+ 3 edges, at most 16 vertices: 5 graphs (= A000664)
+ 4 edges, at most 16 vertices: 11 graphs (= A000664)
+ 5 edges, at most 16 vertices: 26 graphs (= A000664)
+ 6 edges, at most 16 vertices: 68 graphs (= A000664)
+ 7 edges, at most 16 vertices: 177 graphs (= A000664)
+ 8 edges, at most 16 vertices: 497 graphs (= A000664)
+ 9 edges, at most 16 vertices: 1474 graphs
+10 edges, at most 16 vertices: 4601 graphs
+11 edges, at most 16 vertices: 15144 graphs
+all 15144 complements contain Q_4: ex(16; Q_4) = 108

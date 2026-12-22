@@ -1,0 +1,5 @@
+largest Sidon subset of 17, 18, 25 consecutive integers: 5 6 6
+K=4 window 0..24: 606 sets of size >= 4, largest size 6
+K=5 window 0..17: 6638 sets of size >= 5, largest size 11
+K=6 window 0..19: 23140 sets of size >= 12, largest size 17
+PASS

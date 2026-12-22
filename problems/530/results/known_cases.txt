@@ -1,0 +1,4 @@
+{"K":4,"N":6,"shard":0,"shards":1,"tasks":0,"nodes":33,"closed":15,"sizes":{"2":1,"3":2,"4":5,"5":14,"6":1},"survivors":["0 1 2 3 4 5"],"maxAbs":8,"maxRays":2,"seconds":0.005}
+{"K":4,"N":7,"shard":0,"shards":1,"tasks":0,"nodes":29,"closed":15,"sizes":{"2":1,"3":2,"4":5,"5":13},"survivors":[],"maxAbs":8,"maxRays":2,"seconds":0.003}
+{"K":5,"N":11,"shard":0,"shards":1,"tasks":0,"nodes":3690,"closed":2388,"sizes":{"2":1,"3":2,"4":6,"5":26,"6":495,"7":1177,"8":163,"9":19,"10":2,"11":1},"survivors":["0 1 2 3 4 5 6 7 8 9 10"],"maxAbs":32,"maxRays":4,"seconds":0.333}
+{"K":5,"N":12,"shard":0,"shards":1,"tasks":0,"nodes":2756,"closed":1811,"sizes":{"2":1,"3":2,"4":6,"5":26,"6":433,"7":889,"8":96,"9":4},"survivors":[],"maxAbs":32,"maxRays":4,"seconds":0.268}

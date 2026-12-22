@@ -1,0 +1,28 @@
+A. largest t allowed by (*), and least t for which the second construction is better
+    k   t_max   t_second
+    4       -         3
+    5       -         5
+    6       -        10
+    7       -        19
+    8       -        34
+    9       -        61
+   10       0       111
+   11       1       202
+   12       3       370
+   13       7       680
+   14      14      1258
+   15      27      2338
+   16      52      4367
+   17      53      8189
+   18     102     15418
+   19     195     29125
+   20     372     55186
+B. connectivity facts verified for k = 3, 4
+C. k=10 t=0: 12 graphs embedded; numbers of large vertices b = [1, 1, 13, 2, 2, 3, 7, 20, 31, 0, 1, 0]
+C. k=11 t=0: 12 graphs embedded; numbers of large vertices b = [1, 1, 32, 2, 2, 3, 7, 20, 31, 0, 4, 0]
+C. k=11 t=1: 12 graphs embedded; numbers of large vertices b = [1, 1, 25, 3, 1, 2, 6, 19, 30, 0, 3, 0]
+C. k=12 t=0: 12 graphs embedded; numbers of large vertices b = [1, 1, 58, 2, 2, 3, 7, 20, 31, 0, 4, 0]
+C. k=12 t=1: 12 graphs embedded; numbers of large vertices b = [1, 1, 63, 3, 1, 2, 6, 19, 30, 0, 6, 0]
+C. k=12 t=3: 12 graphs embedded; numbers of large vertices b = [1, 1, 50, 5, 0, 0, 4, 17, 28, 0, 4, 0]
+C. 72 embeddings verified
+ALL CHECKS PASSED

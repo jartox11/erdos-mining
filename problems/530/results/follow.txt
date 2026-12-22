@@ -1,0 +1,3 @@
+K=4: followed 606 sets, lost 0
+K=5: followed 6638 sets, lost 0
+K=6: followed 23140 sets, lost 0

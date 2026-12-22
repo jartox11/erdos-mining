@@ -25,6 +25,10 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #87: Ramsey numbers and chromatic number | Partial: R(G) ≥ 29 for every 5-chromatic G; R(G) ≥ 33 if G does not contain K_1 ∨ (Moser spindle) | [problems/87/WRITEUP.md](problems/87/WRITEUP.md) |
 | #425: distinct triple products | Partial: exact F_3(n) for all n ≤ 97 | [problems/425/WRITEUP.md](problems/425/WRITEUP.md) |
 | #975: divisor sums over n³+2 | Partial (computational): exact sum of τ(n³+2) up to X = 10^8 | [problems/975/WRITEUP.md](problems/975/WRITEUP.md) |
+| #576: Turán numbers of cubes | Partial: exact ex(2^k + t; Q_k) for k ≥ 10 and small t | [problems/576/WRITEUP.md](problems/576/WRITEUP.md) |
+| #201: progression-free subsets of N integers | Partial: bounds and exact values of G_k(N) for N < k² | [problems/201/WRITEUP.md](problems/201/WRITEUP.md) |
+| #555: multicolour Ramsey numbers of even cycles | Partial: general lower bounds for R_k(C_2m) | [problems/555/WRITEUP.md](problems/555/WRITEUP.md) |
+| #530: Sidon subsets of N reals | Partial (computer-assisted): ℓ(N) = 6 for 18 ≤ N ≤ 25 | [problems/530/WRITEUP.md](problems/530/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

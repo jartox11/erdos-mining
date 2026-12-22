@@ -30,6 +30,7 @@ problems/*
 !problems/176/
 !problems/626/
 !problems/65/
+!problems/256/
 **/SUBMISSION*.md
 **/CLAIM.md
 problems/475/results/*.log
@@ -67,3 +68,4 @@ problems/1157/RESULTADO.md
 problems/176/RESULTADO.md
 problems/626/RESULTADO.md
 problems/65/RESULTADO.md
+problems/256/RESULTADO.md

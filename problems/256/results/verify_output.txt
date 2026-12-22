@@ -1,0 +1,23 @@
+n=2: M(1, 2)^2 in [9.481481481481, 9.481481481483), M = 3.079201435678
+  dimension 2: 1 tori, all pass; k used {2: 1}
+  4 exponent tuples left (largest exponent 3); not above r: [(1, 2)]
+  PASS: f(2) = M(1, 2) = 3.079201435678, unique primitive minimiser   [0 s]
+n=3: M(1, 2, 3)^2 in [19.271190147913, 19.271190147915), M = 4.389896370976
+  dimension 3: 1 tori, all pass; k used {1: 1}
+  dimension 2: 5 tori, all pass; k used {1: 4, 3: 1}
+  25 exponent tuples left (largest exponent 8); not above r: [(1, 2, 3)]
+  PASS: f(3) = M(1, 2, 3) = 4.389896370976, unique primitive minimiser   [0 s]
+n=4: M(1, 3, 4, 7)^2 in [32.410433641874, 32.410433641876), M = 5.693016216547
+  dimension 4: 1 tori, all pass; k used {1: 1}
+  dimension 3: 9 tori, all pass; k used {1: 9}
+  dimension 2: 141 tori, all pass; k used {0: 2, 1: 138, 6: 1}
+  1524 exponent tuples left (largest exponent 30); not above r: [(1, 3, 4, 7)]
+  PASS: f(4) = M(1, 3, 4, 7) = 5.693016216547, unique primitive minimiser   [1 s]
+n=5: M(1, 3, 4, 5, 7)^2 in [63.224564679019, 63.224564679021), M = 7.951387594566
+  dimension 5: 1 tori, all pass; k used {1: 1}
+  dimension 4: 14 tori, all pass; k used {1: 14}
+  dimension 3: 671 tori, all pass; k used {0: 2, 1: 668, 2: 1}
+  dimension 2: 57404 tori, all pass; k used {0: 48, 1: 57245, 2: 110, 3: 1}
+  2110651 exponent tuples left (largest exponent 182); not above r: [(1, 3, 4, 5, 7)]
+  PASS: f(5) = M(1, 3, 4, 5, 7) = 7.951387594566, unique primitive minimiser   [410 s]
+PASS: f(6) <= M(1,4,5,9,13,14) < 7.583822851 < f(5): f is not monotone

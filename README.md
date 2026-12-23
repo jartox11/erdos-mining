@@ -39,6 +39,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #854: gaps between integers coprime to a primorial | Partial: every even number up to 2p_{k−1} is a gap, for all k ≥ 3 except k = 6 and 8 | [problems/854/WRITEUP.md](problems/854/WRITEUP.md) |
 | #177: discrepancy of ±1 sequences along progressions | Partial: Σ_{d<N}(N−d)D(d)² ≥ N(N²−1)/6, hence lim sup D(d)/√d ≥ 1 | [problems/177/WRITEUP.md](problems/177/WRITEUP.md) |
 | #161: balanced two-colourings of t-subsets | Small partial: the threshold F^(t)(n, α) for fixed n and α close to 1/2 | [problems/161/WRITEUP.md](problems/161/WRITEUP.md) |
+| #359: MacMahon's segmented numbers | Partial, computational: every term below 2^38 counted (37,114,425,144 terms; a(10^10) = 71,261,950,339) | [problems/359/WRITEUP.md](problems/359/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

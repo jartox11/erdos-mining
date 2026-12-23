@@ -1,0 +1,58 @@
+{
+ "downloads": {
+  "b005236.txt": {
+   "url": "https://oeis.org/A005236/b005236.txt",
+   "sha256": "bcbfe7903683660ef8a6916c929bc0095c610cbfe326d2a4883321c1046c6e05",
+   "bytes": 121355
+  },
+  "b068597.txt": {
+   "url": "https://oeis.org/A068597/b068597.txt",
+   "sha256": "f337f0353d451e2e8943279a2f8094d695cd16ae8d4e889efd02319774fb22d4",
+   "bytes": 135526
+  },
+  "barriers_100m.txt": {
+   "url": "https://raw.githubusercontent.com/conglu1997/erdos_413_computation/cc352bdac135a4522c262b862878788f4cb39674/data/barriers_100m.txt",
+   "sha256": "eeded495d7b594485c4f96d2f8b36200c2f9d0d81be5ba15c14a866a3ad379d8",
+   "bytes": 1761479
+  }
+ },
+ "oeis": {
+  "A005236_terms": 10000,
+  "A005236_last": 2054598,
+  "A068597_terms": 10000,
+  "A068597_last": 63252720,
+  "agree": true
+ },
+ "lu_1e8": {
+  "terms": 200211,
+  "first": 1,
+  "last": 99998820,
+  "agree": true,
+  "sha256_matches_value_quoted_in_Signifer": true
+ },
+ "signifer_1e9": {
+  "our_sha256_of_0_to_1e9": "ec35ba177efc176221b4556b5211538f4fa8b6ac6365cae20dec72a314e2b4e1",
+  "published_sha256": "ec35ba177efc176221b4556b5211538f4fa8b6ac6365cae20dec72a314e2b4e1",
+  "sha256_agree": true,
+  "lines_agree": true,
+  "largest_agree": true,
+  "decades_agree": true,
+  "our_decades": {
+   "1": 6,
+   "2": 23,
+   "3": 58,
+   "4": 195,
+   "5": 905,
+   "6": 4755,
+   "7": 26931,
+   "8": 167336,
+   "9": 1088392
+  },
+  "prime_power_list_agree": true,
+  "safe_prime_counts_agree_decades_7_8_9": true
+ },
+ "signifer_Omega": {
+  "largest_below_agree": true,
+  "cumulative_agree": true
+ }
+}

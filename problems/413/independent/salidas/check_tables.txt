@@ -1,0 +1,19 @@
+10^6 nivel 1: omega 921264 (esperado 921264), Omega 921500 (esperado 921500) OK
+10^7 nivel 1: omega 9334864 (esperado 9334864), Omega 9335419 (esperado 9335419) OK
+10^8 nivel 1: omega 94237139 (esperado 94237139), Omega 94238543 (esperado 94238543) OK
+10^9 nivel 1: omega 949148775 (esperado 949148775), Omega 949152464 (esperado 949152464) OK
+10^10 nivel 1: omega 9544937403 (esperado 9544937403), Omega 9544947487 (esperado 9544947487) OK
+10^11 nivel 1: omega 95881917029 (esperado 95881917029), Omega 95881945185 (esperado 95881945185) OK
+N_1 por pi(x): OK
+10^6 N_1..N_6 = [78736, 9394, 6340, 5944, 5944, 5944]  rho_1..4 = ['1.088', '0.683', '0.923', '0.661']  niveles>=7: {}
+10^7 N_1..N_6 = [665136, 65255, 37579, 32899, 32886, 32875]  rho_1..4 = ['1.072', '0.610', '0.732', '0.481']  niveles>=7: {}
+10^8 N_1..N_6 = [5762861, 481398, 246150, 201157, 200756, 200211]  rho_1..4 = ['1.062', '0.561', '0.622', '0.379']  niveles>=7: {}
+10^9 N_1..N_6 = [50851225, 3699765, 1707646, 1307775, 1299957, 1288603]  rho_1..4 = ['1.054', '0.524', '0.546', '0.311']  niveles>=7: {}
+10^10 N_1..N_6 = [455062597, 29345016, 12376241, 8924958, 8815687, 8653561]  rho_1..4 = ['1.048', '0.496', '0.490', '0.263']  niveles>=7: {}
+10^11 N_1..N_6 = [4118082971, 238501328, 92717408, 63223553, 61944283, 60042212]  rho_1..4 = ['1.043', '0.473', '0.446', '0.228']  niveles>=7: {7: 66, 8: 13}
+   niveles de Omega presentes hasta 1e11: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 16, 24]
+decada 7: omega 26931 alpha 3.69; Omega 2072 alpha 4.32; primos seguros 0.4786; n-1 potencia propia 0
+decada 8: omega 167336 alpha 3.56; Omega 11438 alpha 4.45; primos seguros 0.4868; n-1 potencia propia 1
+decada 9: omega 1088392 alpha 3.65; Omega 67682 alpha 4.45; primos seguros 0.4885; n-1 potencia propia 0
+decada 10: omega 7364958 alpha 3.71; Omega 423414 alpha 4.45; primos seguros 0.4892; n-1 potencia propia 0
+decada 11: omega 51388572 alpha 3.78; Omega 2760357 alpha 4.49; primos seguros 0.4904; n-1 potencia propia 0

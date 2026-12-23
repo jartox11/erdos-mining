@@ -1,0 +1,19 @@
+trozos contiguos: 209  cubierto n <= 100000000007
+barreras de Omega halladas (n>=1): 3265504  mayor: 99999985200
+subbloques comparados: 100000  discrepancias: 0  suma de recuentos del autor en ellos: 3265504
+10^1 revisor (6, 8, 12) autor (6, 8, 12) OK
+10^2 revisor (10, 60, 108) autor (10, 60, 108) OK
+10^3 revisor (20, 888, 1020) autor (20, 888, 1020) OK
+10^4 revisor (47, 9888, 10080) autor (47, 9888, 10080) OK
+10^5 revisor (138, 99840, 101184) autor (138, 99840, 101184) OK
+10^6 revisor (541, 999360, 1001448) autor (541, 999360, 1001448) OK
+10^7 revisor (2613, 9982320, 10000800) autor (2613, 9982320, 10000800) OK
+10^8 revisor (14051, 99996000, 100000800) autor (14051, 99996000, 100000800) OK
+10^9 revisor (81733, 999998424, 1000028280) autor (81733, 999998424, 1000028280) OK
+10^10 revisor (505147, 9999980700, 10000003200) autor (505147, 9999980700, 10000003200) OK
+10^11 revisor (3265504, 99999985200, None) autor (3265504, 99999985200, None) OK
+acumulados en multiplos de 10^9: discrepancias 0
+mayor hueco entre barreras de Omega: (442800, 80740649520)
+niveles de Omega 0 y 3..36 en (10^6, 10^11]: OK {0: (3264963, 3264963), 3: (85163248, 85163248), 4: (25145093, 25145093), 5: (440823, 440823), 6: (1013399, 1013399), 7: (1213, 1213), 8: (441267, 441267), 9: (10447, 10447), 10: (208, 208), 12: (14312, 14312), 15: (8, 8), 16: (961, 961), 24: (9, 9)}
+multiplos de 12 con 12t-1 y 6t-1 primos (niveles 0 y >= 3): 115495951  autor: 115495951
+sha256 lista Omega 1..1e9: cbe636ba9f78d153af58c6bde08263f6eb6e8ba05967192640b1abec1f545082 autor: cbe636ba9f78d153af58c6bde08263f6eb6e8ba05967192640b1abec1f545082 OK

@@ -1,0 +1,23 @@
+== sumas puntuales (archivo del autor) ==
+n=2570169839 y=113: t=10735=5·19·113, n-t=2570159104=2^10·23·29·53·71; lisos: True True; t mínimo propio=10735 (OK); lema A con y'=109: True
+n=328878692999 y=131: t=74151=3^2·7·11·107, n-t=328878618848=2^5·13·19·41·61·127·131; lisos: True True; t mínimo propio=74151 (OK); lema A con y'=127: True
+n=513928659191 y=137: t=4615=5·13·71, n-t=513928654576=2^4·17·23^2·29^2·31·137; lisos: True True; t mínimo propio=4615 (OK); lema A con y'=131: True
+n=844276851239 y=139: t=177444=2^2·3^3·31·53, n-t=844276673795=5·41·47·67·97^2·139; lisos: True True; t mínimo propio=177444 (OK); lema A con y'=137: True
+n=1043702750999 y=149: t=48374=2·19^2·67, n-t=1043702702625=3·5^3·11·17·23·43·101·149; lisos: True True; t mínimo propio=48374 (OK); lema A con y'=139: True
+== récords del autor: t_min literal ==
+y=113 n=250274420969 t_autor=18916646 t_propio=18916646 OK n sin factor <= y: True
+y=113 n=308613004939 t_autor=18961579 t_propio=18961579 OK n sin factor <= y: True
+y=113 n=315186538813 t_autor=17119773 t_propio=17119773 OK n sin factor <= y: True
+y=113 n=326227157933 t_autor=18543168 t_propio=18543168 OK n sin factor <= y: True
+y=137 n=653754975499 t_autor=17873019 t_propio=17873019 OK n sin factor <= y: True
+y=137 n=683431795373 t_autor=18081558 t_propio=18081558 OK n sin factor <= y: True
+y=137 n=776626803367 t_autor=20510710 t_propio=20510710 OK n sin factor <= y: True
+y=137 n=803856434621 t_autor=17642205 t_propio=17642205 OK n sin factor <= y: True
+y=137 n=832818520657 t_autor=18800632 t_propio=18800632 OK n sin factor <= y: True
+y=137 n=842388859073 t_autor=18883923 t_propio=18883923 OK n sin factor <= y: True
+y=137 n=843474755771 t_autor=19072421 t_propio=19072421 OK n sin factor <= y: True
+y=139 n=882035620903 t_autor=18210825 t_propio=18210825 OK n sin factor <= y: True
+
+real	1m24.733s
+user	0m0.092s
+sys	0m0.093s

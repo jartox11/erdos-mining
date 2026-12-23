@@ -1,0 +1,26 @@
+revisor: X = 1000000000, U = 776649757, sha256 = ccd40bd439d7cb474907f6b5524534d12fd6b814f55c8bea36c25997a144f0c6, 597 s
+OK   table468.tsv: 1054 filas (x, U, ceros, ceros en primos, pi, max) iguales a las del revisor
+OK   table_indep468.tsv: 1054 filas iguales
+OK   28 puntos de control en ambos
+OK   puntos de control: campo U igual en todos
+OK   puntos de control: campo zeros igual en todos
+OK   puntos de control: campo zeroPrimes igual en todos
+OK   puntos de control: campo primes igual en todos
+OK   puntos de control: campo max igual en todos
+OK   puntos de control: campo covered igual en todos
+OK   puntos de control: campo largestPrefixSum igual en todos
+OK   puntos de control: campo hist igual en todos
+OK   sha468.json: 28 resúmenes SHA-256 de a(1..x) iguales a los del revisor
+OK   SHA de a(1..10^6) = el del informe del sitio
+OK   records468.json: 27 récords con sus listas de valores debutantes iguales
+OK   top468.json: 40 enteros con a(n) >= 55 iguales
+OK   sumas prefijo generadas por el revisor = 19877697634 = suma de (tau(n) - 1) = 19877697634
+OK   bits puestos en el mapa del revisor = U
+     WRITEUP 4.1: 19 filas rehechas con los datos del revisor (las que no aparezcan literalmente salen como DIFF)
+     WRITEUP 4.2: 27 filas de récords rehechas con los datos del revisor
+OK   WRITEUP 4.3: histograma en X literal
+OK   WRITEUP: SHA-256 final literal
+OK   archivo a(1..1000000000) del revisor idéntico byte a byte al abytes.bin del autor (sha256 ccd40bd439d7cb474907f6b5524534d12fd6b814f55c8bea36c25997a144f0c6)
+OK   b-file de A387502 (10000 términos) = bytes del revisor
+OK   b-file de A387503 (10000 términos) = sumas parciales del revisor
+RESULTADO: todo coincide

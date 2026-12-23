@@ -1,0 +1,8 @@
+barrido 1 hecho, 104 s
+barrido 2 hecho, 181 s
+N = 100000000: U = 78543929, ceros = 54987469, max = 57 en n = 74692800, mayor suma prefijo = 487710719, pares = 1757511568, valores distintos = 78543929
+OK   sha256 de a(1..1000000) = d23bc50738ae2066183f9c8e99fe2cfcf4c3d89896575df7858be491242d7169
+OK   sha256 de a(1..10000000) = c0b1752d4b7d1a72af72395c775b1f672dcdd770d0776a2f23be1cf4bca98156
+OK   sha256 de a(1..100000000) = df6e1ac072a84b63fb67b0b329af282e8f819783f3d20d6a06437eb16f5f9efb
+154 filas de table468.tsv comparadas (U, ceros, max)
+RESULTADO: todo coincide (191 s)

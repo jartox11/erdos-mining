@@ -1,0 +1,60 @@
+# cover334 run ymax=139 workers=3 D=2^20 BLOCK=2^24 SBLOCK=2^26 CHUNK=2^30 TBL=2^28 N0=2^26 RECT=16777216 kernel=wasm node=v22.23.2 started=2026-12-23T17:52:22.285Z
+literal  y=2 n in [2, 7]: smooth=3 max t_min=2 at n=4 non-representable=[7]
+literal  y=3 n in [7, 23]: smooth=10 max t_min=4 at n=16 non-representable=[23]
+literal  y=5 n in [23, 71]: smooth=27 max t_min=6 at n=60 non-representable=[71]
+literal  y=7 n in [71, 311]: smooth=82 max t_min=24 at n=269 non-representable=[311]
+literal  y=11 n in [311, 479]: smooth=130 max t_min=25 at n=475 non-representable=[479]
+literal  y=13 n in [479, 1559]: smooth=304 max t_min=32 at n=1319 non-representable=[1559]
+literal  y=17 n in [1559, 5711]: smooth=718 max t_min=162 at n=3919 non-representable=[5711]
+literal  y=19 n in [5711, 10559]: smooth=1197 max t_min=182 at n=9974 non-representable=[10559]
+literal  y=23 n in [10559, 18191]: smooth=1883 max t_min=204 at n=18079 non-representable=[18191]
+literal  y=29 n in [18191, 31391]: smooth=2898 max t_min=232 at n=26557 non-representable=[31391]
+literal  y=31 n in [31391, 118271]: smooth=6598 max t_min=686 at n=114518 non-representable=[118271]
+literal  y=37 n in [118271, 366791]: smooth=13354 max t_min=1827 at n=358327 non-representable=[366791]
+literal  y=43 n in [366791, 2155919]: smooth=42095 max t_min=5239 at n=2152573 non-representable=[2155919]
+literal  y=59 n in [2155919, 6077111]: smooth=102546 max t_min=7049 at n=5875721 non-representable=[6077111]
+literal  y=67 n in [6077111, 67108863]: smooth=418154 max t_min=46322 at n=60516193 non-representable=[]
+# tasks: 990 (990 to do)
+  task c:73:0: fallbacks=1 non-representable=[131486759]
+  task c:67:0: fallbacks=1 non-representable=[98538359]
+  task c:71:0: fallbacks=1 non-representable=[120293879]
+  task c:83:0: fallbacks=1 non-representable=[508095719]
+  task c:89:2: fallbacks=1 non-representable=[2570169839]
+  task c:113:306: fallbacks=1 non-representable=[328878692999]
+  task c:131:478: fallbacks=1 non-representable=[513928659191]
+  task c:137:786: fallbacks=1 non-representable=[844276851239]
+  task d:67:98538359: least t=0, smooth t visited=360448
+  task d:71:120293879: least t=0, smooth t visited=444638
+  task d:79:131486759: least t=0, smooth t visited=572182
+  task d:83:508095719: least t=0, smooth t visited=1237914
+  task d:109:2570169839: least t=0, smooth t visited=4742040
+  task d:127:328878692999: least t=0, smooth t visited=60424903
+  task d:131:513928659191: least t=0, smooth t visited=81820669
+  task c:139:972: fallbacks=1 non-representable=[1043702750999]
+  task d:137:844276851239: least t=0, smooth t visited=113208861
+  task d:139:1043702750999: least t=0, smooth t visited=136904168
+stage y=2..2 n in [2, 7]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [7]; direct: literal part; OK G=7
+stage y=3..3 n in [7, 23]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [23]; direct: literal part; OK G=23
+stage y=5..5 n in [23, 71]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [71]; direct: literal part; OK G=71
+stage y=7..7 n in [71, 311]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [311]; direct: literal part; OK G=311
+stage y=11..11 n in [311, 479]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [479]; direct: literal part; OK G=479
+stage y=13..13 n in [479, 1559]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [1559]; direct: literal part; OK G=1559
+stage y=17..17 n in [1559, 5711]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [5711]; direct: literal part; OK G=5711
+stage y=19..19 n in [5711, 10559]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [10559]; direct: literal part; OK G=10559
+stage y=23..23 n in [10559, 18191]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [18191]; direct: literal part; OK G=18191
+stage y=29..29 n in [18191, 31391]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [31391]; direct: literal part; OK G=31391
+stage y=31..31 n in [31391, 118271]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [118271]; direct: literal part; OK G=118271
+stage y=37..41 n in [118271, 366791]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [366791]; direct: literal part; OK G=366791
+stage y=43..53 n in [366791, 2155919]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [2155919]; direct: literal part; OK G=2155919
+stage y=59..61 n in [2155919, 6077111]: bit part 0 integers, U=0 H=0 max t_min=0 at n=0; non-representable: [6077111]; direct: literal part; OK G=6077111
+stage y=67..67 n in [6077111, 98538359]: bit part 31429496 integers, U=1 H=0 max t_min=0 at n=0; non-representable: [98538359]; direct y=67: no representation (360448 smooth t <= n/2 tried); OK G=98538359
+stage y=71..71 n in [98538359, 120293879]: bit part 21755521 integers, U=1 H=0 max t_min=0 at n=0; non-representable: [120293879]; direct y=71: no representation (444638 smooth t <= n/2 tried); OK G=120293879
+stage y=73..79 n in [120293879, 131486759]: bit part 11192881 integers, U=1 H=0 max t_min=0 at n=0; non-representable: [131486759]; direct y=79: no representation (572182 smooth t <= n/2 tried); OK G=131486759
+stage y=83..83 n in [131486759, 508095719]: bit part 376608961 integers, U=1 H=0 max t_min=0 at n=0; non-representable: [508095719]; direct y=83: no representation (1237914 smooth t <= n/2 tried); OK G=508095719
+stage y=89..109 n in [508095719, 2570169839]: bit part 2062074121 integers, U=1 H=0 max t_min=0 at n=0; non-representable: [2570169839]; direct y=109: no representation (4742040 smooth t <= n/2 tried); OK G=2570169839
+stage y=113..127 n in [2570169839, 328878692999]: bit part 326308523161 integers, U=95071664 H=84908862 max t_min=18961579 at n=308613004939; non-representable: [328878692999]; direct y=127: no representation (60424903 smooth t <= n/2 tried); OK G=328878692999
+stage y=131..131 n in [328878692999, 513928659191]: bit part 185049966193 integers, U=80960852 H=72066554 max t_min=15334384 at n=509723463259; non-representable: [513928659191]; direct y=131: no representation (81820669 smooth t <= n/2 tried); OK G=513928659191
+stage y=137..137 n in [513928659191, 844276851239]: bit part 330348192049 integers, U=277398753 H=236686962 max t_min=20510710 at n=776626803367; non-representable: [844276851239]; direct y=137: no representation (113208861 smooth t <= n/2 tried); OK G=844276851239
+stage y=139..139 n in [844276851239, 1043702750999]: bit part 199425899761 integers, U=190695676 H=160708498 max t_min=18210825 at n=882035620903; non-representable: [1043702750999]; direct y=139: no representation (136904168 smooth t <= n/2 tried); OK G=1043702750999
+# totals: uncovered odd U=644126950, hard rough H=554370876, smooth numbers listed=182345463, pattern ORs=152189747, exhaustive fallbacks=9
+# finished 2026-12-23T18:05:16.919Z, 775 s in this session

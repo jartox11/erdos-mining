@@ -1,0 +1,14 @@
+{
+ "mode": "range",
+ "args": [
+  "99e9",
+  "100e9"
+ ],
+ "sub_blocks": 1000,
+ "first": 99000,
+ "last": 99999,
+ "omega_barriers": 510576,
+ "Omega_barriers": 26838,
+ "disagreements": 0,
+ "seconds": 545.9
+}

@@ -1,0 +1,8 @@
+{
+ "file": "bigOmega_barriers_1e11.txt.gz",
+ "content": "barriers of Omega, 1 <= n <= 10^11, one per line",
+ "count": 3265504,
+ "largest": 99999985200,
+ "uncompressed_bytes": 38581742,
+ "sha256_uncompressed": "de9873dc5b14df5e21c4d8996349e6fc3d7fba2ceed5514e6dfd9fb818ccfc33"
+}

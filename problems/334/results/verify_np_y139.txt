@@ -1,0 +1,123 @@
+# verify334_np: results/blocks_y139.txt, D = 2^20, part 0/3, every 1, seed 334, ymin 0, ymax 113, numpy 2.5.2
+literal y=2 n in [2, 7]: non-representable [7] OK
+literal y=3 n in [7, 23]: non-representable [23] OK
+literal y=5 n in [23, 71]: non-representable [71] OK
+literal y=7 n in [71, 311]: non-representable [311] OK
+literal y=11 n in [311, 479]: non-representable [479] OK
+literal y=13 n in [479, 1559]: non-representable [1559] OK
+literal y=17 n in [1559, 5711]: non-representable [5711] OK
+literal y=19 n in [5711, 10559]: non-representable [10559] OK
+literal y=23 n in [10559, 18191]: non-representable [18191] OK
+literal y=29 n in [18191, 31391]: non-representable [31391] OK
+literal y=31 n in [31391, 118271]: non-representable [118271] OK
+literal y=37 n in [118271, 366791]: non-representable [366791] OK
+literal y=43 n in [366791, 2155919]: non-representable [2155919] OK
+literal y=59 n in [2155919, 6077111]: non-representable [6077111] OK
+literal y=67 n in [6077111, 67108863]: non-representable [] OK
+y=67: window generator and table agree with a division sieve on 12 windows of 2^20
+y=67 superblock 1: non-representable [98538359]
+y=83: window generator and table agree with a division sieve on 12 windows of 2^20
+y=83 superblock 7: non-representable [508095719]
+y=89: window generator and table agree with a division sieve on 12 windows of 2^20
+y=113: window generator and table agree with a division sieve on 12 windows of 2^20
+  200/1635 superblocks, 13272907338 integers, 0 mismatches, 249 s
+  400/1635 superblocks, 26694680138 integers, 0 mismatches, 343 s
+  600/1635 superblocks, 40116452938 integers, 0 mismatches, 406 s
+  800/1635 superblocks, 53538225738 integers, 0 mismatches, 468 s
+  1000/1635 superblocks, 66959998538 integers, 0 mismatches, 525 s
+  1200/1635 superblocks, 80381771338 integers, 0 mismatches, 588 s
+  1400/1635 superblocks, 93803544138 integers, 0 mismatches, 679 s
+  1600/1635 superblocks, 107225316938 integers, 0 mismatches, 885 s
+# done: 1635 superblocks (109574127178 integers) recomputed, 0 mismatches, non-representable found: {67: [98538359], 83: [508095719]}, 919 s
+# verify334_np: results/blocks_y139.txt, D = 2^20, part 1/3, every 1, numpy 2.5.2
+y=71: window generator and table agree with a division sieve on 12 windows of 2^20
+y=71 superblock 1: non-representable [120293879]
+y=83: window generator and table agree with a division sieve on 12 windows of 2^20
+y=89: window generator and table agree with a division sieve on 12 windows of 2^20
+y=113: window generator and table agree with a division sieve on 12 windows of 2^20
+  200/1635 superblocks, 13338085786 integers, 0 mismatches, 568 s
+  400/1635 superblocks, 26759858586 integers, 0 mismatches, 773 s
+  600/1635 superblocks, 40181631386 integers, 0 mismatches, 893 s
+  800/1635 superblocks, 53603404186 integers, 0 mismatches, 967 s
+  1000/1635 superblocks, 67025176986 integers, 0 mismatches, 1037 s
+  1200/1635 superblocks, 80446949786 integers, 0 mismatches, 1112 s
+  1400/1635 superblocks, 93868722586 integers, 0 mismatches, 1196 s
+  1600/1635 superblocks, 107290495386 integers, 0 mismatches, 1288 s
+# done: 1635 superblocks (109639305626 integers) recomputed, 0 mismatches, non-representable found: {71: [120293879]}, 1305 s
+# verify334_np: results/blocks_y139.txt, D = 2^20, part 2/3, every 1, numpy 2.5.2
+y=73: window generator and table agree with a division sieve on 12 windows of 2^20
+y=73 superblock 1: non-representable [131486759]
+y=83: window generator and table agree with a division sieve on 12 windows of 2^20
+y=89: window generator and table agree with a division sieve on 12 windows of 2^20
+y=89 superblock 38: non-representable [2570169839]
+y=113: window generator and table agree with a division sieve on 12 windows of 2^20
+  200/1635 superblocks, 13318780961 integers, 0 mismatches, 376 s
+  400/1635 superblocks, 26740553761 integers, 0 mismatches, 632 s
+  600/1635 superblocks, 40162326561 integers, 0 mismatches, 758 s
+  800/1635 superblocks, 53584099361 integers, 0 mismatches, 832 s
+  1000/1635 superblocks, 67005872161 integers, 0 mismatches, 891 s
+  1200/1635 superblocks, 80427644961 integers, 0 mismatches, 962 s
+  1400/1635 superblocks, 93849417761 integers, 0 mismatches, 1042 s
+  1600/1635 superblocks, 107271190561 integers, 0 mismatches, 1137 s
+y=113 superblock 4900: non-representable [328878692999]
+# done: 1635 superblocks (109598151337 integers) recomputed, 0 mismatches, non-representable found: {73: [131486759], 89: [2570169839], 113: [328878692999]}, 1250 s
+# verify334_np: results/blocks_y139.txt, D = 2^20, part 0/3, every 1, seed 334, ymin 131, ymax 139, numpy 2.5.2
+  200/3552 superblocks, 13376513401 integers, 0 mismatches, 130 s
+  400/3552 superblocks, 26798286201 integers, 0 mismatches, 253 s
+  600/3552 superblocks, 40220059001 integers, 0 mismatches, 332 s
+  800/3552 superblocks, 53641831801 integers, 0 mismatches, 408 s
+  1000/3552 superblocks, 67063604601 integers, 0 mismatches, 483 s
+  1200/3552 superblocks, 80485377401 integers, 0 mismatches, 547 s
+  1400/3552 superblocks, 93907150201 integers, 0 mismatches, 605 s
+  1600/3552 superblocks, 107328923001 integers, 0 mismatches, 684 s
+  1800/3552 superblocks, 120750695801 integers, 0 mismatches, 869 s
+  2000/3552 superblocks, 134172468601 integers, 0 mismatches, 1043 s
+  2200/3552 superblocks, 147594241401 integers, 0 mismatches, 1212 s
+  2400/3552 superblocks, 161016014201 integers, 0 mismatches, 1334 s
+  2600/3552 superblocks, 174437787001 integers, 0 mismatches, 1533 s
+  2800/3552 superblocks, 187859559801 integers, 0 mismatches, 1624 s
+  3000/3552 superblocks, 201281332601 integers, 0 mismatches, 1747 s
+  3200/3552 superblocks, 214703105401 integers, 0 mismatches, 1941 s
+  3400/3552 superblocks, 228124878201 integers, 0 mismatches, 2195 s
+# done: 3552 superblocks (238325425529 integers) recomputed, 0 mismatches, non-representable found: {}, 2381 s
+# verify334_np: results/blocks_y139.txt, D = 2^20, part 1/3, every 1, seed 334, ymin 131, ymax 139, numpy 2.5.2
+  200/3552 superblocks, 13421772800 integers, 0 mismatches, 62 s
+  400/3552 superblocks, 26843545600 integers, 0 mismatches, 162 s
+  600/3552 superblocks, 40265318400 integers, 0 mismatches, 336 s
+  800/3552 superblocks, 53687091200 integers, 0 mismatches, 477 s
+y=131 superblock 7658: non-representable [513928659191]
+  1000/3552 superblocks, 67050733816 integers, 0 mismatches, 785 s
+  1200/3552 superblocks, 80472506616 integers, 0 mismatches, 857 s
+  1400/3552 superblocks, 93894279416 integers, 0 mismatches, 925 s
+  1600/3552 superblocks, 107316052216 integers, 0 mismatches, 990 s
+  1800/3552 superblocks, 120737825016 integers, 0 mismatches, 1066 s
+  2000/3552 superblocks, 134159597816 integers, 0 mismatches, 1210 s
+  2200/3552 superblocks, 147581370616 integers, 0 mismatches, 1428 s
+  2400/3552 superblocks, 161003143416 integers, 0 mismatches, 1603 s
+y=137 superblock 12580: non-representable [844276851239]
+  2600/3552 superblocks, 174405149472 integers, 0 mismatches, 2063 s
+  2800/3552 superblocks, 187826922272 integers, 0 mismatches, 2184 s
+  3000/3552 superblocks, 201248695072 integers, 0 mismatches, 2388 s
+  3200/3552 superblocks, 214670467872 integers, 0 mismatches, 2640 s
+  3400/3552 superblocks, 228092240672 integers, 0 mismatches, 2828 s
+y=139 superblock 15552: non-representable [1043702750999]
+# done: 3552 superblocks (238251377208 integers) recomputed, 0 mismatches, non-representable found: {131: [513928659191], 137: [844276851239], 139: [1043702750999]}, 3639 s
+# verify334_np: results/blocks_y139.txt, D = 2^20, part 2/3, every 1, seed 334, ymin 131, ymax 139, numpy 2.5.2
+  200/3551 superblocks, 13421772800 integers, 0 mismatches, 62 s
+  400/3551 superblocks, 26843545600 integers, 0 mismatches, 167 s
+  600/3551 superblocks, 40265318400 integers, 0 mismatches, 338 s
+  800/3551 superblocks, 53687091200 integers, 0 mismatches, 478 s
+  1000/3551 superblocks, 67099885321 integers, 0 mismatches, 624 s
+  1200/3551 superblocks, 80521658121 integers, 0 mismatches, 718 s
+  1400/3551 superblocks, 93943430921 integers, 0 mismatches, 786 s
+  1600/3551 superblocks, 107365203721 integers, 0 mismatches, 864 s
+  1800/3551 superblocks, 120786976521 integers, 0 mismatches, 941 s
+  2000/3551 superblocks, 134208749321 integers, 0 mismatches, 1011 s
+  2200/3551 superblocks, 147630522121 integers, 0 mismatches, 1107 s
+  2400/3551 superblocks, 161052294921 integers, 0 mismatches, 1334 s
+  2600/3551 superblocks, 174426725602 integers, 0 mismatches, 1509 s
+  2800/3551 superblocks, 187848498402 integers, 0 mismatches, 1654 s
+  3000/3551 superblocks, 201270271202 integers, 0 mismatches, 1783 s
+  3200/3551 superblocks, 214692044002 integers, 0 mismatches, 1955 s
+  3400/3551 superblocks, 228113816802 integers, 0 mismatches, 2058 s
+# done: 3551 superblocks (238247255266 integers) recomputed, 0 mismatches, non-representable found: {}, 2171 s

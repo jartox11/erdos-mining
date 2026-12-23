@@ -1,0 +1,16 @@
+{
+ "mode": "sample",
+ "args": [
+  "413",
+  "1500",
+  "3e9",
+  "1e11"
+ ],
+ "sub_blocks": 1500,
+ "first": 3098,
+ "last": 99996,
+ "omega_barriers": 875204,
+ "Omega_barriers": 47068,
+ "disagreements": 0,
+ "seconds": 1046.1
+}

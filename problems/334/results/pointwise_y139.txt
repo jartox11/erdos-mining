@@ -1,0 +1,6 @@
+# y n t : n = t + (n - t) with both summands y-smooth, t least (cover334.mjs direct y n); with Lemma A this gives F(n) = y
+113 2570169839 10735
+131 328878692999 74151
+137 513928659191 4615
+139 844276851239 177444
+149 1043702750999 48374

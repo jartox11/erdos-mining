@@ -1,0 +1,20 @@
+{
+ "range": [
+  1,
+  100000000000
+ ],
+ "omega_barriers": 60042133,
+ "omega_last": 99999993294,
+ "fnv64_of_omega_barriers_ge_13": "1235966bffa39e45",
+ "fnv64_published_by_backlands420": "1235966bffa39e45",
+ "omega_largest_gap": 36030,
+ "omega_largest_gap_after": 98622754500,
+ "published_largest_gap": 36030,
+ "published_largest_gap_after": 98622754500,
+ "Omega_barriers": 3265504,
+ "Omega_barriers_all_in_omega_list_and_multiples_of_12": true,
+ "Omega_last": 99999985200,
+ "Omega_largest_gap": 442800,
+ "Omega_largest_gap_after": 80740649520,
+ "agree": true
+}

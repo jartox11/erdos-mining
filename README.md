@@ -41,6 +41,10 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #161: balanced two-colourings of t-subsets | Small partial: the threshold F^(t)(n, α) for fixed n and α close to 1/2 | [problems/161/WRITEUP.md](problems/161/WRITEUP.md) |
 | #359: MacMahon's segmented numbers | Partial, computational: every term below 2^38 counted (37,114,425,144 terms; a(10^10) = 71,261,950,339) | [problems/359/WRITEUP.md](problems/359/WRITEUP.md) |
 | #423: Hofstadter's consecutive-sum sequence | Partial, computational: all omitted integers below 2^42 (782,897; the list was public up to 2^37) | [problems/423/WRITEUP.md](problems/423/WRITEUP.md) |
+| #334: sums of two smooth numbers | Partial, computational: five new terms of OEIS A062241, up to G(139) = 1,043,702,750,999 (the list was public up to G(109)) | [problems/334/WRITEUP.md](problems/334/WRITEUP.md) |
+| #820: coprime values of k^n − 1 and l^n − 1 | Partial, computational: certified table of H(n) and its least companion for all n ≤ 10,000 | [problems/820/WRITEUP.md](problems/820/WRITEUP.md) |
+| #413: barriers for ω and Ω | Partial: the number of barriers up to x is O(x/(log x)^A) for every A; exact census to 10^11 | [problems/413/WRITEUP.md](problems/413/WRITEUP.md) |
+| #468: divisor prefix sums | Partial, computational: exact debut counts a(n) for all n ≤ 10^9 (published data stopped at 10^6) | [problems/468/WRITEUP.md](problems/468/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

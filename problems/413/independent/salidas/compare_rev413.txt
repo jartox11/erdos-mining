@@ -1,0 +1,40 @@
+bloques del revisor: 34  enteros cubiertos: 26000000000
+aserciones internas: mismatch nivel/definicion = 0 ; barreras de Omega que no lo son de omega = 0 ; barreras de Omega > 8 no multiplos de 12 = 0
+cobertura contigua desde 0 hasta 11000000000
+subbloques comparados (4 cifras cada uno): 26000  discrepancias: 0  barreras de omega en ellos: 17722728  de Omega: 992372
+niveles acumulados hasta 1000000 : omega OK [5944, 921264, 69342, 3054, 396, 0, 0, 0, 0, 0] ; Omega OK
+   N_1..N_6 = [78736, 9394, 6340, 5944, 5944, 5944]
+niveles acumulados hasta 10000000 : omega OK [32875, 9334864, 599881, 27676, 4680, 13, 11, 0, 0, 0] ; Omega OK
+   N_1..N_6 = [665136, 65255, 37579, 32899, 32886, 32875]
+niveles acumulados hasta 100000000 : omega OK [200211, 94237139, 5281463, 235248, 44993, 401, 545, 0, 0, 0] ; Omega OK
+   N_1..N_6 = [5762861, 481398, 246150, 201157, 200756, 200211]
+niveles acumulados hasta 1000000000 : omega OK [1288603, 949148775, 47151460, 1992119, 399871, 7818, 11354, 0, 0, 0] ; Omega OK
+   N_1..N_6 = [50851225, 3699765, 1707646, 1307775, 1299957, 1288603]
+niveles acumulados hasta 10000000000 : omega OK [8653561, 9544937403, 425717581, 16968775, 3451283, 109271, 162126, 0, 0, 0] ; Omega OK
+   N_1..N_6 = [455062597, 29345016, 12376241, 8924958, 8815687, 8653561]
+exceso acumulado hasta 1000000 : omega OK ; Omega OK
+exceso acumulado hasta 10000000 : omega OK ; Omega OK
+exceso acumulado hasta 100000000 : omega OK ; Omega OK
+exceso acumulado hasta 1000000000 : omega OK ; Omega OK
+exceso hasta 3e9 contra indep413_range_0_3e9.json: omega OK ; Omega OK
+   exceso omega hasta 3e9 (desde -1): [2, 3183044, 226194694, 1078591645, 1126607080, 460551270, 95176994, 9364869, 328445, 1957, 0, 0]
+10^1 OK (9, 10, 12, 6, 8, 12)
+10^2 OK (31, 98, 102, 10, 60, 108)
+10^3 OK (89, 984, 1020, 20, 888, 1020)
+10^4 OK (284, 9888, 10080, 47, 9888, 10080)
+10^5 OK (1189, 99930, 100044, 138, 99840, 101184)
+10^6 OK (5944, 999774, 1000194, 541, 999360, 1001448)
+10^7 OK (32875, 9998778, 10000170, 2613, 9982320, 10000800)
+10^8 OK (200211, 99998820, 100000800, 14051, 99996000, 100000800)
+10^9 OK (1288603, 999998424, 1000000008, 81733, 999998424, 1000028280)
+10^10 OK (8653561, 9999998784, 10000000890, 505147, 9999980700, 10000003200)
+bloques de 1e9 comparados con los acumulados del autor: 25  discrepancias: 0
+decada 7 OK (26931, 26931, 12888, 0)
+decada 8 OK (167336, 167335, 81453, 1)
+decada 9 OK (1088392, 1088392, 531668, 0)
+decada 10 OK (7364958, 7364958, 3603276, 0)
+barreras de omega con n-1 potencia propia de primo en todo lo cubierto: [5, 9, 10, 17, 26, 28, 33, 50, 65, 82, 126, 129, 244, 290, 2188, 4914, 78126, 48828126]
+   lista del autor: [5, 9, 10, 17, 26, 28, 33, 50, 65, 82, 126, 129, 244, 290, 2188, 4914, 78126, 48828126]
+bloques cubiertos en (1e10, 1e11]: 16  niveles de omega >= 7 en ellos: {7: 10, 8: 1}
+mayor hueco de omega DENTRO de un bloque cubierto: (36030, 98622754500)
+TOTAL discrepancias (aparte de subbloques): 0

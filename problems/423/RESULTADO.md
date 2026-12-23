@@ -13,4 +13,4 @@
   hasta 2^40; el programa del revisor independiente recalcula todo hasta 2^36 y 189 ventanas al azar hasta 2^42;
   `check423.py` pasa sobre la lista entera en 3 minutos.
 - Sin comprobación independiente completa por encima de 2^40 (solo ventanas).
-- Estado final: listo para enviar; sin enviar.
+- Estado final: enviado el 23-12-2026, referencia 6ANVXN; pendiente de veredicto.

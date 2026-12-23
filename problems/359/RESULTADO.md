@@ -15,4 +15,4 @@
   archivos `*-teorema.md`, `NOTAS-mejora.md` y `revision_teorema/` no se publican.
 - El programa independiente, pasado hasta 2^36 (109 minutos en el portátil), da los mismos A(2^k) para k ≤ 36 y los
   mismos a(10^j) hasta 10^9. Por encima de 2^36 solo hay la ejecución en C.
-- Estado final: listo para enviar; sin enviar.
+- Estado final: enviado el 23-12-2026, referencia UG5W4M; pendiente de veredicto.

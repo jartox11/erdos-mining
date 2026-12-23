@@ -1,0 +1,6 @@
+registros de produccion del autor: 100
+(1) bloques de 1e9 comparados por niveles (omega y Omega), recuentos, primera/ultima barrera y estructura: 25  discrepancias: 0
+    bloque (0, 1e9]: OK
+(2) barreras de Omega > 1e6: autor 3264963  revisor 3264963  listas identicas: True
+(3) lista de omega del autor: 60042133 barreras, ultima 99999993294 , hash FNV-64 de las >= 13: 1235966bffa39e45 (publicado por backlands420: 1235966bffa39e45), mayor hueco (36030, 98622754500)
+    subbloques de las listas volcadas que no coinciden con results/subblocks413.csv.gz: 0

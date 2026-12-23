@@ -1,0 +1,20 @@
+# cover334.mjs selftest: plain walk for every odd n (no bit pass) against the bit pass, D = 2^20
+non-representable 328878692999
+selftest y=113 [328840000000, 328878693000) D=2^20: plain walk U=48435 H=42283 sumT=64381043404 maxT=12133989 argn=328850478899; bit pass U=48435 H=42283 sumT=64381043404 maxT=12133989 argn=328850478899; AGREE
+non-representable 1043702750999
+selftest y=139 [1043680000000, 1043702751000) D=2^20: plain walk U=29165 H=24304 sumT=36431104733 maxT=8070787 argn=1043690703031; bit pass U=29165 H=24304 sumT=36431104733 maxT=8070787 argn=1043690703031; AGREE
+non-representable 2570169839
+selftest y=89 [2540000000, 2570169840) D=2^20: plain walk U=1 H=0 sumT=0 maxT=0 argn=0; bit pass U=1 H=0 sumT=0 maxT=0 argn=0; AGREE
+selftest y=131 [400000000000, 400030000000) D=2^20: plain walk U=10767 H=9653 sumT=13658439316 maxT=7012031 argn=400000370279; bit pass U=10767 H=9653 sumT=13658439316 maxT=7012031 argn=400000370279; AGREE
+selftest y=137 [700000000000, 700030000000) D=2^20: plain walk U=24409 H=20823 sumT=30569838340 maxT=10695795 argn=700023861619; bit pass U=24409 H=20823 sumT=30569838340 maxT=10695795 argn=700023861619; AGREE
+# WebAssembly kernel against the JavaScript kernel (E334_JS=1) on the same ranges
+y=113 [300000000000, 300268435456) D=2^20: smooth_listed=59494 ors=32459 uncovered_odd=255691 hard_rough=224617 maxT=12088870 at n=300222166411 records=0 fallbacks=0 nonrep=[] ms=709 ns/int=2.64
+y=113 [300000000000, 300268435456) D=2^20 (JS kernel): smooth_listed=59494 ors=32459 uncovered_odd=255691 hard_rough=224617 maxT=12088870 at n=300222166411 records=0 fallbacks=0 nonrep=[] ms=3579 ns/int=13.33
+y=139 [900000000000, 900268435456) D=2^20: smooth_listed=49488 ors=26619 uncovered_odd=219404 hard_rough=187402 maxT=9326753 at n=900000214703 records=0 fallbacks=0 nonrep=[] ms=573 ns/int=2.13
+y=139 [900000000000, 900268435456) D=2^20 (JS kernel): smooth_listed=49488 ors=26619 uncovered_odd=219404 hard_rough=187402 maxT=9326753 at n=900000214703 records=0 fallbacks=0 nonrep=[] ms=2993 ns/int=11.15
+# G(y) is a sum of two smooth numbers for the next prime: least t
+y=113 n=2570169839: least t = 10735 (0 = not a sum of two 113-smooth numbers); smooth t <= n/2 visited: 5133064; ms=139
+y=131 n=328878692999: least t = 74151 (0 = not a sum of two 131-smooth numbers); smooth t <= n/2 visited: 66264180; ms=2005
+y=137 n=513928659191: least t = 4615 (0 = not a sum of two 137-smooth numbers); smooth t <= n/2 visited: 89524479; ms=2874
+y=139 n=844276851239: least t = 177444 (0 = not a sum of two 139-smooth numbers); smooth t <= n/2 visited: 123805862; ms=4260
+y=149 n=1043702750999: least t = 48374 (0 = not a sum of two 149-smooth numbers); smooth t <= n/2 visited: 149075234; ms=4572

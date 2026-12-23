@@ -1,0 +1,35 @@
+# y  G(y)  [non-representable n found in the stage]  direct exhaustive check with the largest y of the group
+2 7 [7] direct: literal part
+3 23 [23] direct: literal part
+5 71 [71] direct: literal part
+7 311 [311] direct: literal part
+11 479 [479] direct: literal part
+13 1559 [1559] direct: literal part
+17 5711 [5711] direct: literal part
+19 10559 [10559] direct: literal part
+23 18191 [18191] direct: literal part
+29 31391 [31391] direct: literal part
+31 118271 [118271] direct: literal part
+37 366791 [366791] direct: literal part
+41 366791 [366791] direct: literal part
+43 2155919 [2155919] direct: literal part
+47 2155919 [2155919] direct: literal part
+53 2155919 [2155919] direct: literal part
+59 6077111 [6077111] direct: literal part
+61 6077111 [6077111] direct: literal part
+67 98538359 [98538359] direct y=67: no representation (360448 smooth t <= n/2 tried)
+71 120293879 [120293879] direct y=71: no representation (444638 smooth t <= n/2 tried)
+73 131486759 [131486759] direct y=79: no representation (572182 smooth t <= n/2 tried)
+79 131486759 [131486759] direct y=79: no representation (572182 smooth t <= n/2 tried)
+83 508095719 [508095719] direct y=83: no representation (1237914 smooth t <= n/2 tried)
+89 2570169839 [2570169839] direct y=109: no representation (4742040 smooth t <= n/2 tried)
+97 2570169839 [2570169839] direct y=109: no representation (4742040 smooth t <= n/2 tried)
+101 2570169839 [2570169839] direct y=109: no representation (4742040 smooth t <= n/2 tried)
+103 2570169839 [2570169839] direct y=109: no representation (4742040 smooth t <= n/2 tried)
+107 2570169839 [2570169839] direct y=109: no representation (4742040 smooth t <= n/2 tried)
+109 2570169839 [2570169839] direct y=109: no representation (4742040 smooth t <= n/2 tried)
+113 328878692999 [328878692999] direct y=127: no representation (60424903 smooth t <= n/2 tried)
+127 328878692999 [328878692999] direct y=127: no representation (60424903 smooth t <= n/2 tried)
+131 513928659191 [513928659191] direct y=131: no representation (81820669 smooth t <= n/2 tried)
+137 844276851239 [844276851239] direct y=137: no representation (113208861 smooth t <= n/2 tried)
+139 1043702750999 [1043702750999] direct y=139: no representation (136904168 smooth t <= n/2 tried)

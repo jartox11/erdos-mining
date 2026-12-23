@@ -1,0 +1,21 @@
+superbloques (y, sb) comparados: 498 de 15560 | discrepancias: 0
+por etapa: {67: 1, 71: 1, 73: 1, 83: 7, 89: 32, 113: 118, 131: 72, 137: 143, 139: 123} | por tipo de tarea: {'fin-etapa': 8, 'inicio-etapa': 8, 'record': 12, 'oeis-completo': 42, 'aleatorio-A': 2, 'aleatorio': 426}
+con el método A (FFT): 18 | con A y B a la vez: 16 | incoherencias entre A y B: 0
+enteros cubiertos: 32841932576 (3.15 % de [2, 1043702750999])
+segundos de CPU sumados: 2511.0 | error máximo de redondeo de la FFT: 2.8421709430404007e-13
+n abiertos tras t < 2^20 recorridos: {'even_open': 4644679, 'nonrough_open': 3222600, 'walk_all': 27175248, 'nonrough_beyond': 0, 'chunks': 2028}
+n sin representación hallados:
+  y = 67 {'n': 98538359, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 71 {'n': 120293879, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 73 {'n': 131486759, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 83 {'n': 508095719, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 89 {'n': 2570169839, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 113 {'n': 328878692999, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 113 {'n': 328878692999, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 131 {'n': 513928659191, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 131 {'n': 513928659191, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 137 {'n': 844276851239, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 137 {'n': 844276851239, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 139 {'n': 1043702750999, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+  y = 139 {'n': 1043702750999, 'lemmaA': True, 'exhausted_window': False, 'rough': True, 'note': 'sin representación con t <= 2^25'}
+suma de H en la muestra: 18789800 suma de t_min: 27740238848910 máximo: 20510710 en n = 776626803367

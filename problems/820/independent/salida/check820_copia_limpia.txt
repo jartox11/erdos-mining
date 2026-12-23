@@ -1,0 +1,29 @@
+table: results/H820.txt  sha256: fd686a056ef6792a176c90922b241ed9026be579a462acde289114c4d67ee318
+n = 1..10000
+C. literal definition, n = 1..59: agrees (H and k)   [3 s]
+D. H(1..10) = 3, 3, 3, 6, 3, 18, 3, 6, 3, 12: agrees
+   ... n <= 1000 done   [4 s]
+   ... n <= 2000 done   [5 s]
+   ... n <= 3000 done   [9 s]
+   ... n <= 4000 done   [16 s]
+   ... n <= 5000 done   [28 s]
+   ... n <= 6000 done   [44 s]
+   ... n <= 7000 done   [66 s]
+   ... n <= 8000 done   [96 s]
+   ... n <= 9000 done   [134 s]
+   ... n <= 10000 done   [180 s]
+A. gcd(k(n)^n - 1, H(n)^n - 1) = 1 for all n <= 10000
+B. minimality: 79990 smaller pairs with P(n) | k*l, each with a listed witness; 5744 values of n have none with l < H(n), i.e. H(n) = F(n)
+E. H(d) <= H(n) for d | n; H(n)^2 > P(n); H(n) and k(n) are never perfect powers: no exception
+F. H(n) = 3 exactly for the terms of A263647 up to 10000 (4089 values)
+   H(n) <= A260119(n) for 2 <= n <= 10000; equality exactly when k(n) = 2 (5340 values)
+table: results/H820_extra.txt  sha256: bff72c7fed940a82e7855a1cdde9149f7c50ed32f297cb0f7cf34742afb0d6a3
+H. n = 10080: gcd = 1, 69 smaller pairs all with a witness, lemma checks pass   [183 s]
+H. n = 15120: gcd = 1, 378 smaller pairs all with a witness, lemma checks pass   [194 s]
+H. n = 20160: gcd = 1, 1848 smaller pairs all with a witness, lemma checks pass   [208 s]
+H. n = 25200: gcd = 1, 55 smaller pairs all with a witness, lemma checks pass   [241 s]
+H. n = 27720: gcd = 1, 14 smaller pairs all with a witness, lemma checks pass   [269 s]
+G. second program: same H(n), k(n) and number of smaller pairs for all 10005 values of n
+summary: #{n : H(n) = 3} = 4089  max H = 5542740624129370153604711543 at n = 8400  distinct values: 2442
+ALL CHECKS PASSED   [269 s]
+exit=0

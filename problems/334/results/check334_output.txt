@@ -1,0 +1,23 @@
+sha256 table_y139.txt: e8844e17f7ecd542695e6ee251f1ee2c4b69e9e058db33d661c15efa4a3b58b9
+sha256 blocks_y139.txt: b4876963df9af301422f4718f5666cf8f20495b31448e0e5545c4997f36d94c6
+sha256 records_y139.txt: 5fd4ac8a76a3bfd2a2dd1cfb774c8f443169b4432b59dda7ee505a4e61bd9f26
+table rows: 34; superblock lines: 15560; records: 12; D = 1048576
+1. Lemma A hypotheses hold for all 34 rows: G(y) = 7 mod 8 and (-G(y)/p) = 1 for every odd prime p <= y
+2. literal recomputation of G(y) for every prime y <= 61 agrees with the table (last: G(61) = 6077111); 259 s
+3. witnesses: 14957 superblock maxima and 12 records are genuine representations; 260 s
+   the superblock lines cover every n from 2^26 to 1043702750999 once (1043635642144 integers)
+   F(2570169839) = 113: not a sum of two 109-smooth numbers (item 1), and 2570169839 = 10735 + 2570159104, both 113-smooth
+   F(328878692999) = 131: not a sum of two 127-smooth numbers (item 1), and 328878692999 = 74151 + 328878618848, both 131-smooth
+   F(513928659191) = 137: not a sum of two 131-smooth numbers (item 1), and 513928659191 = 4615 + 513928654576, both 137-smooth
+   F(844276851239) = 139: not a sum of two 137-smooth numbers (item 1), and 844276851239 = 177444 + 844276673795, both 139-smooth
+   F(1043702750999) = 149: not a sum of two 139-smooth numbers (item 1), and 1043702750999 = 48374 + 1043702702625, both 149-smooth
+4. y = 67: superblocks [1] recomputed, statistics agree; only n without a representation with t < 2^26: 98538359; 341 s
+4. y = 71: superblocks [1] recomputed, statistics agree; only n without a representation with t < 2^26: 120293879; 379 s
+4. y = 73: superblocks [1] recomputed, statistics agree; only n without a representation with t < 2^26: 131486759; 391 s
+4. y = 83: superblocks [7] recomputed, statistics agree; only n without a representation with t < 2^26: 508095719; 421 s
+4. y = 89: superblocks [38] recomputed, statistics agree; only n without a representation with t < 2^26: 2570169839; 426 s
+4. y = 113: superblocks [2057, 4900] recomputed, statistics agree; only n without a representation with t < 2^26: 328878692999; 440 s
+4. y = 131: superblocks [7172, 7658] recomputed, statistics agree; only n without a representation with t < 2^26: 513928659191; 450 s
+4. y = 137: superblocks [10785, 12580] recomputed, statistics agree; only n without a representation with t < 2^26: 844276851239; 464 s
+4. y = 139: superblocks [14301, 15552] recomputed, statistics agree; only n without a representation with t < 2^26: 1043702750999; 475 s
+ALL CHECKS PASSED (13 superblocks recomputed, 475 s)

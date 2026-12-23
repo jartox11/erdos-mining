@@ -1,0 +1,17 @@
+{
+ "X": 1000000000,
+ "U": 776649757,
+ "zeros": 555640762,
+ "zeroPrimes": 28104174,
+ "primes": 50847534,
+ "max": 68,
+ "pairs": 19877697634,
+ "largestPrefixSum": 5079674879,
+ "bitmapPopcount": 776649757,
+ "duplicatesInsideRounds": 33938156,
+ "sha256": "ccd40bd439d7cb474907f6b5524534d12fd6b814f55c8bea36c25997a144f0c6",
+ "seconds": 596.725,
+ "workers": 3,
+ "block": 2000000,
+ "window": 65536
+}

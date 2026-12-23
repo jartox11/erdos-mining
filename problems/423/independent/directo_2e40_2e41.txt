@@ -1,0 +1,8 @@
+  ... 20/421 probados, {'hueco_confirmado': 5, 'termino_confirmado': 15}, discrepancias=0, seg=311
+  ... 40/421 probados, {'hueco_confirmado': 9, 'termino_confirmado': 31}, discrepancias=0, seg=621
+  ... 60/421 probados, {'hueco_confirmado': 14, 'termino_confirmado': 46}, discrepancias=0, seg=846
+  ... 80/421 probados, {'hueco_confirmado': 19, 'termino_confirmado': 61}, discrepancias=0, seg=1111
+  ... 100/421 probados, {'hueco_confirmado': 25, 'termino_confirmado': 75}, discrepancias=0, seg=1241
+  ... 120/421 probados, {'hueco_confirmado': 28, 'termino_confirmado': 92}, discrepancias=0, seg=1529
+  ... 140/421 probados, {'hueco_confirmado': 34, 'termino_confirmado': 106}, discrepancias=0, seg=1938
+  ... 160/421 probados, {'hueco_confirmado': 40, 'termino_confirmado': 120}, discrepancias=0, seg=2490

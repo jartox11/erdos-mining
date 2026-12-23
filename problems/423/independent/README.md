@@ -1,0 +1,3 @@
+Revisión independiente del #423 (escrita sin leer `sieve423*.mjs`); Node 22 y Python 3.14 con numpy, sin instalar nada.
+`node literal423.mjs 100000 h.txt` (definición literal, 10^5 términos) · `node denso423.mjs 30 h.txt` (criba densa de una pasada «por término final», huecos < 2^30) · `node etapas423.mjs completo 36 h.txt 3` (criba por etapas propia, huecos ≤ 2^36) · `node etapas423.mjs ventanas checkpoint.json 3 X:W …` (recalcula [X, X+W) con los huecos < X como dato).
+`python directo423.py checkpoint.json 423 150 150` (prueba directa de pertenencia, entero a entero, ≥ 2^34) · `python compara423.py descarga <carpeta>` y `compara <lista> <b048973.txt> <checkpoint.json> <cota>` (OEIS y checkpoint); resultados en `../REVISION-independiente.md`.

@@ -1,0 +1,18 @@
+A. control OK: M_4(1..4) = 64, 726724, 141339844, 199898912404   [69s]
+B. certificates OK: 1037 integers, multiplicities {4: 1037}; each list of representations recomputed and found complete   [455s]
+C1. numpy (enum4.py) and Node.js (enum4.mjs) censuses of [0, 10^16) are identical:
+    N = 69372500423, T = 6328166384914967668, c = {1: 69156738177, 2: 107617431, 3: 175392, 4: 302}
+C2. residue-class census (enum4_mod.py) of [0, 1000000000000000) identical to the Node.js one: N = 9246081077
+C3. Node.js census of [10^16, 100000000000000000): N = 456596265894; 30 of its 1075 jobs (2.7% of the quadruples) were recomputed with numpy and agreed (log: results/sample_check.txt; not repeated by this checker)
+C4. results/multi4.txt lists exactly the integers below 100000000000000000 with >= 4 representations found by the census
+    cumulative table (Node.js census):   X, quadruples, integers with exactly 1, 2, 3, 4 representations
+    1e+12  25700275  25444879  126691  666  4
+    1e+13  180722378  179367832  673110  2766  7
+    1e+14  1272462004  1265437967  3496451  10337  31
+    1e+15  9246081077  9208147023  18904825  41340  96
+    1e+16  69372500423  69156738177  107617431  175392  302
+    1e+17  525968766317  524719030858  623705926  773153  1037
+D. consequences (given the exhaustive runs):
+   U_4(n) <= 4 for every n < 100000000000000000; exactly 1037 integers below 100000000000000000 have 4 representations
+ALL CHECKS PASSED   [455s]
+exit 0

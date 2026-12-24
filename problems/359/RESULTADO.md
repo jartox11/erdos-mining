@@ -16,3 +16,5 @@
 - El programa independiente, pasado hasta 2^36 (109 minutos en el portátil), da los mismos A(2^k) para k ≤ 36 y los
   mismos a(10^j) hasta 10^9. Por encima de 2^36 solo hay la ejecución en C.
 - Estado final: enviado el 23-12-2026, referencia UG5W4M; pendiente de veredicto.
+- 24-12-2026, 00:34: el programa independiente terminó su pasada hasta 2^37 (4,5 horas, 8 hilos): A(2^37) = 18.921.707.957 y
+  a(10^10) = 71.261.950.339, iguales a los del censo. Solo queda con una única ejecución el tramo (2^37, 2^38).

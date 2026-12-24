@@ -114,14 +114,16 @@ What the data say, and what they do not:
 4. **A program written by a separate agent** from sections 1 to 3 only, before reading ours
    (`independent/seg359_indep.mjs`): it enumerates blocks by starting index with two pointers, reads the terms from
    a list of gaps instead of the bitmap, gives each thread a disjoint window and uses stages of ratio 1.5, so it
-   shares neither the enumeration order nor the frontiers with ours. Run on every N ≤ 2^36 (109 minutes on 5 threads of a laptop; `independent/tabla_independiente_2_36.txt`), it gives
-   the same A(2^k) for every k ≤ 36 and the same a(10^j) for j ≤ 9 as the C run, and the same number of terms
-   below each of our stage frontiers up to 8,584,224,070.
+   shares neither the enumeration order nor the frontiers with ours. Run on every N ≤ 2^37 (4.5 hours on 8 threads of a laptop; `independent/tabla_independiente_2_37.txt`; an earlier
+   run to 2^36 is in `independent/tabla_independiente_2_36.txt`), it gives the same A(2^k) for every k ≤ 37 and the
+   same a(10^j) for j ≤ 10 as the C run, and the same number of terms below each of our stage frontiers up to
+   8,584,224,070.
 5. **Lemmas.** The same agent checked Lemmas 1 and 2 and the reading of the statement against Formal Conjectures;
    its report is `REVISION-independiente.md`.
 
-**Not checked independently:** the range (2^36, 2^38): A(2^37), the count below 2^38 and a(10^10) come from
-the C run alone. The 32 GB bitmap of the run was not kept, so individual
+**Not checked independently:** the range (2^37, 2^38): the count of terms below 2^38 comes from the C run alone.
+(When this was first submitted, on 23 December 2026, the independent run had only reached 2^36; the run to 2^37
+finished a few hours later and confirmed A(2^37) and a(10^10).) The 32 GB bitmap of the run was not kept, so individual
 terms above 100,000 cannot be looked up without rerunning. No Lean. No human mathematician reviewed this.
 
 ## 6. What is known, what is new, what is not proved

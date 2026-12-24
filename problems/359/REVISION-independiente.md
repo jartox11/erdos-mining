@@ -198,3 +198,5 @@ Objeciones (ninguna cambia números):
 - El programa de esta revisión se volvió a pasar hasta 2^36 (`independent/tabla_independiente_2_36.txt`,
   `independent/etapas_independientes_2_36.txt`): mismos A(2^k) para k ≤ 36 y mismos a(10^j) hasta 10^9 que el censo.
 - Sigue sin comprobación independiente el tramo (2^36, 2^38).
+- 24-12-2026: el mismo programa, pasado hasta 2^37 (`independent/tabla_independiente_2_37.txt`), confirma A(2^37) y
+  a(10^10). Queda sin comprobación independiente solo el tramo (2^37, 2^38).

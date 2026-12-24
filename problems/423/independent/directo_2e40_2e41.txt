@@ -6,3 +6,17 @@
   ... 120/421 probados, {'hueco_confirmado': 28, 'termino_confirmado': 92}, discrepancias=0, seg=1529
   ... 140/421 probados, {'hueco_confirmado': 34, 'termino_confirmado': 106}, discrepancias=0, seg=1938
   ... 160/421 probados, {'hueco_confirmado': 40, 'termino_confirmado': 120}, discrepancias=0, seg=2490
+  ... 180/421 probados, {'hueco_confirmado': 48, 'termino_confirmado': 132}, discrepancias=0, seg=2918
+  ... 200/421 probados, {'hueco_confirmado': 52, 'termino_confirmado': 148}, discrepancias=0, seg=4483
+  ... 220/421 probados, {'hueco_confirmado': 56, 'termino_confirmado': 164}, discrepancias=0, seg=5112
+  ... 240/421 probados, {'hueco_confirmado': 59, 'termino_confirmado': 181}, discrepancias=0, seg=5680
+  ... 260/421 probados, {'hueco_confirmado': 65, 'termino_confirmado': 195}, discrepancias=0, seg=6401
+  ... 280/421 probados, {'hueco_confirmado': 72, 'termino_confirmado': 208}, discrepancias=0, seg=6778
+  ... 300/421 probados, {'hueco_confirmado': 76, 'termino_confirmado': 224}, discrepancias=0, seg=6922
+  ... 320/421 probados, {'hueco_confirmado': 82, 'termino_confirmado': 238}, discrepancias=0, seg=7130
+  ... 340/421 probados, {'hueco_confirmado': 87, 'termino_confirmado': 253}, discrepancias=0, seg=8321
+  ... 360/421 probados, {'hueco_confirmado': 90, 'termino_confirmado': 270}, discrepancias=0, seg=9363
+  ... 380/421 probados, {'hueco_confirmado': 94, 'termino_confirmado': 286}, discrepancias=0, seg=10159
+  ... 400/421 probados, {'hueco_confirmado': 98, 'termino_confirmado': 302}, discrepancias=0, seg=10862
+  ... 420/421 probados, {'hueco_confirmado': 105, 'termino_confirmado': 315}, discrepancias=0, seg=11609
+T=2198486384641 semilla=42302 minimo=1099511627776: probados 421 enteros en [1099511627776, 2198470279169]: 105 huecos confirmados (ningun bloque de ninguna longitud suma N), 316 no-huecos confirmados (testigo comprobado con enteros de Python), discrepancias=0, seg=11676

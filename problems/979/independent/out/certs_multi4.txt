@@ -1,0 +1,5 @@
+lines 1037
+strictly increasing (sorted, no repeats): True
+all below 10^17: True
+lines failing (m = 4, exactly 4 representations found, same set of quadruples, format, sums): 0
+seconds 266

@@ -128,8 +128,8 @@ Shape of the holes (`analysis423.py`, output in `results/analysis_2e42.txt`). Wr
    - [2^41, 2^42): 40 windows of 2^28 integers at random positions, 1,078 holes, all equal
      (`independent/ventanas_2e40_2e41.txt`, `independent/ventanas_2e41_2e42.txt`).
    The direct test confirmed 243 integers in [2^37, 2^38) (90 holes, 153 terms with a witness block) and
-   a random sample in [2^40, 2^41), of which 160 integers (40 holes, 120 terms with a witness block) had been
-   decided without disagreement when this was written (`independent/directo_2e40_2e41.txt`).
+   a random sample of 421 integers in [2^40, 2^41): 105 holes confirmed (no block of any length sums to them) and 316
+   terms confirmed with a witness block, no disagreement (`independent/directo_2e40_2e41.txt`).
 4. **Short checker.** `python check423.py results/holes_below_2e42.txt` (standard library, three minutes):
    the literal greedy definition below 10^4, a dense sieve below 2^22, the table, and for every one of the 782,897
    holes the necessary condition that each of its representations as a sum of consecutive integers (926,004 in all)

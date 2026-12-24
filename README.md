@@ -45,6 +45,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #820: coprime values of k^n − 1 and l^n − 1 | Partial, computational: certified table of H(n) and its least companion for all n ≤ 10,000 | [problems/820/WRITEUP.md](problems/820/WRITEUP.md) |
 | #413: barriers for ω and Ω | Partial: the number of barriers up to x is O(x/(log x)^A) for every A; exact census to 10^11 | [problems/413/WRITEUP.md](problems/413/WRITEUP.md) |
 | #468: divisor prefix sums | Partial, computational: exact debut counts a(n) for all n ≤ 10^9 (published data stopped at 10^6) | [problems/468/WRITEUP.md](problems/468/WRITEUP.md) |
+| #979: sums of k-th powers of primes (k = 4) | Partial, computational, modest: no integer below 10^17 is a sum of four fourth powers of primes in five ways; census of the 1,037 integers with four | [problems/979/WRITEUP.md](problems/979/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

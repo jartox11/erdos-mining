@@ -1,0 +1,3 @@
+Programas del revisor independiente (escritos sin leer `enum4.*`, `reps4.py` ni `search5.*`); Python 3 + numpy, nada que instalar. Resultados y cifras en `../REVISION-independiente.md`; salidas en `out/`.
+`census31.py X out.jsonl [procs] [W]`: censo completo de [0, X) por descomposición 3 + 1 (tabla de ternas ordenada + primo mayor); `tally.py out.jsonl` da los acumulados por décadas con los mismos campos que los archivos del autor.
+`pairs22.py certs|win|count …`: pares × pares sin condición de orden y con la identidad 3·U(n) = cnt(n) + pesos(n): certificados de una lista, censo exacto de ventanas (`make_windows.py` las sortea) y recuento de N y T de cada bloque de un .jsonl sin generar las sumas.

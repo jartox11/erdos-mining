@@ -1,0 +1,2 @@
+command, run in the lean/ folder of the 63 files: grep -nwE '\b(sorry|admit|axiom|native_decide|unsafe|implemented_by|extern|opaque|macro|macro_rules|elab|syntax|notation|initialize|run_cmd|set_option|addDecl)\b' <files of sources.sha256>
+hits: 0

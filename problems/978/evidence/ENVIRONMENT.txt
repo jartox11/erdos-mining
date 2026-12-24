@@ -1,0 +1,9 @@
+Lean: version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (compiled files from the official Mathlib cache)
+Source: github.com/openai/math, commit adc7f1241b42e322a6451854ab7e4b4c146bf78a, the 63 files in sources.sha256
+Formal Conjectures: commit 5f2098d5aa4410777edbbc2d49b5b8671eec7835
+System: Linux x86_64 (WSL2)
+Compile command for each module, in import order: lean -DautoImplicit=false -o <module>.olean <module>.lean
+build.log is in Spanish: "lineas" = cumulative lines, "FIN 63 de 63 errores []" = finished, 63 of 63, no errors.
+leanchecker was run once per module, trusting the imports of that module. A first run with all 63 modules in one
+process was killed for lack of memory and is not used.

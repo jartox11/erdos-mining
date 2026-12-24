@@ -1,0 +1,9 @@
+NegativeControls.lean:124:8: warning: declaration uses `sorry`
+'planted' depends on axioms: [propext, sorryAx]
+NegativeControls.lean:130:2: error: Type mismatch
+  Erdos978.infinite_core hi hd hp
+has type
+  {n | Powerfree (f.natDegree - 2) (eval (↑n) f)}.Infinite
+but is expected to have type
+  {n | Powerfree (f.natDegree - 3) (eval (↑n) f)}.Infinite
+exit 1

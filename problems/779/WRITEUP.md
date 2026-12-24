@@ -110,3 +110,32 @@ are identical to `witnesses.jsonl`. At n = 700, P + p has 2,249 digits and p has
 
 So the Theorem holds with 700 in place of 600. The search was stopped there: around n = 716 one value of n
 costs 20–40 CPU-minutes.
+
+## Addendum (24 December 2026): 2 ≤ n ≤ 1000
+
+The search was resumed with more parallel processes (14 instead of 4) and now covers the whole range that Deaconescu checked.
+`witnesses1000.jsonl` contains records for every 2 ≤ n ≤ 1000; its first 699 lines are identical to
+`witnesses700.jsonl`. So the Theorem holds with 1000 in place of 600.
+
+    python verify779.py witnesses1000.jsonl 2 1000 --selftest
+    # expected last two lines:  checked n = 2..1000: 0 failures  /  RESULT: ALL VERIFIED
+
+**What is new here and what is not.** On 23 December 2026 backlands420 published proved witnesses for
+701 ≤ n ≤ 800 (github.com/backlands420/erdos-779-proved-701-754), with the method of this note and code of their
+own, before this addendum. Our records for 701 ≤ n ≤ 800 come from our own search (21 of them found on 21 December, the rest on the evening of
+23 December); in
+99 of these 100 cases both searches found the same pair (j, k), and for n = 795 we have k = 253410 where they have
+k = 1515845. We verified our records only; we did not run their file or their checker. So for 701 ≤ n ≤ 800 this
+addendum is an independent confirmation, and **the new range is 801 ≤ n ≤ 1000** (200 values).
+
+**Sizes.** At n = 1000 (p_n = 7919), P + p has 3,393 digits and p has 1,138 (j = 389, k = 389862). In the new
+range k goes from 291 (n = 808) to 1,354,673 (n = 989), with median about 10^5.
+
+**Cost.** The 200 new records took about 67 CPU-hours with GMP (9.2 million sieve survivors k tested); the 300 records
+for 701 ≤ n ≤ 1000, about 75 CPU-hours (12.1 million). In the new range one value of n costs from a few seconds (3 s, n = 808) to
+2.8 CPU-hours (n = 835), with median 8 CPU-minutes: the cost depends on how soon a good k turns up.
+
+**Checks.** See `RESULTADO.md` for what was run and on which machine.
+
+Additional reference: backlands420, *Erdős #779 (Deaconescu): proved witnesses for every 701 ≤ n ≤ 800*,
+github.com/backlands420/erdos-779-proved-701-754 (23 December 2026).

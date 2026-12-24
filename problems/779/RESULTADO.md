@@ -60,3 +60,47 @@ no está verificado ni forma parte de este resultado.
   **no** he vuelto a pasar 2..700 de una sola vez ni nada de 601–700 en el portátil.
 - Segundo envío posible: `SUBMISSION-700.md` (nada enviado). Novedad: a las 15:38 no había ningún envío sobre #779
   publicado en el sitio.
+
+## Ampliación (24-12-2026): 2 ≤ n ≤ 1000
+
+**Veredicto: PARCIAL verificado. Lo nuevo es 801 ≤ n ≤ 1000; el problema para todo n sigue abierto.**
+
+- La búsqueda se retomó en la torre el 23-12-2026 (14 procesos en vez de 4): 718 y 723–800 de 20:48 a 21:18
+  (701–717 y 719–722 ya estaban desde el 21-12) y 801–1000 de 21:18 a 03:08 del 24-12. Unas 67 horas de CPU para los 200 registros nuevos (9,2 millones de k que pasan la criba y se prueban); n = 835 es
+  el más caro (2,8 horas de CPU).
+- `witnesses1000.jsonl` (999 líneas, n = 2..1000; sha256
+  5728b2f0d58e4837e7e8a2e547db07936d92c88ab1db5e92bb648ea7c90c08fb). Sus primeras 699 líneas son idénticas a
+  `witnesses700.jsonl`. Una línea por n, solo las claves documentadas.
+- En n = 1000: P + p tiene 3.393 cifras y p tiene 1.138 (j = 389, k = 389862). En 801–1000, k va de 291 (n = 808)
+  a 1.354.673 (n = 989).
+
+### Novedad
+
+- **701–800 no es nuevo:** backlands420 lo publicó el 23-12-2026 (primer commit 18:44 UTC con 701–754, segundo
+  20:13 UTC con 701–800; github.com/backlands420/erdos-779-proved-701-754), con este método y código propio. Nuestra
+  búsqueda de ese tramo es independiente y coincide con la suya en el par (j, k) en 99 de 100 casos; en n = 795
+  tenemos k = 253410 y ellos k = 1515845. No hemos ejecutado su archivo ni su comprobador.
+- **801–1000:** el 24-12-2026 a las 03:30 no había nada publicado (página del problema, sus tres envíos, GitHub
+  por «erdos 779» y «Erdos779», Zenodo). PedroFR91 tiene pruebas ECPP del testigo mínimo hasta n = 576.
+
+### Verificación
+
+| Qué | Dónde | Resultado |
+|---|---|---|
+| `verify779.py witnesses1000.jsonl` en 21 tramos que cubren 2..1000 (2–300 con `--selftest`) | portátil (la búsqueda fue en la torre), 24-12-2026 | 0 fallos en los 21; selftest PASS; unos 100 minutos de CPU |
+| `revision_independiente_779.py witnesses1000.jsonl 6` | portátil | 999 registros válidos, rango contiguo 2..1000 |
+| Revisor nuevo a ciegas, `revision_independiente_779_b.py` (no leyó los otros dos verificadores antes de escribir el suyo) | portátil | 300/300 registros de 701..1000 pasan su prueba BLS; p y P + p pasan su Miller–Rabin (bases 2, 3, 5) y Lucas fuerte en los 300 |
+| Controles negativos del revisor nuevo | portátil | 250 de 251 mutaciones rechazadas (la aceptada es legítima: n = 13 por división real); 377 certificados de números de Carmichael y 1.154 compuestos que cumplen la parte de Pocklington, todos rechazados |
+| Lectura de `verify779.py` por el revisor nuevo | — | Ningún camino para aceptar un registro inválido. Tolerancias: primos repetidos dentro de un grupo o entre grupos, claves desconocidas ignoradas, línea repetida para un mismo n (gana la última), `--selftest` con pocas mutaciones. No se ha tocado `verify779.py` para que siga siendo el archivo de los envíos anteriores |
+
+**No comprobado:** el revisor nuevo solo pasó su verificador a 2..150 y 701..1000. No hay segunda biblioteca de
+enteros grandes (todo descansa en `pow`, `gcd` e `isqrt` de Python). Sin Lean ni revisión humana. No se pasó 2..1000
+en una sola orden (21 tramos; el `--selftest` fue con el tramo 2–300). Que la comprobación de Deaconescu hasta 1000
+usara primos probables es una suposición nuestra: el informe del sitio no habla de ella; el dato n ≤ 1000 viene
+del comentario del problema (Formal Conjectures lo recoge como TODO).
+
+Huella de `revision_independiente_779_b.py`: 57051431fe8f40d379c7728630891bb06c23122153a0580fe85aa966889a5601.
+
+Las huellas de `verify779.py` y `search779.py` dadas más arriba son de la copia local con finales CRLF; en GitHub
+(finales LF) son otras: 81abbf0024fecc28460a92513f40c80e2312bbf9b234808863544c236110587c y 87f128296d464a421ddb1eabe325444aabaa2945630be87d063f57e9c7a02271.
+Es el mismo blob de git desde el primer commit.

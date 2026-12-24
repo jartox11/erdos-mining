@@ -8,7 +8,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #475: distinct partial sums in F_p | Exhaustive check, no counterexample, for p = 37, 41, 43 (and all p ≤ 31) | [problems/475/WRITEUP.md](problems/475/WRITEUP.md) |
 | #600: e(n,r+1) − e(n,r) | Partial: the differences are unbounded (limsup = ∞; ≥ n^(1−ε) for infinitely many n) | [problems/600/WRITEUP.md](problems/600/WRITEUP.md) |
 | #653: distinct-distance counts R(x) | Partial: explicit upper bound g(n) ≤ n − k; exact values g(10) = 8, g(14) = 11, g(15) = 12 | [problems/653/WRITEUP.md](problems/653/WRITEUP.md), [WRITEUP-g11.md](problems/653/WRITEUP-g11.md) (g(11) = 9; see [ERRATA-g11.md](problems/653/ERRATA-g11.md)) |
-| #779: Deaconescu (P_n + p prime) | Partial: proved for every 2 ≤ n ≤ 600 with primality certificates (BLS N−1) | [problems/779/WRITEUP.md](problems/779/WRITEUP.md) |
+| #779: Deaconescu (P_n + p prime) | Partial: proved for every 2 ≤ n ≤ 1000 with primality certificates (BLS N−1); 701–800 was first published by backlands420, our new part there is 801–1000 | [problems/779/WRITEUP.md](problems/779/WRITEUP.md) |
 | #790: large sum-free subsets | Partial: l(n) = 5 for 11 ≤ n ≤ 16 (computer-assisted proof for n = 11, explicit example for n = 16) | [problems/790/WRITEUP.md](problems/790/WRITEUP.md) |
 | #657: isosceles-free sets, distinct distances | Partial: φ(n) ≥ n for all even n ≥ 6; φ(8) = 8 | [problems/657/WRITEUP.md](problems/657/WRITEUP.md) |
 | #1017: edges in triangles, exact tables | Partial: exact F(8,k) and F(9,k) | [problems/1017/WRITEUP.md](problems/1017/WRITEUP.md) |

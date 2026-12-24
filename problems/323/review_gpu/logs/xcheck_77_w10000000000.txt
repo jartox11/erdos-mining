@@ -1,0 +1,3 @@
+  pivot (int64, sets up to 1000000000000000): 1461112  (sets 39 s, window 0 s, peak memory so far 375 MiB)
+  split (int64, sets up to 1000000000000000): 1461112  (sets 33 s, window 1 s, peak memory so far 1272 MiB)
+xcheck k=7 m=7 (999990000000000, 1000000000000000]: EQUAL

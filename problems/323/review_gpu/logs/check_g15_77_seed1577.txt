@@ -1,0 +1,16 @@
+  (7,7): 100/301 blocks, 74 s
+  (7,7): 200/301 blocks, 83 s
+  (7,7): 300/301 blocks, 92 s
+  (7,7): 301/301 blocks, 92 s
+== g15_77.txt: k=7 m=7 mode=0 X=1000000000000000 step=10000000000, 100000 lines, f(X)=148765864378, T=148782126795
+internal consistency: OK
+  g15_77.txt vs g13_77.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+  g15_77.txt vs g14_77.txt: 10000 common x (10000000000 .. 100000000000000), 0 differ
+  g15_77.txt vs g15_77.txt: 100000 common x (10000000000 .. 1000000000000000), 0 differ; trailers T equal (148782126795)
+  g15_77.txt vs hi_77.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+  g15_77.txt vs lo_77.txt: 1 common x (10000000000 .. 10000000000), 0 differ
+blocks of width 10000000000: random.Random(1577).sample(range(10001, 100000), 300) plus block 100000; method auto, 4 sub-windows per block, 3 processes
+block counts: 301 compared, 0 differ (92 s)
+cumulative values: not compared (blocks not contiguous from a trusted value)
+tuples g15_77.txt: trailer T = 148782126795, recomputed 148782126795 (equal, 5 s)
+RESULT g15_77.txt: NO DIFFERENCE

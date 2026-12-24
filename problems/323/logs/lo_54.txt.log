@@ -1,0 +1,8 @@
+k=5 m=4 X=10000000000 W=100000000 SUB=1000000 mode=0 max base=100 windows=100 threads=5
+windows 16/100  0 s
+windows 32/100  0 s
+windows 48/100  0 s
+windows 64/100  0 s
+windows 80/100  0 s
+windows 96/100  0 s
+windows 100/100  0 s

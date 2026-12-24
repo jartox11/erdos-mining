@@ -1,0 +1,19 @@
+  resuming: 2308 of 3001 blocks already in mine_g15_77.txt
+  (7,7): 100/693 blocks, 14 s
+  (7,7): 200/693 blocks, 15 s
+  (7,7): 300/693 blocks, 17 s
+  (7,7): 400/693 blocks, 18 s
+  (7,7): 500/693 blocks, 20 s
+  (7,7): 600/693 blocks, 21 s
+  (7,7): 693/693 blocks, 23 s
+== g15_77.txt: k=7 m=7 mode=0 X=1000000000000000 step=10000000000, 100000 lines, f(X)=148765864378, T=148782126795
+internal consistency: OK
+  g15_77.txt vs g13_77.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+  g15_77.txt vs g14_77.txt: 10000 common x (10000000000 .. 100000000000000), 0 differ
+  g15_77.txt vs g15_77.txt: 100000 common x (10000000000 .. 1000000000000000), 0 differ; trailers T equal (148782126795)
+  g15_77.txt vs hi_77.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+  g15_77.txt vs lo_77.txt: 1 common x (10000000000 .. 10000000000), 0 differ
+blocks of width 10000000000: random.Random(2577).sample(range(10001, 100000), 3000) plus block 100000; method auto, 4 sub-windows per block, 4 processes
+block counts: 3001 compared, 0 differ (23 s)
+cumulative values: not compared (blocks not contiguous from a trusted value)
+RESULT g15_77.txt: NO DIFFERENCE

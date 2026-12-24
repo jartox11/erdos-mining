@@ -1,0 +1,71 @@
+  resuming: 2817 of 9000 blocks already in mine_g14_55.txt
+== g14_55.txt: k=5 m=5 mode=0 X=100000000000000 step=10000000000, 10000 lines, f(X)=551992946662, T=555159497301
+internal consistency: OK
+  g14_55.txt vs g14_55.txt: 10000 common x (10000000000 .. 100000000000000), 0 differ; trailers T equal (555159497301)
+  g14_55.txt vs hi_55.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+blocks of width 10000000000: all blocks 1001..10000; method auto, 4 sub-windows per block, 6 processes
+  (5,5): 100/6183 blocks, 69 s
+  (5,5): 200/6183 blocks, 134 s
+  (5,5): 300/6183 blocks, 199 s
+  (5,5): 400/6183 blocks, 266 s
+  (5,5): 500/6183 blocks, 332 s
+  (5,5): 600/6183 blocks, 398 s
+  (5,5): 700/6183 blocks, 463 s
+  (5,5): 800/6183 blocks, 531 s
+  (5,5): 900/6183 blocks, 598 s
+  (5,5): 1000/6183 blocks, 665 s
+  (5,5): 1100/6183 blocks, 733 s
+  (5,5): 1200/6183 blocks, 802 s
+  (5,5): 1300/6183 blocks, 870 s
+  (5,5): 1400/6183 blocks, 939 s
+  (5,5): 1500/6183 blocks, 1007 s
+  (5,5): 1600/6183 blocks, 1076 s
+  (5,5): 1700/6183 blocks, 1144 s
+  (5,5): 1800/6183 blocks, 1201 s
+  (5,5): 1900/6183 blocks, 1263 s
+  (5,5): 2000/6183 blocks, 1323 s
+  (5,5): 2100/6183 blocks, 1383 s
+  (5,5): 2200/6183 blocks, 1442 s
+  (5,5): 2300/6183 blocks, 1500 s
+  (5,5): 2400/6183 blocks, 1559 s
+  (5,5): 2500/6183 blocks, 1618 s
+  (5,5): 2600/6183 blocks, 1677 s
+  (5,5): 2700/6183 blocks, 1734 s
+  (5,5): 2800/6183 blocks, 1794 s
+  (5,5): 2900/6183 blocks, 1853 s
+  (5,5): 3000/6183 blocks, 1912 s
+  (5,5): 3100/6183 blocks, 1970 s
+  (5,5): 3200/6183 blocks, 2030 s
+  (5,5): 3300/6183 blocks, 2090 s
+  (5,5): 3400/6183 blocks, 2149 s
+  (5,5): 3500/6183 blocks, 2207 s
+  (5,5): 3600/6183 blocks, 2266 s
+  (5,5): 3700/6183 blocks, 2326 s
+  (5,5): 3800/6183 blocks, 2386 s
+  (5,5): 3900/6183 blocks, 2446 s
+  (5,5): 4000/6183 blocks, 2504 s
+  (5,5): 4100/6183 blocks, 2563 s
+  (5,5): 4200/6183 blocks, 2624 s
+  (5,5): 4300/6183 blocks, 2684 s
+  (5,5): 4400/6183 blocks, 2742 s
+  (5,5): 4500/6183 blocks, 2803 s
+  (5,5): 4600/6183 blocks, 2862 s
+  (5,5): 4700/6183 blocks, 2923 s
+  (5,5): 4800/6183 blocks, 2983 s
+  (5,5): 4900/6183 blocks, 3041 s
+  (5,5): 5000/6183 blocks, 3102 s
+  (5,5): 5100/6183 blocks, 3162 s
+  (5,5): 5200/6183 blocks, 3224 s
+  (5,5): 5300/6183 blocks, 3291 s
+  (5,5): 5400/6183 blocks, 3356 s
+  (5,5): 5500/6183 blocks, 3418 s
+  (5,5): 5600/6183 blocks, 3484 s
+  (5,5): 5700/6183 blocks, 3549 s
+  (5,5): 5800/6183 blocks, 3615 s
+  (5,5): 5900/6183 blocks, 3682 s
+  (5,5): 6000/6183 blocks, 3748 s
+  (5,5): 6100/6183 blocks, 3814 s
+  (5,5): 6183/6183 blocks, 3870 s
+block counts: 9000 compared, 0 differ (3870 s)
+cumulative values (start value 55860315708 from hi_55.txt at x=10000000000000): 9000 compared, 0 differ
+RESULT g14_55.txt: NO DIFFERENCE

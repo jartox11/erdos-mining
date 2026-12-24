@@ -1,0 +1,4 @@
+k = 6, X = 10^16: triples (including 0+0+0) = 15163914
+distinct sums, exact integers (including 0): 15163845   -> f_(6,3)(10^16) = 15163844, coincidences = 69
+distinct sums, IEEE doubles   (including 0): 15162394   -> 1451 further sums merged by rounding
+triples with sum > 2^53: 770136

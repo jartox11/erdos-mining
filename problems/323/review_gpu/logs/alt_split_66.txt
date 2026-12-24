@@ -1,0 +1,6 @@
+== g14_66.txt: k=6 m=6 mode=0 X=100000000000000 step=10000000000, 10000 lines, f(X)=95628946144, T=96527638695
+internal consistency: OK
+blocks of width 10000000000: random.Random(32466).sample(range(1001, 10000), 16) plus block 10000; method split, 4 sub-windows per block, 1 processes
+block counts: 17 compared, 0 differ (144 s)
+cumulative values: not compared (blocks not contiguous from a trusted value)
+RESULT g14_66.txt: NO DIFFERENCE

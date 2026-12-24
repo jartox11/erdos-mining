@@ -1,0 +1,4 @@
+  pivot (int64, sets up to 1000000000000000): 125  (sets 39 s, window 0 s, peak memory so far 374 MiB)
+  split (int64, sets up to 1000000000000000): 125  (sets 34 s, window 0 s, peak memory so far 1247 MiB)
+  Python integers: 125  (12 s)
+xcheck k=7 m=7 (999999999000000, 1000000000000000]: EQUAL

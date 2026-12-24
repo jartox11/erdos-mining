@@ -1,0 +1,7 @@
+== g14_66.txt: k=6 m=6 mode=0 X=100000000000000 step=10000000000, 10000 lines, f(X)=95628946144, T=96527638695
+internal consistency: OK
+blocks of width 10000000000: all blocks 1001..10000; method auto, 4 sub-windows per block, 5 processes
+block counts: 9000 compared, 0 differ (1397 s)
+cumulative values (start value 9946550470 from hi_66.txt at x=10000000000000): 9000 compared, 0 differ
+tuples g14_66.txt: trailer T = 96527638695, recomputed 96527638695 (equal, 7 s)
+RESULT g14_66.txt: NO DIFFERENCE

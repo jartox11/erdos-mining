@@ -1,0 +1,41 @@
+== g15_66.txt: k=6 m=6 mode=0 X=1000000000000000 step=10000000000, 100000 lines, f(X)=930711415786, T=939215436263
+internal consistency: OK
+  g15_66.txt vs g14_66.txt: 10000 common x (10000000000 .. 100000000000000), 0 differ
+  g15_66.txt vs g15_66.txt: 100000 common x (10000000000 .. 1000000000000000), 0 differ; trailers T equal (939215436263)
+  g15_66.txt vs hi_66.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+blocks of width 10000000000: random.Random(1566).sample(range(10001, 100000), 3000) plus block 100000; method auto, 4 sub-windows per block, 6 processes
+  (6,6): 100/3001 blocks, 35 s
+  (6,6): 200/3001 blocks, 47 s
+  (6,6): 300/3001 blocks, 59 s
+  (6,6): 400/3001 blocks, 73 s
+  (6,6): 500/3001 blocks, 86 s
+  (6,6): 600/3001 blocks, 100 s
+  (6,6): 700/3001 blocks, 113 s
+  (6,6): 800/3001 blocks, 128 s
+  (6,6): 900/3001 blocks, 142 s
+  (6,6): 1000/3001 blocks, 157 s
+  (6,6): 1100/3001 blocks, 172 s
+  (6,6): 1200/3001 blocks, 186 s
+  (6,6): 1300/3001 blocks, 203 s
+  (6,6): 1400/3001 blocks, 218 s
+  (6,6): 1500/3001 blocks, 235 s
+  (6,6): 1600/3001 blocks, 250 s
+  (6,6): 1700/3001 blocks, 267 s
+  (6,6): 1800/3001 blocks, 283 s
+  (6,6): 1900/3001 blocks, 300 s
+  (6,6): 2000/3001 blocks, 316 s
+  (6,6): 2100/3001 blocks, 334 s
+  (6,6): 2200/3001 blocks, 351 s
+  (6,6): 2300/3001 blocks, 369 s
+  (6,6): 2400/3001 blocks, 386 s
+  (6,6): 2500/3001 blocks, 404 s
+  (6,6): 2600/3001 blocks, 421 s
+  (6,6): 2700/3001 blocks, 439 s
+  (6,6): 2800/3001 blocks, 457 s
+  (6,6): 2900/3001 blocks, 476 s
+  (6,6): 3000/3001 blocks, 494 s
+  (6,6): 3001/3001 blocks, 494 s
+block counts: 3001 compared, 0 differ (494 s)
+cumulative values: not compared (blocks not contiguous from a trusted value)
+tuples g15_66.txt: trailer T = 939215436263, recomputed 939215436263 (equal, 21 s)
+RESULT g15_66.txt: NO DIFFERENCE

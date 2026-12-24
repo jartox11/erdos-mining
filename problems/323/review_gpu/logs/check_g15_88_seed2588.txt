@@ -1,0 +1,42 @@
+  resuming: 12 of 3001 blocks already in mine_g15_88.txt
+  (8,8): 100/2989 blocks, 48 s
+  (8,8): 200/2989 blocks, 49 s
+  (8,8): 300/2989 blocks, 51 s
+  (8,8): 400/2989 blocks, 52 s
+  (8,8): 500/2989 blocks, 53 s
+  (8,8): 600/2989 blocks, 55 s
+  (8,8): 700/2989 blocks, 56 s
+  (8,8): 800/2989 blocks, 58 s
+  (8,8): 900/2989 blocks, 60 s
+  (8,8): 1000/2989 blocks, 61 s
+  (8,8): 1100/2989 blocks, 63 s
+  (8,8): 1200/2989 blocks, 64 s
+  (8,8): 1300/2989 blocks, 66 s
+  (8,8): 1400/2989 blocks, 67 s
+  (8,8): 1500/2989 blocks, 69 s
+  (8,8): 1600/2989 blocks, 71 s
+  (8,8): 1700/2989 blocks, 72 s
+  (8,8): 1800/2989 blocks, 74 s
+  (8,8): 1900/2989 blocks, 76 s
+  (8,8): 2000/2989 blocks, 77 s
+  (8,8): 2100/2989 blocks, 79 s
+  (8,8): 2200/2989 blocks, 81 s
+  (8,8): 2300/2989 blocks, 83 s
+  (8,8): 2400/2989 blocks, 85 s
+  (8,8): 2500/2989 blocks, 87 s
+  (8,8): 2600/2989 blocks, 90 s
+  (8,8): 2700/2989 blocks, 92 s
+  (8,8): 2800/2989 blocks, 95 s
+  (8,8): 2900/2989 blocks, 97 s
+  (8,8): 2989/2989 blocks, 98 s
+== g15_88.txt: k=8 m=8 mode=0 X=1000000000000000 step=10000000000, 100000 lines, f(X)=23436255477, T=23439955634
+internal consistency: OK
+  g15_88.txt vs g13_88.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+  g15_88.txt vs g14_88.txt: 10000 common x (10000000000 .. 100000000000000), 0 differ
+  g15_88.txt vs g15_88.txt: 100000 common x (10000000000 .. 1000000000000000), 0 differ; trailers T equal (23439955634)
+  g15_88.txt vs hi_88.txt: 1000 common x (10000000000 .. 10000000000000), 0 differ
+  g15_88.txt vs lo_88.txt: 1 common x (10000000000 .. 10000000000), 0 differ
+blocks of width 10000000000: random.Random(2588).sample(range(10001, 100000), 3000) plus block 100000; method auto, 4 sub-windows per block, 3 processes
+block counts: 3001 compared, 0 differ (99 s)
+cumulative values: not compared (blocks not contiguous from a trusted value)
+RESULT g15_88.txt: NO DIFFERENCE

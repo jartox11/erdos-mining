@@ -1,0 +1,12 @@
+A345010 (k = 5): b-file has 396 terms, last = 984998697361119; our list is complete up to X = 10000000000000000 and has 811 terms
+   b-file terms <= X: 396; our terms <= last b-file term: 396; identical lists: True
+   b-file terms missing from our list: []
+   our terms <= last b-file term missing from the b-file: []
+   our terms beyond the b-file: 415; with a zero base: 0; with 3 or more representations: 0
+   Moore: 5393 coprime solutions in the table, all identities verified; they give 811 integers <= X; identical to our list: True
+A116643 (k = 6): b-file has 49 terms, last = 1487513920531250; our list is complete up to X = 1000000000000000000 and has 193 terms
+   b-file terms <= X: 49; our terms <= last b-file term: 49; identical lists: True
+   b-file terms missing from our list: []
+   our terms <= last b-file term missing from the b-file: []
+   our terms beyond the b-file: 144; with a zero base: 0; with 3 or more representations: 0
+   Moore: 405 coprime solutions in the table, all identities verified; they give 193 integers <= X; identical to our list: True

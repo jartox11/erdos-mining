@@ -1,0 +1,7 @@
+== g14_55.txt: k=5 m=5 mode=0 X=100000000000000 step=10000000000, 10000 lines, f(X)=551992946662, T=555159497301
+internal consistency: OK
+blocks of width 10000000000: random.Random(32355).sample(range(1001, 10000), 300) plus block 10000; method auto, 4 sub-windows per block, 5 processes
+block counts: 301 compared, 0 differ (395 s)
+cumulative values: not compared (blocks not contiguous from a trusted value)
+tuples g14_55.txt: trailer T = 555159497301, recomputed 555159497301 (equal, 6 s)
+RESULT g14_55.txt: NO DIFFERENCE

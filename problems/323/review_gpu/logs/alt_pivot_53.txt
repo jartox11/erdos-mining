@@ -1,0 +1,6 @@
+== g14_53.txt: k=5 m=3 mode=0 X=100000000000000 step=10000000000, 10000 lines, f(X)=36520618, T=36520808
+internal consistency: OK
+blocks of width 10000000000: all blocks 1001..10000; method pivot, 4 sub-windows per block, 1 processes
+block counts: 9000 compared, 0 differ (521 s)
+cumulative values (start value 9214399 from hi_53.txt at x=10000000000000): 9000 compared, 0 differ
+RESULT g14_53.txt: NO DIFFERENCE

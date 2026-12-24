@@ -1,0 +1,7 @@
+$ extend654.py 5 < results/sets_n9_T5.txt
+sets 174, points with <= 5 distances to a set 536, extensions found 0
+$ extend654.py 4 < results/sets_n8_T4.txt
+sets 406, points with <= 4 distances to a set 406, extensions found 0
+$ extend654.py 4 --control < results/sets_n8_T4.txt
+sets 3248, points with <= 4 distances to a set 16676, extensions found 3248
+control: removed point recovered 3248 of 3248

@@ -45,6 +45,7 @@ problems/*
 !problems/52/
 !problems/593/
 !problems/417/
+!problems/170/
 **/SUBMISSION*.md
 **/CLAIM.md
 problems/475/results/*.log

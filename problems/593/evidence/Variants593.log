@@ -1,0 +1,7 @@
+'FCErdos593.erdos_593.variants.obligatory_implies_two_colorable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FCErdos593.erdos_593.variants.common_pair_not_obligatory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCErdos593.erdos_593.variants.two_colorable_implies_obligatory' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

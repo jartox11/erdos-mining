@@ -1,0 +1,5 @@
+ws/
+mathlib.log
+compila.log
+__pycache__/
+replay*.tmp

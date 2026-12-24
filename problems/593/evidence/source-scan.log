@@ -1,0 +1,7 @@
+Erdos593/TripleSystem/BridgeBlockRunningIntersection.lean:157: noncomputable local instance componentFintype : Fintype (Component F) :=
+Erdos593/TripleSystem/BridgeBlockRunningIntersection.lean:160: noncomputable local instance quotientTreeComponentFintype :
+Erdos593/TripleSystem/BridgeBlockRunningIntersection.lean:164: noncomputable local instance hyperedgeComponentFintype :
+Erdos593/TripleSystem/ErdosRado/TraceExtension.lean:32: local instance : IsEmpty (0 : Ordinal).ToType :=
+Erdos593/TripleSystem/ObligatoryOnePointAmalgamation.lean:397: set_option linter.unusedSectionVars false in
+Erdos593/TripleSystem/ObligatoryOnePointAmalgamation.lean:575: set_option linter.unusedSectionVars false in
+173 módulos, 24355 líneas, 6 coincidencias; imports ajenos a Mathlib: []

@@ -1,0 +1,7 @@
+FCErdos593.erdos_593 : {p | p.snd.IsObligatory} = FCErdos593.erdos_593.answer
+'FCErdos593.erdos_593' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos593.TripleSystem.isObligatory_iff_isolatedReduction_intrinsic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+../evidence/Check593.lean:16:8: warning: declaration uses `sorry`
+'planted' depends on axioms: [sorryAx]

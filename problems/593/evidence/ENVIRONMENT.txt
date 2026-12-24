@@ -1,0 +1,11 @@
+Lean: version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release
+Mathlib: v4.35.0, 56a005855ea17e0b0958f73ec801ae140b0a1679 (compiled files from the official Mathlib cache)
+Source: github.com/SamPetkov/Erdos593-formalization, branch fc-adapter, commit c20e1308410de7db3bb41b33d7b4b233fa71368e
+Formal Conjectures: commit 5f2098d5aa4410777edbbc2d49b5b8671eec7835
+System: Windows 11, x86_64
+Build: lake exe cache get ; lake build Erdos593 Erdos593.FCAdapter
+Checks: lake env lean <file> for Check593.lean and Variants593.lean
+Logs in Spanish: "INICIO"/"FIN 0" = start/finished with exit code 0; "igual" = identical; "FALTA" = official declaration not
+copied because the statement does not use it; "DISTINTAS: 0" = no differences; "bien" = passed.
+Kernel replay: Replay593.lean runs the function replayFromImports of Lean 4.35.0's own leanchecker on each of the 173 modules,
+trusting the imports of that module. leanchecker itself was not used because it rescans all of Mathlib on every call.

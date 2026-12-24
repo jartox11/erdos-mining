@@ -1,0 +1,2 @@
+command: lake env leanchecker --fresh Answer (no output means no error)
+exit 0 seconds 987

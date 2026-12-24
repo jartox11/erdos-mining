@@ -1,0 +1,11 @@
+Lean: version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612 (compiled files from the official Mathlib cache)
+Source: github.com/jxzd123452/erdos-52-lean, commit 67a22bf6cdb6f6bd178eb767e6d0948750d474d6 (tag v11)
+OpenAI modules inside it: openai/math, commit 0a7d702ba75db81ba09de7600adeefcd637588c1
+Formal Conjectures: commit 5f2098d5aa4410777edbbc2d49b5b8671eec7835
+System: Linux x86_64 (WSL2)
+Build: lake build SumProduct Review
+Our files: lean -o Statement52.olean Statement52.lean, then lean Target52.lean and lean NegativeControls52.lean
+Kernel replay: lake env leanchecker --fresh Answer
+oai-blobs.txt: git blob SHA-1 of the 585 OAI modules, all equal to the ones in openai/math at the commit above.
+build.log ends with "FIN exit 0", our script's line for a finished build.

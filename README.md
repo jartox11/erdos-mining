@@ -47,6 +47,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #468: divisor prefix sums | Partial, computational: exact debut counts a(n) for all n ≤ 10^9 (published data stopped at 10^6) | [problems/468/WRITEUP.md](problems/468/WRITEUP.md) |
 | #979: sums of k-th powers of primes (k = 4) | Partial, computational, modest: no integer below 10^17 is a sum of four fourth powers of primes in five ways; census of the 1,037 integers with four | [problems/979/WRITEUP.md](problems/979/WRITEUP.md) |
 | #978: power-free polynomial values | Replay, not a new result: OpenAI's Lean proof of parts (ii) and (iii) rebuilt and bridged to Formal Conjectures | [problems/978/WRITEUP.md](problems/978/WRITEUP.md) |
+| #52: sums and products of integers | Replay, not a new result: jxzd123452's public Lean proof (on OpenAI modules) rebuilt, replayed in the kernel and checked against Formal Conjectures | [problems/52/WRITEUP.md](problems/52/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

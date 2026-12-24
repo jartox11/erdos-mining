@@ -1,0 +1,4 @@
+'Erdos52.erdos_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC52.erdos_52' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC52.erdos_52_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

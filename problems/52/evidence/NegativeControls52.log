@@ -1,0 +1,15 @@
+NegativeControls52.lean:6:8: warning: declaration uses `sorry`
+'planted' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+NegativeControls52.lean:12:72: error: Type mismatch
+  Erdos52.erdos_52
+has type
+  ∀ (ε : ℝ), 0 < ε → ε < 1 → ∃ C, 0 < C ∧ ∀ (A : Finset ℤ), max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ (2 - ε)
+but is expected to have type
+  ∀ (ε : ℝ), 0 < ε → ε < 1 → ∃ C, 0 < C ∧ ∀ (A : Finset ℤ), max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ 2
+NegativeControls52.lean:17:72: error: Type mismatch
+  Erdos52.erdos_52
+has type
+  ∀ (ε : ℝ), 0 < ε → ε < 1 → ∃ C, 0 < C ∧ ∀ (A : Finset ℤ), max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ (2 - ε)
+but is expected to have type
+  ∀ (ε : ℝ), 0 < ε → ε < 1 → ∃ C, 0 < C ∧ ∀ (A : Finset ℝ), max ↑(A + A).card ↑(A * A).card ≥ C * ↑A.card ^ (2 - ε)
+exit 1

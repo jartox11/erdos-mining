@@ -62,7 +62,7 @@ Main run: 400,074,585,653 primes below 11,620,839,325,696; 250,429 values of n w
 - Engine B was designed separately: it reads the primes as one ordered stream with a ring buffer, counts the index directly and uses another sieve and another table. It is not formally
   independent work: both engines were written by AI agents of the same project.
 - **For 1.2·10¹¹ < n ≤ 2·10¹¹ the absence of further records rests on engine A alone**, in one run.
-- The program output of the two runs on the other machine is not included here; the table gives their outcome.
+- The output of the two runs on the other machine is in `results/crossruns.txt` (an extract, without progress lines).
 - The first seven rows agree with the published tables of section 2, found by other people's programs.
 - `python verify454.py` (standard library, a few seconds) tests the three largest records with Miller–Rabin on every integer around p_n: the minimum over i ≤ 1000 and its position are as stated. We also ran
   it for i ≤ 3000. It does not check the index n or larger i.
@@ -73,7 +73,7 @@ Main run: 400,074,585,653 primes below 11,620,839,325,696; 250,429 values of n w
 g++ -O3 -march=native -fopenmp -std=c++17 m454a.cpp -o m454a
 ./m454a 200000000000 218 4096 12 .        # N, T, W, threads, folder; resumable; a few GB of memory and disk
 g++ -O3 -march=native -fopenmp -std=c++17 m454b.cpp -o m454b
-./m454b 120000000000 300 4096 12          # N, T, W, threads
+./m454b 120000000000 300 2048 12          # N, T, W, threads
 python verify454.py
 ```
 

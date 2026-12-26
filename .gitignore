@@ -50,6 +50,7 @@ problems/*
 !problems/654/
 !problems/279/
 !problems/819/
+!problems/454/
 **/SUBMISSION*.md
 **/CLAIM.md
 problems/475/results/*.log
@@ -93,3 +94,7 @@ problems/177/RESULTADO.md
 problems/161/RESULTADO.md
 problems/654/RESULTADO.md
 problems/654/code/out/
+problems/454/results/estado_1e12.txt
+problems/454/m454a_win.c
+problems/454/m454b_win.c
+problems/454/run-laptop/

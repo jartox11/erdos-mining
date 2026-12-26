@@ -1,0 +1,20 @@
+# Erdos #454: strict records of M_n = min_{0<i<n} (p_{n+i} + p_{n-i} - 2 p_n) with M_n > 218, n <= 2*10^11
+# Program: C port of m454a.cpp (engine A), source sha256 6b751ad15b93cee76894477d62b18afd22ef667e2f90636cba0894af482f0506 (file m454a_win_2e11.c; the later
+#   m454a_win.c differs only in pausing on battery during phase 2 as well); win_min.h sha256 2248cc7bfa0e3540c18b604cff7049d566cff15bfa751c9fcbdcc120ab0fe4f7
+# Port of: m454a.cpp sha256 7b9d06acbc3b5d78694c1b54b1de22e6f34099d67a24cab8d12a6cc80fd0a8ae
+# Build: leanc -O3 -march=native (clang 23.1.0 bundled with Lean 4.35.0), Windows 11
+# Command: m454a 200000000000 218 4096 22   (N, T, W, threads), 25 December 2026
+# Phase 1: 2357 s, 43291 chunks of 2^28, 400074585653 primes below 11620839325696, 641991 window candidates
+# Phase 2: 97 s, 250429 candidates with n <= N
+# Status: this run covers n <= 2*10^11 with one program. For n <= 1.2*10^11 two further runs on another machine (m454a.cpp itself, and
+#   the separately designed m454b.cpp with T = 300) are reported to give the same records; see WRITEUP.md, section 5.
+# N=200000000000 T=218 W=4096 candidates=250429
+RECORD n=292090918 p=6282735829 M=226 i=2 blocks=332
+RECORD n=307628667 p=6633716527 M=246 i=397076 blocks=339
+RECORD n=1292628097 p=29821997753 M=254 i=1 blocks=722
+RECORD n=1655256640 p=38616785593 M=284 i=4 blocks=788
+RECORD n=5353210078 p=131460832753 M=298 i=5 blocks=1401
+RECORD n=9339028614 p=234768456199 M=314 i=2 blocks=2065
+RECORD n=14839749733 p=380215809577 M=388 i=2 blocks=2381
+RECORD n=71286106007 p=1942933413221 M=394 i=3 blocks=4623
+RECORD n=118829630210 p=3301864561819 M=442 i=4 blocks=6623

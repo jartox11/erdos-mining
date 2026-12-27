@@ -1,0 +1,20 @@
+# Erdos #454: strict records of M_n = min_{0<i<n} (p_{n+i} + p_{n-i} - 2 p_n) with M_n > 218, n <= 10^12
+# Engine A. Phase 1: 228879 chunks of 2^28, 2000359029085 primes below 61439238733824, 5437403 window candidates.
+#   chunks 0..228142: C port on Windows 11 (22 threads): m454a_win_2e11.c (sha256 6b751ad1...) for the first 43291, m454a_win.c (sha256 a003022f...) for the rest, 25 December 2026
+#   chunk file handed over with sha256 a9ea13a981fbb2fc85a2298cc9606dcd91cdbe5f51a3743c0ff4948cd836b46f (equal on both machines)
+#   last 736 chunks and all of phase 2: m454a.cpp (sha256 7b9d06ac...), g++ 13.3.0 -O3 -fopenmp -march=native, Linux, 27 December 2026
+# Command: m454a 1000000000000 218 4096 6 run     phase 1 (last 736 chunks) 107 s, phase 2 490 s (2185874 candidates with n <= N)
+# Final chunk file: 2179210808 bytes, sha256 850cd8bc7a6f05bcb0aaecfb3491a6d8feb27c6c514fbde29bc22ea43bd9e613 (not published)
+# Status: one program for 1.2*10^11 < n <= 10^12; see WRITEUP.md, section 5.
+# N=1000000000000 T=218 W=4096 candidates=2185874
+RECORD n=292090918 p=6282735829 M=226 i=2 blocks=332
+RECORD n=307628667 p=6633716527 M=246 i=397076 blocks=339
+RECORD n=1292628097 p=29821997753 M=254 i=1 blocks=722
+RECORD n=1655256640 p=38616785593 M=284 i=4 blocks=788
+RECORD n=5353210078 p=131460832753 M=298 i=5 blocks=1401
+RECORD n=9339028614 p=234768456199 M=314 i=2 blocks=2065
+RECORD n=14839749733 p=380215809577 M=388 i=2 blocks=2381
+RECORD n=71286106007 p=1942933413221 M=394 i=3 blocks=4623
+RECORD n=118829630210 p=3301864561819 M=442 i=4 blocks=6623
+RECORD n=537339645102 p=15772292794637 M=460 i=1 blocks=13662
+RECORD n=572057021546 p=16828465527443 M=484 i=2 blocks=13056

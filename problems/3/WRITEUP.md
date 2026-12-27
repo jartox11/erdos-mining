@@ -15,7 +15,10 @@ summable and every k there are a and d > 0 with a, a+d, …, a+(k−1)d in A.
 
 erdosproblemaday.com already rebuilt this same proof and reported it on its
 [page for #3](https://erdosproblemaday.com/problem/3) (October 2026). It reports `--trust=0`, a sorry control and
-`leanchecker --fresh` over the whole import closure, which goes further than ours. This is a repeat on another machine.
+`leanchecker --fresh` over the whole import closure, which goes further than ours. On 26 December 2026
+Javi Lopez's [submission](https://erdosproblemaday.com/submission/bvfzdb) also rebuilt it, with public CI, a fresh replay of all
+imports, a bridge to Formal Conjectures and a small extra theorem. We saw it after our checks and before sending this.
+Ours is one more repeat, on another machine, with a separately written bridge.
 
 ## 3. Checks
 

@@ -1,0 +1,2 @@
+'OAI.Erdos3.manuscriptReciprocalProgressionTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos3.erdos_3' depends on axioms: [propext, Classical.choice, Quot.sound]

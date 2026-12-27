@@ -1,0 +1,4 @@
+Words searched in the 4,136 modules (1,021,060 lines): sorry admit axiom native_decide unsafe implemented_by extern opaque macro
+macro_rules elab elab_rules syntax run_cmd initialize skipKernelTC reduceBool ofReduceBool
+Hits: 0. Control line "x sorry y": 1 hit. set_option lines: 0.
+Hashes: all 4,136 lines of sources.sha256 match a fresh git fetch of openai/math at adc7f1241b42e322a6451854ab7e4b4c146bf78a.

@@ -1,0 +1,9 @@
+NegativeControls3.lean:4:8: warning: declaration uses `sorry`
+'planted' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+NegativeControls3.lean:9:2: error: Type mismatch
+  OAI.Erdos3.manuscriptReciprocalProgressionTheorem
+has type
+  OAI.Erdos3.ReciprocalProgressionTheorem
+but is expected to have type
+  ∀ (A : Set ℕ) (k : ℕ), OAI.Erdos3.HasAP A k
+exit 1

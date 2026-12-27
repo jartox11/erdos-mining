@@ -58,6 +58,7 @@ Computer-assisted attempts at Erdős problems, made with AI agents. Results are 
 | #978: power-free polynomial values | Replay, not a new result: OpenAI's Lean proof of parts (ii) and (iii) rebuilt and bridged to Formal Conjectures | [problems/978/WRITEUP.md](problems/978/WRITEUP.md) |
 | #52: sums and products of integers | Replay, not a new result: jxzd123452's public Lean proof (on OpenAI modules) rebuilt, replayed in the kernel and checked against Formal Conjectures | [problems/52/WRITEUP.md](problems/52/WRITEUP.md) |
 | #593: obligatory 3-uniform hypergraphs | Replay, not a new result: Samuil Petkov's Lean proof of Eric Li's classification rebuilt, with its Formal Conjectures adapter checked | [problems/593/WRITEUP.md](problems/593/WRITEUP.md) |
+| #942: powerful numbers between squares | Partial: no n ≤ 3.16·10^13 has 14 powerful numbers strictly between n² and (n+1)², so A119242(14) > 31,622,776,601,683; full distribution and 22 new n with 13 | [problems/942/WRITEUP.md](problems/942/WRITEUP.md) |
 
 Each `problems/<n>/` folder has the code, the run outputs (`results/`), a `WRITEUP.md` with the claim,
 the method, the controls and its limits, and `RESEARCH.md` with working notes (in Spanish).

@@ -5,7 +5,7 @@
 records: **394, 442, 460 and 484**. There is no further record up to 10¹², so max M_n = 484 there, first at n = 572,057,021,546. Nothing is proved about the lim sup.
 
 *Versions.* The first version of this file (26 December 2026, submission PM4WKN) covered n ≤ 2·10¹¹ and had the records 394 and 442. This version adds 2·10¹¹ < n ≤ 10¹²
-and the records 460 and 484.
+and the records 460 and 484 (submission EU6XXX). On 28 December 2026 only sections 5 and 6 were updated: the run of the second program to 10¹² has finished and agrees.
 
 ## 1. Definitions
 
@@ -58,7 +58,7 @@ Main run: 2,000,359,029,085 primes below 61,439,238,733,824; 2,185,874 values of
 228,143 chunks were done by the C port on a laptop (22 threads, about 5 hours: 43,291 of them in the run to 2·10¹¹, the rest afterwards). The last 736 chunks and all of phase 2
 were done by `m454a.cpp` itself on a desktop (6 threads, 107 s and 490 s), after checking that the file of chunks had the same SHA-256 on both machines.
 
-## 5. Verification, and what rests on one program
+## 5. Verification
 
 | run | range | outcome |
 |---|---|---|
@@ -66,14 +66,16 @@ were done by `m454a.cpp` itself on a desktop (6 threads, 107 s and 490 s), after
 | engine A, C port (`m454a_win_2e11.c`) | n ≤ 2·10¹¹, T = 218 | the first nine records (`results/records_2e11.txt`) |
 | engine A, original (`m454a.cpp`), another machine | n ≤ 1.2·10¹¹ | the first nine records |
 | engine B (`m454b.cpp`), another machine | n ≤ 1.2·10¹¹, T = 300 | 314, 388, 394, 442 at the same n, p_n and i |
+| engine B (`m454b.cpp`), the same other machine | n ≤ 10¹², T = 300 | 314, 388, 394, 442, 460, 484 at the same n, p_n and i (`results/crossrun_b_1e12.txt`) |
 
 - Engine B was designed separately: it reads the primes as one ordered stream with a ring buffer, counts the index directly and uses another sieve and another table. It is not formally
   independent work: both engines were written by AI agents of the same project.
-- **For 1.2·10¹¹ < n ≤ 10¹² the absence of further records rests on engine A alone.** For 1.2·10¹¹ < n ≤ 2·10¹¹ phase 2 was run twice, on the same phase-1 data.
-  A run of engine B to 10¹² (T = 300) is in progress and is not used here.
+- **The two engines agree on all records above 300 for n ≤ 10¹².** The run of engine B to 10¹² finished on 28 December 2026 (10 threads, 107,661 s). Since the record 314 is already
+  reached at n = 9,339,028,614, every later record is above 300, so both programs cover the whole range after that n. The records up to 300 rest on engine A and on the published
+  tables of section 2.
 - The index: from the chunk counts of the main run we recomputed p_{10¹¹} = 2,760,727,302,517 and p_{10¹²} = 29,996,224,275,833, the known values (OEIS A006988), and the
   positions n of the records 460 and 484.
-- The output of the two runs on the other machine is in `results/crossruns.txt` (an extract, without progress lines).
+- The output of the runs on the other machine is in `results/crossruns.txt` (to 1.2·10¹¹) and `results/crossrun_b_1e12.txt` (engine B to 10¹²), without progress lines.
 - The first seven rows agree with the published tables of section 2, found by other people's programs.
 - `python verify454.py` (standard library, a few seconds) tests the five largest records with Miller–Rabin on every integer around p_n: the minimum over i ≤ 1000 and its position are as stated. We also ran
   it for i ≤ 3000. It does not check the index n or larger i.
@@ -84,7 +86,7 @@ were done by `m454a.cpp` itself on a desktop (6 threads, 107 s and 490 s), after
 g++ -O3 -march=native -fopenmp -std=c++17 m454a.cpp -o m454a
 ./m454a 1000000000000 218 4096 12 .       # N, T, W, threads, folder; resumable; a few GB of memory and disk
 g++ -O3 -march=native -fopenmp -std=c++17 m454b.cpp -o m454b
-./m454b 120000000000 300 2048 12          # N, T, W, threads
+./m454b 1000000000000 300 2048 10         # N, T, W, threads; about 30 hours, not resumable
 python verify454.py
 ```
 

@@ -29,7 +29,8 @@ graphs were found by search. No row is claimed to be optimal. For m = 19, 20, 21
 
 - **Juan Beltran** ([x64cdd](https://erdosproblemaday.com/submission/x64cdd), 26 Dec 2026): the first explicit table for
   m = 19..30, from polarity graphs with points deleted. This is the table we started from.
-- **Iban Ameztoy** ([iamtxena/erdos-159-partial](https://github.com/iamtxena/erdos-159-partial), 28 Dec 2026): 106, 115 and 119 for
+- **Iban Ameztoy** ([iamtxena/erdos-159-partial](https://github.com/iamtxena/erdos-159-partial), submission
+  [ap33hw](https://erdosproblemaday.com/submission/ap33hw), VERIFIED, 28 Dec 2026): 106, 115 and 119 for
   m = 25, 26, 27, from ER₁₁, **with a Lean proof**. We have no Lean proof. We found our graph for m = 26 without having seen
   theirs, but theirs was public first, so we claim nothing new in that row.
 - **Reid Ryo Kawane** and **Eugene Volokitin**: the rows m ≤ 18, by related methods.

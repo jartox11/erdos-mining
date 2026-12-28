@@ -8,6 +8,7 @@ with |A| = ⌊√N⌋ (OEIS A400702). We determine
 | f(N) | 87 | 88 | 89 |
 
 and the defect-ruler spans g₂(13) = 93 and g₃(13) = 84. Nothing here bears on the asymptotic question.
+The values for 196 ≤ N ≤ 224 are in [EXTENSION-196-224.md](EXTENSION-196-224.md).
 
 ## 1. Known before (not ours)
 

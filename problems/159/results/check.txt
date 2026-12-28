@@ -1,0 +1,18 @@
+A N 93 edges 450 c4free 1 alpha 21 witness_ok 1 -> R(C4,K22) >= 94
+A N 96 edges 453 c4free 1 alpha 22 witness_ok 1 -> R(C4,K23) >= 97
+A N 99 edges 474 c4free 1 alpha 23 witness_ok 1 -> R(C4,K24) >= 100
+A N 107 edges 541 c4free 1 alpha 24 witness_ok 1 -> R(C4,K25) >= 108
+A N 114 edges 604 c4free 1 alpha 25 witness_ok 1 -> R(C4,K26) >= 115
+A N 119 edges 643 c4free 1 alpha 26 witness_ok 1 -> R(C4,K27) >= 120
+A N 126 edges 708 c4free 1 alpha 27 witness_ok 1 -> R(C4,K28) >= 127
+A N 133 edges 783 c4free 1 alpha 28 witness_ok 1 -> R(C4,K29) >= 134
+A N 136 edges 786 c4free 1 alpha 29 witness_ok 1 -> R(C4,K30) >= 137
+B N 93 edges 450 c4free 1 alpha 21 nodes 675926
+B N 96 edges 453 c4free 1 alpha 22 nodes 752936
+B N 99 edges 474 c4free 1 alpha 23 nodes 1020226
+B N 107 edges 541 c4free 1 alpha 24 nodes 3376599
+B N 114 edges 604 c4free 1 alpha 25 nodes 8179367
+B N 119 edges 643 c4free 1 alpha 26 nodes 12440573
+B N 126 edges 708 c4free 1 alpha 27 nodes 31607311
+B N 133 edges 783 c4free 1 alpha 28 nodes 71182517
+B N 136 edges 786 c4free 1 alpha 29 nodes 73585965

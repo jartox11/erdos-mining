@@ -1,0 +1,13 @@
+# Erdos #454: engine B to n = 10^12 (Linux, g++ -O3 -fopenmp, 10 threads), 27-28 December 2026.
+# Program output without the progress lines. With T = 300 it lists only the records above 300.
+
+## Engine B: m454b.cpp sha256 ca71c983094c8113b7ee6f1d150247ee454abd38eb4714eb796d3da9b78500fc
+command: m454b 1000000000000 300 2048 10
+B phase1 107377s, 135307 candidates
+B done 107661s
+RECORD n=9339028614 p=234768456199 M=314 i=2
+RECORD n=14839749733 p=380215809577 M=388 i=2
+RECORD n=71286106007 p=1942933413221 M=394 i=3
+RECORD n=118829630210 p=3301864561819 M=442 i=4
+RECORD n=537339645102 p=15772292794637 M=460 i=1
+RECORD n=572057021546 p=16828465527443 M=484 i=2

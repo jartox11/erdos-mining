@@ -5,7 +5,7 @@
 #   last 736 chunks and all of phase 2: m454a.cpp (sha256 7b9d06ac...), g++ 13.3.0 -O3 -fopenmp -march=native, Linux, 27 December 2026
 # Command: m454a 1000000000000 218 4096 6 run     phase 1 (last 736 chunks) 107 s, phase 2 490 s (2185874 candidates with n <= N)
 # Final chunk file: 2179210808 bytes, sha256 850cd8bc7a6f05bcb0aaecfb3491a6d8feb27c6c514fbde29bc22ea43bd9e613 (not published)
-# Status: one program for 1.2*10^11 < n <= 10^12; see WRITEUP.md, section 5.
+# Status: the records above 300 were confirmed by engine B to 10^12 (28 December 2026); see crossrun_b_1e12.txt and WRITEUP.md, section 5.
 # N=1000000000000 T=218 W=4096 candidates=2185874
 RECORD n=292090918 p=6282735829 M=226 i=2 blocks=332
 RECORD n=307628667 p=6633716527 M=246 i=397076 blocks=339

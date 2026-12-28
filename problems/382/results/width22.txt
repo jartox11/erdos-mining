@@ -1,0 +1,8 @@
+Erdos #382: bad interval of width 22 (found 2026-12-27, tower RTX 4070 Ti, g382.cu; checked exactly with verify382.py on 2026-12-28)
+p = 7182970057 (prime), p^2 = 51595058839758583249
+[u, v] = [p^2 - 19, p^2 + 3] = [51595058839758583230, 51595058839758583252], v - u = 22 (23 consecutive integers)
+All 23 integers are p-smooth, p^2 is in the interval, so the largest prime of the product is p with exponent 2.
+Maximal: u-1 has prime factor 438760061651 > p, v+1 has prime factor 40507371001 > p.
+Search: all primes p in [2^32, 4e10), offsets |j| <= 31, s = 1 only (points p^2). Other verified hits: width 20 at
+p = 11968509961, 18254237851, 28742789483, 38653075739, 39073353853; 17 verified width-19 runs. No verified width 21 or >= 23.
+The sieve is not claimed exhaustive (squares r^2 | p^2+j with r > 2^16 are not sieved; two non-flagged overcounts seen).

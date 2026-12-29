@@ -15,9 +15,9 @@ Each file `graphs/mM_NN.g6` is a graph on N vertices with no 4-cycle and indepen
 | 22 | 93 | 450 | **94** | 92 (Beltran) | +2 |
 | 23 | 96 | 453 | **97** | 95 (Beltran) | +2 |
 | 24 | 99 | 474 | **100** | 98 (Beltran) | +2 |
-| 25 | 107 | 541 | **108** | 106 (Ameztoy) | +2 |
-| 26 | 114 | 604 | 115 | 115 (Ameztoy) | equal, theirs was public first |
-| 27 | 119 | 643 | **120** | 119 (Ameztoy) | +1 |
+| 25 | 107 | 541 | **108** | 106 (Txena) | +2 |
+| 26 | 114 | 604 | 115 | 115 (Txena) | equal, theirs was public first |
+| 27 | 119 | 643 | **120** | 119 (Txena) | +1 |
 | 28 | 126 | 708 | **127** | 126 (Beltran) | +1 |
 | 29 | 133 | 783 | **134** | 133 (Beltran) | +1 |
 | 30 | 136 | 786 | **137** | 136 (Beltran) | +1 |
@@ -29,7 +29,7 @@ graphs were found by search. No row is claimed to be optimal. For m = 19, 20, 21
 
 - **Juan Beltran** ([x64cdd](https://erdosproblemaday.com/submission/x64cdd), 26 Dec 2026): the first explicit table for
   m = 19..30, from polarity graphs with points deleted. This is the table we started from.
-- **Iban Ameztoy** ([iamtxena/erdos-159-partial](https://github.com/iamtxena/erdos-159-partial), submission
+- **Txena** ([iamtxena/erdos-159-partial](https://github.com/iamtxena/erdos-159-partial), submission
   [ap33hw](https://erdosproblemaday.com/submission/ap33hw), VERIFIED, 28 Dec 2026): 106, 115 and 119 for
   m = 25, 26, 27, from ER₁₁, **with a Lean proof**. We have no Lean proof. We found our graph for m = 26 without having seen
   theirs, but theirs was public first, so we claim nothing new in that row.
